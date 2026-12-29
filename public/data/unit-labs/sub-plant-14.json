@@ -1,0 +1,129 @@
+{
+  "id": "lab-plant-14",
+  "subcategoryId": "sub-plant-14",
+  "title": "世界珍稀植物小工坊",
+  "subtitle": "认识来自中国和世界各地的9种珍稀植物，记住它们最神奇的本领。",
+  "badgeName": "珍稀植物守护者",
+  "stages": [
+    {
+      "id": "st1",
+      "type": "classify",
+      "title": "第一关：中国珍稀植物 vs 国外珍稀植物",
+      "instruction": "水杉、望天树、珙桐和金花茶都是我国珍贵的代表植物；王莲来自南美洲，百岁兰来自非洲西南部，海椰子来自塞舌尔群岛。把它们送进对应的篮子吧！",
+      "audio": "audio/lab-plant-14-st1.mp3",
+      "buckets": [
+        {
+          "id": "china",
+          "label": "中国代表珍稀植物",
+          "hint": "水杉、望天树、珙桐、金花茶"
+        },
+        {
+          "id": "world",
+          "label": "海外特有珍稀植物",
+          "hint": "王莲、百岁兰、海椰子"
+        }
+      ],
+      "items": [
+        {
+          "id": "metasequoia",
+          "label": "水杉",
+          "image": "images/lab/lab-pl14-metasequoia.webp",
+          "bucket": "china"
+        },
+        {
+          "id": "parashorea",
+          "label": "望天树",
+          "image": "images/lab/lab-pl14-parashorea.webp",
+          "bucket": "china"
+        },
+        {
+          "id": "dove",
+          "label": "珙桐",
+          "image": "images/lab/lab-pl14-dove.webp",
+          "bucket": "china"
+        },
+        {
+          "id": "camellia",
+          "label": "金花茶",
+          "image": "images/lab/lab-pl14-camellia.webp",
+          "bucket": "china"
+        },
+        {
+          "id": "victoria",
+          "label": "王莲",
+          "image": "images/lab/lab-pl14-victoria.webp",
+          "bucket": "world"
+        },
+        {
+          "id": "welwitschia",
+          "label": "百岁兰",
+          "image": "images/lab/lab-pl14-welwitschia.webp",
+          "bucket": "world"
+        },
+        {
+          "id": "cocodemer",
+          "label": "海椰子",
+          "image": "images/lab/lab-pl14-cocodemer.webp",
+          "bucket": "world"
+        }
+      ]
+    },
+    {
+      "id": "st2",
+      "type": "classify",
+      "title": "第二关：以奇特叶片或花果闻名 vs 以古老或坚硬树干闻名",
+      "instruction": "王莲巨叶浮水、百岁兰一生一对叶、海椰子巨果、珙桐像白鸽、金花茶开金花；水杉、桫椤是古老活化石，望天树高入云霄，蚬木硬如钢铁。把下面6种分分类吧！",
+      "audio": "audio/lab-plant-14-st2.mp3",
+      "buckets": [
+        {
+          "id": "leaf_flower",
+          "label": "奇叶、奇花或巨果",
+          "hint": "王莲、百岁兰、海椰子"
+        },
+        {
+          "id": "ancient_wood",
+          "label": "古老树蕨或钢铁硬木",
+          "hint": "桫椤、蚬木、望天树"
+        }
+      ],
+      "items": [
+        {
+          "id": "victoria2",
+          "label": "王莲",
+          "image": "images/lab/lab-pl14-victoria.webp",
+          "bucket": "leaf_flower"
+        },
+        {
+          "id": "welwitschia2",
+          "label": "百岁兰",
+          "image": "images/lab/lab-pl14-welwitschia.webp",
+          "bucket": "leaf_flower"
+        },
+        {
+          "id": "cocodemer2",
+          "label": "海椰子",
+          "image": "images/lab/lab-pl14-cocodemer.webp",
+          "bucket": "leaf_flower"
+        },
+        {
+          "id": "treefern",
+          "label": "桫椤",
+          "image": "images/lab/lab-pl14-treefern.webp",
+          "bucket": "ancient_wood"
+        },
+        {
+          "id": "ironwood",
+          "label": "蚬木",
+          "image": "images/lab/lab-pl14-ironwood.webp",
+          "bucket": "ancient_wood"
+        },
+        {
+          "id": "parashorea2",
+          "label": "望天树",
+          "image": "images/lab/lab-pl14-parashorea.webp",
+          "bucket": "ancient_wood"
+        }
+      ]
+    }
+  ]
+}

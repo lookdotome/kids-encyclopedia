@@ -1,0 +1,111 @@
+{
+  "id": "lab-plant-16",
+  "subcategoryId": "sub-plant-16",
+  "title": "特殊植物本领小工坊",
+  "subtitle": "分清食虫植物、寄生植物和有毒植物，学会在野外保护自己。",
+  "badgeName": "植物安全小侦探",
+  "stages": [
+    {
+      "id": "st1",
+      "type": "classify",
+      "title": "第一关：食虫植物 vs 寄生植物",
+      "instruction": "茅膏菜和猪笼草会捕捉小昆虫补充营养；槲寄生、菟丝子和野菰则靠寄生在别的植物身上吸收养料。把它们分别放进对应的篮子吧！",
+      "audio": "audio/lab-plant-16-st1.mp3",
+      "buckets": [
+        {
+          "id": "carnivore",
+          "label": "食虫植物",
+          "hint": "茅膏菜、猪笼草"
+        },
+        {
+          "id": "parasite",
+          "label": "寄生植物",
+          "hint": "槲寄生、菟丝子、野菰"
+        }
+      ],
+      "items": [
+        {
+          "id": "sundew",
+          "label": "茅膏菜",
+          "image": "images/lab/lab-pl16-sundew.webp",
+          "bucket": "carnivore"
+        },
+        {
+          "id": "pitcher",
+          "label": "猪笼草",
+          "image": "images/lab/lab-pl16-pitcher.webp",
+          "bucket": "carnivore"
+        },
+        {
+          "id": "mistletoe",
+          "label": "槲寄生",
+          "image": "images/lab/lab-pl16-mistletoe.webp",
+          "bucket": "parasite"
+        },
+        {
+          "id": "dodder",
+          "label": "菟丝子",
+          "image": "images/lab/lab-pl16-dodder.webp",
+          "bucket": "parasite"
+        },
+        {
+          "id": "aeginetia",
+          "label": "野菰",
+          "image": "images/lab/lab-pl16-aeginetia.webp",
+          "bucket": "parasite"
+        }
+      ]
+    },
+    {
+      "id": "st2",
+      "type": "classify",
+      "title": "第二关：真实有毒或有害物种 vs 科学证实不存在的传说",
+      "instruction": "箭毒木、毒芹和红海束毛藻在自然界真实存在，需要远离或防范；原书记载的“吃人树奠柏”和“食人帮凶日轮花”已被现代植物学证实只是传说。把它们分开吧！",
+      "audio": "audio/lab-plant-16-st2.mp3",
+      "buckets": [
+        {
+          "id": "real_hazard",
+          "label": "真实存在的有毒或有害生物",
+          "hint": "箭毒木、毒芹、红海束毛藻"
+        },
+        {
+          "id": "legend",
+          "label": "已被澄清的传说植物",
+          "hint": "奠柏、日轮花"
+        }
+      ],
+      "items": [
+        {
+          "id": "upas",
+          "label": "箭毒木",
+          "image": "images/lab/lab-pl16-upas.webp",
+          "bucket": "real_hazard"
+        },
+        {
+          "id": "hemlock",
+          "label": "毒芹",
+          "image": "images/lab/lab-pl16-hemlock.webp",
+          "bucket": "real_hazard"
+        },
+        {
+          "id": "redtide",
+          "label": "红海束毛藻",
+          "image": "images/lab/lab-pl16-redtide.webp",
+          "bucket": "real_hazard"
+        },
+        {
+          "id": "dianbai",
+          "label": "奠柏",
+          "image": "images/lab/lab-pl16-dianbai.webp",
+          "bucket": "legend"
+        },
+        {
+          "id": "sunflower_legend",
+          "label": "日轮花",
+          "image": "images/lab/lab-pl16-rilunhua.webp",
+          "bucket": "legend"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "sub-plant-15",
+  "subcategoryId": "sub-plant-15",
+  "title": "第 15 小单元巩固工坊：顽强生存的植物",
+  "subtitle": "完成 2 个顽强植物分类挑战：先看看它们住在哪里，再认出干旱时各自的本领！",
+  "badgeName": "顽强小勇士",
+  "stages": [
+    {
+      "id": "st-place",
+      "type": "classify",
+      "title": "第 1 关：住在干旱的地方，还是住在海边或高山石崖？",
+      "instruction": "把下面 4 种植物送进「干旱的沙漠或盐碱地」和「海边、高山或石崖」两个档案盒。",
+      "audio": "audio/lab-pl-15-st1.mp3",
+      "buckets": [
+        {
+          "id": "dry",
+          "label": "干旱的沙漠或盐碱地",
+          "hint": "雨水少，或者土地盐碱"
+        },
+        {
+          "id": "other",
+          "label": "海边、高山或石崖",
+          "hint": "海潮冲击，或寒冷的高山、干旱的石崖"
+        }
+      ],
+      "items": [
+        {
+          "id": "cactus",
+          "label": "仙人掌（沙漠生灵）",
+          "bucketId": "dry",
+          "image": "images/lab/lab-pl15-cactus.webp",
+          "fact": "仙人掌能在被称为“不毛之地”的沙漠里傲然生存，叶退化成针状，茎肥厚多汁。"
+        },
+        {
+          "id": "daisy",
+          "label": "短命菊（来去匆匆）",
+          "bucketId": "dry",
+          "image": "images/lab/lab-pl15-daisy.webp",
+          "fact": "短命菊生活在非洲撒哈拉大沙漠中，寿命还不到一个月。"
+        },
+        {
+          "id": "mangrove",
+          "label": "红树（海岸卫士）",
+          "bucketId": "other",
+          "image": "images/lab/lab-pl15-mangrove.webp",
+          "fact": "红树生长在热带、亚热带海岸泥沼地带，有发达的支柱根。"
+        },
+        {
+          "id": "spikemoss",
+          "label": "卷柏（九死还魂草）",
+          "bucketId": "other",
+          "image": "images/lab/lab-pl15-spikemoss.webp",
+          "fact": "卷柏生长在峭壁石崖上，干旱时小枝卷缩起来，内卷如拳。"
+        }
+      ],
+      "successText": "分对了！仙人掌和短命菊住在干旱的沙漠里；红树住在海岸泥沼，卷柏住在峭壁石崖上。",
+      "successAudio": "audio/lab-pl-15-st1-ok.mp3",
+      "wrongHint": "仙人掌和短命菊生活在干旱的沙漠。红树长在海岸泥沼，卷柏长在峭壁石崖上。",
+      "wrongAudio": "audio/lab-pl-15-st1-wrong.mp3"
+    },
+    {
+      "id": "st-skill",
+      "type": "classify",
+      "title": "第 2 关：干旱时卷缩或落叶，还是叶子变得很小？",
+      "instruction": "把下面 4 种植物送进「卷缩身体或舍掉枝叶」和「叶子变得很小」两个档案盒。",
+      "audio": "audio/lab-pl-15-st2.mp3",
+      "buckets": [
+        {
+          "id": "save",
+          "label": "卷缩身体或舍掉枝叶",
+          "hint": "减少水分蒸发，等雨水再来"
+        },
+        {
+          "id": "small",
+          "label": "叶子变得很小",
+          "hint": "叶子退化成针状，或小得像鳞片"
+        }
+      ],
+      "items": [
+        {
+          "id": "spikemoss2",
+          "label": "卷柏（小枝内卷如拳）",
+          "bucketId": "save",
+          "image": "images/lab/lab-pl15-spikemoss.webp",
+          "fact": "天气干旱时，卷柏的小枝卷缩起来，内卷如拳，用来保持水分。"
+        },
+        {
+          "id": "tortoise",
+          "label": "龟甲草（舍叶保本）",
+          "bucketId": "save",
+          "image": "images/lab/lab-pl15-tortoise.webp",
+          "fact": "干旱季节，龟甲草繁茂的枝叶枯萎落掉，只留龟壳似的短茎活命。"
+        },
+        {
+          "id": "cactus2",
+          "label": "仙人掌（叶退化成针状）",
+          "bucketId": "small",
+          "image": "images/lab/lab-pl15-cactus.webp",
+          "fact": "仙人掌在干旱的环境中，叶退化成针状，以减少水分的蒸腾。"
+        },
+        {
+          "id": "tamarisk",
+          "label": "柽柳（叶小如鳞片）",
+          "bucketId": "small",
+          "image": "images/lab/lab-pl15-tamarisk.webp",
+          "fact": "柽柳的叶子很小，像鳞片一样密生于枝上，每个叶子只有 1—3 毫米长。"
+        }
+      ],
+      "successText": "太棒了！卷柏会卷缩身体，龟甲草会舍掉枝叶；仙人掌的叶退化成针状，柽柳的叶子小得像鳞片。",
+      "successAudio": "audio/lab-pl-15-st2-ok.mp3",
+      "wrongHint": "卷柏干旱时小枝卷缩如拳，龟甲草会落掉枝叶。仙人掌的叶退化成针状，柽柳的叶子只有 1—3 毫米长。",
+      "wrongAudio": "audio/lab-pl-15-st2-wrong.mp3"
+    }
+  ]
+}

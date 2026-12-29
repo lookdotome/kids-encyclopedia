@@ -1,0 +1,115 @@
+{
+  "id": "sub-plant-17",
+  "subcategoryId": "sub-plant-17",
+  "title": "第 17 小单元巩固工坊：奇异的植物",
+  "subtitle": "完成 2 个奇异植物分类挑战：先认出提供食物和帮人存水报天气的树，再分清会动会钻土和有特殊伙伴的植物！",
+  "badgeName": "奇树探索家",
+  "stages": [
+    {
+      "id": "st-gift",
+      "type": "classify",
+      "title": "第 1 关：产食物和糖浆，还是存水报天气？",
+      "instruction": "把下面 4 种奇特的树送进「产食物或糖浆」和「存水塔或气象树」两个档案盒。",
+      "audio": "audio/lab-pl-17-st1.mp3",
+      "buckets": [
+        {
+          "id": "food",
+          "label": "产食物或糖浆",
+          "hint": "能烤出像面包的果子，或流出甜树汁"
+        },
+        {
+          "id": "helper",
+          "label": "存水塔或气象树",
+          "hint": "大树干能贮存很多水，或叶子随天气变色"
+        }
+      ],
+      "items": [
+        {
+          "id": "breadfruit",
+          "label": "面包树（结“面包”的树）",
+          "bucketId": "food",
+          "image": "images/lab/lab-pl17-breadfruit.webp",
+          "fact": "面包果富含淀粉，放在火上烘烤到黄色，风味和面包差不多。"
+        },
+        {
+          "id": "maple",
+          "label": "糖槭（流糖浆的树）",
+          "bucketId": "food",
+          "image": "images/lab/lab-pl17-maple.webp",
+          "fact": "春天在糖槭树干上打孔插管，收集树液可以熬出香甜如蜜的枫糖。"
+        },
+        {
+          "id": "bottle",
+          "label": "纺锤树（绿色水塔）",
+          "bucketId": "helper",
+          "image": "images/lab/lab-pl17-bottle.webp",
+          "fact": "纺锤树中间膨大，雨季尽量吸水贮存，一棵大树可贮水 2 吨之多。"
+        },
+        {
+          "id": "oak",
+          "label": "青冈栎（气象树）",
+          "bucketId": "helper",
+          "image": "images/lab/lab-pl17-oak.webp",
+          "fact": "青冈栎在长期干旱后大雨来临前树叶会变红，雨过天晴又变回深绿。"
+        }
+      ],
+      "successText": "分对了！面包树和糖槭能提供食物和枫糖；纺锤树像绿色水塔，青冈栎会随天气变色。",
+      "successAudio": "audio/lab-pl-17-st1-ok.mp3",
+      "wrongHint": "面包树烤熟像面包，糖槭能熬枫糖；纺锤树能存水，青冈栎的叶子会随天气变色。",
+      "wrongAudio": "audio/lab-pl-17-st1-wrong.mp3"
+    },
+    {
+      "id": "st-action",
+      "type": "classify",
+      "title": "第 2 关：会自己翻身钻土，还是请蚂蚁守卫或披白纱？",
+      "instruction": "把下面 4 种奇异生物送进「会自己翻身或钻土」和「请蚂蚁守卫或披上白纱」两个档案盒。",
+      "audio": "audio/lab-pl-17-st2.mp3",
+      "buckets": [
+        {
+          "id": "move",
+          "label": "会自己翻身或钻土",
+          "hint": "靠叶片、小根或螺旋细柄慢慢移动"
+        },
+        {
+          "id": "special",
+          "label": "请蚂蚁守卫或披白纱",
+          "hint": "和益蚁共生，或菌盖下抖落白色透明罩纱"
+        }
+      ],
+      "items": [
+        {
+          "id": "houseleek",
+          "label": "长生草（翻筋斗草）",
+          "bucketId": "move",
+          "image": "images/lab/lab-pl17-houseleek.webp",
+          "fact": "长生草的小莲座滚落到地上，能靠叶片生长或小根拉动自己翻身。"
+        },
+        {
+          "id": "stipa",
+          "label": "钻草（自动播种机）",
+          "bucketId": "move",
+          "image": "images/lab/lab-pl17-stipa.webp",
+          "fact": "钻草果实的螺旋细柄随干湿变化来回旋转，加上倒刺阻拦，能自己钻进土里。"
+        },
+        {
+          "id": "cecropia",
+          "label": "蚁栖树（与益蚁共生）",
+          "bucketId": "special",
+          "image": "images/lab/lab-pl17-cecropia.webp",
+          "fact": "蚁栖树中空树干给益蚁当房子、叶柄长出小球当食物，益蚁则帮它赶走害虫。"
+        },
+        {
+          "id": "veil",
+          "label": "钟状菌（罩纱女人）",
+          "bucketId": "special",
+          "image": "images/lab/lab-pl17-veil.webp",
+          "fact": "钟状菌长得极快，金黄色菌盖下会抖落一层白色透明的网状罩纱。"
+        }
+      ],
+      "successText": "太棒了！长生草会翻身，钻草会自己钻土；蚁栖树和益蚁共生，钟状菌披着漂亮的白色网状罩纱。",
+      "successAudio": "audio/lab-pl-17-st2-ok.mp3",
+      "wrongHint": "长生草会自己翻身，钻草会自己钻土；蚁栖树请益蚁当保镖，钟状菌会抖落白色罩纱。",
+      "wrongAudio": "audio/lab-pl-17-st2-wrong.mp3"
+    }
+  ]
+}

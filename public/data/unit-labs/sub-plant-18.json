@@ -1,0 +1,135 @@
+{
+  "id": "lab-plant-18",
+  "subcategoryId": "sub-plant-18",
+  "title": "吉祥美好植物小工坊",
+  "subtitle": "记住9种象征英雄、和平、福寿、吉祥和情谊的美好植物。",
+  "badgeName": "花语文化小博士",
+  "stages": [
+    {
+      "id": "st1",
+      "type": "classify",
+      "title": "第一关：高大乔木 vs 低矮草本",
+      "instruction": "木棉、白桦、橄榄、桃树和垂柳都是木本乔木；吉祥草、万年青和勿忘我是草本植物。把它们分到对应的篮子里吧！",
+      "audio": "audio/lab-plant-18-st1.mp3",
+      "buckets": [
+        {
+          "id": "tree",
+          "label": "木本乔木",
+          "hint": "木棉、白桦、橄榄、桃树、垂柳"
+        },
+        {
+          "id": "herb",
+          "label": "草本花卉",
+          "hint": "吉祥草、万年青、勿忘我"
+        }
+      ],
+      "items": [
+        {
+          "id": "kapok",
+          "label": "木棉",
+          "image": "images/lab/lab-pl18-kapok.webp",
+          "bucket": "tree"
+        },
+        {
+          "id": "birch",
+          "label": "白桦",
+          "image": "images/lab/lab-pl18-birch.webp",
+          "bucket": "tree"
+        },
+        {
+          "id": "olive",
+          "label": "橄榄",
+          "image": "images/lab/lab-pl18-olive.webp",
+          "bucket": "tree"
+        },
+        {
+          "id": "peach",
+          "label": "桃树",
+          "image": "images/lab/lab-pl18-peach.webp",
+          "bucket": "tree"
+        },
+        {
+          "id": "willow",
+          "label": "垂柳",
+          "image": "images/lab/lab-pl18-willow.webp",
+          "bucket": "tree"
+        },
+        {
+          "id": "reineckea",
+          "label": "吉祥草",
+          "image": "images/lab/lab-pl18-reineckea.webp",
+          "bucket": "herb"
+        },
+        {
+          "id": "rohdea",
+          "label": "万年青",
+          "image": "images/lab/lab-pl18-rohdea.webp",
+          "bucket": "herb"
+        },
+        {
+          "id": "forgetmenot",
+          "label": "勿忘我",
+          "image": "images/lab/lab-pl18-forgetmenot.webp",
+          "bucket": "herb"
+        }
+      ]
+    },
+    {
+      "id": "st2",
+      "type": "classify",
+      "title": "第二关：象征福寿吉祥 vs 象征和平或情谊",
+      "instruction": "桃树象征福寿，吉祥草象征吉祥如意，万年青象征吉祥长寿；橄榄象征和平，红豆和勿忘我象征相思与情谊。来分一分吧！",
+      "audio": "audio/lab-plant-18-st2.mp3",
+      "buckets": [
+        {
+          "id": "luck",
+          "label": "福寿与吉祥",
+          "hint": "桃树、吉祥草、万年青"
+        },
+        {
+          "id": "peace_love",
+          "label": "和平与情谊",
+          "hint": "橄榄、红豆、勿忘我"
+        }
+      ],
+      "items": [
+        {
+          "id": "peach2",
+          "label": "桃树",
+          "image": "images/lab/lab-pl18-peach.webp",
+          "bucket": "luck"
+        },
+        {
+          "id": "reineckea2",
+          "label": "吉祥草",
+          "image": "images/lab/lab-pl18-reineckea.webp",
+          "bucket": "luck"
+        },
+        {
+          "id": "rohdea2",
+          "label": "万年青",
+          "image": "images/lab/lab-pl18-rohdea.webp",
+          "bucket": "luck"
+        },
+        {
+          "id": "olive2",
+          "label": "橄榄",
+          "image": "images/lab/lab-pl18-olive.webp",
+          "bucket": "peace_love"
+        },
+        {
+          "id": "redbean",
+          "label": "红豆",
+          "image": "images/lab/lab-pl18-redbean.webp",
+          "bucket": "peace_love"
+        },
+        {
+          "id": "forgetmenot2",
+          "label": "勿忘我",
+          "image": "images/lab/lab-pl18-forgetmenot.webp",
+          "bucket": "peace_love"
+        }
+      ]
+    }
+  ]
+}

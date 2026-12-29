@@ -1,0 +1,115 @@
+{
+  "id": "sub-plant-13",
+  "subcategoryId": "sub-plant-13",
+  "title": "第 13 小单元巩固工坊：能净化环境的植物",
+  "subtitle": "完成 2 个净化植物分类挑战：先分清水里还是陆地上，再认出它们各自的本领！",
+  "badgeName": "环保小卫士",
+  "stages": [
+    {
+      "id": "st-place",
+      "type": "classify",
+      "title": "第 1 关：住在水里，还是长在陆地上？",
+      "instruction": "把下面 4 种植物送进「漂在水中」和「长在陆地」两个档案盒。",
+      "audio": "audio/lab-pl-13-st1.mp3",
+      "buckets": [
+        {
+          "id": "water",
+          "label": "漂在水中",
+          "hint": "叶柄有气囊，能直立或漂浮"
+        },
+        {
+          "id": "land",
+          "label": "长在陆地",
+          "hint": "灌木或乔木，长在陆地上"
+        }
+      ],
+      "items": [
+        {
+          "id": "hyacinth",
+          "label": "水葫芦（叶柄膨大如葫芦）",
+          "bucketId": "water",
+          "image": "images/lab/lab-pl13-hyacinth.webp",
+          "fact": "水葫芦茎中海绵组织发达，能成为直立或漂浮草本植物，最大的贡献是净化污水。"
+        },
+        {
+          "id": "hibiscus",
+          "label": "木槿（天然解毒机）",
+          "bucketId": "land",
+          "image": "images/lab/lab-pl13-hibiscus.webp",
+          "fact": "木槿是锦葵科落叶灌木，能把有毒物质在体内分解。"
+        },
+        {
+          "id": "elm",
+          "label": "榆（粉尘过滤器）",
+          "bucketId": "land",
+          "image": "images/lab/lab-pl13-elm.webp",
+          "fact": "榆是榆科落叶乔木，叶片能过滤空气中的尘埃。"
+        },
+        {
+          "id": "box",
+          "label": "黄杨（常绿净化器）",
+          "bucketId": "land",
+          "image": "images/lab/lab-pl13-box.webp",
+          "fact": "黄杨是常绿灌木或小乔木，叶片有较厚的角质层，能抗多种有毒气体。"
+        }
+      ],
+      "successText": "分对了！水葫芦漂在水中净化污水；木槿、榆和黄杨长在陆地上。",
+      "successAudio": "audio/lab-pl-13-st1-ok.mp3",
+      "wrongHint": "水葫芦是漂浮草本；木槿、榆和黄杨都长在陆地上。",
+      "wrongAudio": "audio/lab-pl-13-st1-wrong.mp3"
+    },
+    {
+      "id": "st-skill",
+      "type": "classify",
+      "title": "第 2 关：降低噪声，还是监测污染？",
+      "instruction": "把下面 4 种植物送进「帮助降低噪声」和「监测或抵抗污染」两个档案盒。想一想珊瑚树、女贞各自最出名的本领。",
+      "audio": "audio/lab-pl-13-st2.mp3",
+      "buckets": [
+        {
+          "id": "sound",
+          "label": "帮助降低噪声",
+          "hint": "枝叶密集，树冠能吸音"
+        },
+        {
+          "id": "monitor",
+          "label": "监测或抵抗毒气",
+          "hint": "对污染敏感，或能抗有毒气体"
+        }
+      ],
+      "items": [
+        {
+          "id": "coral",
+          "label": "珊瑚树（绿色消声器）",
+          "bucketId": "sound",
+          "image": "images/lab/lab-pl13-coral.webp",
+          "fact": "珊瑚树是降低噪声的理想树种之一，红色核果像珊瑚串珠。"
+        },
+        {
+          "id": "privet",
+          "label": "女贞（汞污染监测兵）",
+          "bucketId": "monitor",
+          "image": "images/lab/lab-pl13-privet.webp",
+          "fact": "女贞对汞蒸气很敏感，受熏后叶、茎和花会变成棕色或黑色。"
+        },
+        {
+          "id": "oleander",
+          "label": "夹竹桃（抗污降毒木）",
+          "bucketId": "monitor",
+          "image": "images/lab/lab-pl13-oleander.webp",
+          "fact": "夹竹桃在二氧化硫强污染的环境中仍能枝繁叶茂，但全身有毒。"
+        },
+        {
+          "id": "paulownia",
+          "label": "泡桐（天然吸尘器）",
+          "bucketId": "monitor",
+          "image": "images/lab/lab-pl13-paulownia.webp",
+          "fact": "泡桐叶大多毛，分泌粘液，能吸附粉尘净化空气。"
+        }
+      ],
+      "successText": "太棒了！珊瑚树帮助降低噪声；女贞能监测汞污染，夹竹桃和泡桐能抵抗或吸附污染。",
+      "successAudio": "audio/lab-pl-13-st2-ok.mp3",
+      "wrongHint": "珊瑚树是绿色消声器。女贞是汞污染监测兵；夹竹桃和泡桐能在污染环境中抗污、吸尘。",
+      "wrongAudio": "audio/lab-pl-13-st2-wrong.mp3"
+    }
+  ]
+}

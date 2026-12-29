@@ -1,0 +1,106 @@
+{
+  "id": "sub-plant-19",
+  "volumeId": "nature",
+  "categoryId": "cat-plants",
+  "title": "植物之最冠军榜",
+  "subtitle": "帮 8 位植物界的世界冠军找到对应的荣誉奖台吧！",
+  "badge": "植物王国 · 十九、植物之最",
+  "stages": [
+    {
+      "id": "st1",
+      "type": "classify",
+      "prompt": "第一关：把“高大粗壮的树冠/身材冠军”和“奇特的巨型花朵冠军”分开放好！",
+      "audio": "audio/lab-pl-19-st1.mp3",
+      "buckets": [
+        {
+          "id": "tree",
+          "label": "高大粗壮的树木冠军",
+          "hint": "树干最高或最粗"
+        },
+        {
+          "id": "flower",
+          "label": "超大的花朵或花序冠军",
+          "hint": "单朵花最大或花序最大"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "杏仁桉",
+          "image": "images/lab/lab-pl19-eucalyptus.webp",
+          "bucket": "tree"
+        },
+        {
+          "id": "i2",
+          "label": "百骑大栗树",
+          "image": "images/lab/lab-pl19-chestnut.webp",
+          "bucket": "tree"
+        },
+        {
+          "id": "i3",
+          "label": "大王花",
+          "image": "images/lab/lab-pl19-rafflesia.webp",
+          "bucket": "flower"
+        },
+        {
+          "id": "i4",
+          "label": "巨魔芋",
+          "image": "images/lab/lab-pl19-titan.webp",
+          "bucket": "flower"
+        }
+      ],
+      "feedbackOk": "答对啦！杏仁桉是最高的树，百骑大栗树是最粗的树；大王花是最大的单朵花，巨魔芋是花序之王！",
+      "audioOk": "audio/lab-pl-19-st1-ok.mp3",
+      "feedbackWrong": "再想想：哪两种是高大或粗壮的大树，哪两种是靠巨型花朵或花序拿冠军的呢？",
+      "audioWrong": "audio/lab-pl-19-st1-wrong.mp3"
+    },
+    {
+      "id": "st2",
+      "type": "classify",
+      "prompt": "第二关：分清“活了上千年的长寿冠军”和“轻得惊人或小得惊人的冠军”！",
+      "audio": "audio/lab-pl-19-st2.mp3",
+      "buckets": [
+        {
+          "id": "old",
+          "label": "古老或沉睡千年的长寿冠军",
+          "hint": "树龄最古老或种子寿命最长"
+        },
+        {
+          "id": "tiny",
+          "label": "极轻或极小的冠军",
+          "hint": "木材最轻或有花植物最小"
+        }
+      ],
+      "items": [
+        {
+          "id": "j1",
+          "label": "银杏",
+          "image": "images/lab/lab-pl19-ginkgo.webp",
+          "bucket": "old"
+        },
+        {
+          "id": "j2",
+          "label": "古莲子",
+          "image": "images/lab/lab-pl19-lotusseed.webp",
+          "bucket": "old"
+        },
+        {
+          "id": "j3",
+          "label": "轻木",
+          "image": "images/lab/lab-pl19-balsa.webp",
+          "bucket": "tiny"
+        },
+        {
+          "id": "j4",
+          "label": "无根萍",
+          "image": "images/lab/lab-pl19-wolffia.webp",
+          "bucket": "tiny"
+        }
+      ],
+      "feedbackOk": "全对！银杏是与恐龙同代的古老活化石，古莲子沉睡千年还能开花；轻木是世界上最轻的树木，无根萍是最小的有花植物！",
+      "audioOk": "audio/lab-pl-19-st2-ok.mp3",
+      "feedbackWrong": "再检查一下：银杏和古莲子靠长寿出名，轻木和无根萍分别是极轻和极小的冠军哦！",
+      "audioWrong": "audio/lab-pl-19-st2-wrong.mp3"
+    }
+  ]
+}

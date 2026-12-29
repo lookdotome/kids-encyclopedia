@@ -1,0 +1,115 @@
+{
+  "id": "sub-plant-09",
+  "subcategoryId": "sub-plant-09",
+  "title": "第 9 小单元巩固工坊：中国十大名花",
+  "subtitle": "完成 2 个名花分类挑战：先分清开花季节，再分清它们生长的地方！",
+  "badgeName": "名花小园丁",
+  "stages": [
+    {
+      "id": "st-season",
+      "type": "classify",
+      "title": "第 1 关：冬天和早春开，还是秋天开？",
+      "instruction": "把下面 4 种名花送进「冬天和早春开放」和「秋天开放」两个档案盒。",
+      "audio": "audio/lab-pl-09-st1.mp3",
+      "buckets": [
+        {
+          "id": "winter",
+          "label": "冬天和早春开放",
+          "hint": "冒着寒冷开花，或在寒冬清水里开花"
+        },
+        {
+          "id": "autumn",
+          "label": "秋天开放",
+          "hint": "金秋时节开花，或被称作寒秋之魂"
+        }
+      ],
+      "items": [
+        {
+          "id": "plum",
+          "label": "梅花（先叶开放的岁寒三友）",
+          "bucketId": "winter",
+          "image": "images/lab/lab-pl9-plum.webp",
+          "fact": "梅花不畏严寒，常常在叶子长出之前就开花，有清香。"
+        },
+        {
+          "id": "narcissus",
+          "label": "水仙（寒冬腊月清水里开花）",
+          "bucketId": "winter",
+          "image": "images/lab/lab-pl9-narcissus.webp",
+          "fact": "水仙被称为寒冬仙女，能在一碟清水中展开叶片、开出素雅的花。"
+        },
+        {
+          "id": "chrys",
+          "label": "菊花（不畏霜寒的寒秋之魂）",
+          "bucketId": "autumn",
+          "image": "images/lab/lab-pl9-chrys.webp",
+          "fact": "菊花不畏霜寒，品种以秋菊为主，与梅、兰、竹并称四君子。"
+        },
+        {
+          "id": "osmanthus",
+          "label": "桂花（金秋时节浓香的娇子）",
+          "bucketId": "autumn",
+          "image": "images/lab/lab-pl9-osmanthus.webp",
+          "fact": "桂花以金黄的花色和浓郁的花香，被推崇为金秋娇子。"
+        }
+      ],
+      "successText": "分对了！梅花和水仙在寒冷时节开放；菊花和桂花是秋天的名花。",
+      "successAudio": "audio/lab-pl-09-st1-ok.mp3",
+      "wrongHint": "梅花先叶开放、水仙在寒冬清水里开花；菊花和桂花都在秋天最有名。",
+      "wrongAudio": "audio/lab-pl-09-st1-wrong.mp3"
+    },
+    {
+      "id": "st-place",
+      "type": "classify",
+      "title": "第 2 关：长在水里，还是长在陆地枝头？",
+      "instruction": "把下面 4 种名花送进「水中开放」和「陆地枝头开放」两个档案盒。",
+      "audio": "audio/lab-pl-09-st2.mp3",
+      "buckets": [
+        {
+          "id": "water",
+          "label": "水中开放",
+          "hint": "地下茎长在湖塘泥里，花挺出水面"
+        },
+        {
+          "id": "land",
+          "label": "陆地枝头开放",
+          "hint": "长在陆地的灌木或小乔木枝头"
+        }
+      ],
+      "items": [
+        {
+          "id": "lotus",
+          "label": "荷花（出淤泥而不染的水中芙蓉）",
+          "bucketId": "water",
+          "image": "images/lab/lab-pl9-lotus.webp",
+          "fact": "荷花的地下茎莲鞭长在湖塘泥中，叶片和花茎挺立于水面之上。"
+        },
+        {
+          "id": "peony",
+          "label": "牡丹（洛阳花会里的花中之王）",
+          "bucketId": "land",
+          "image": "images/lab/lab-pl9-peony.webp",
+          "fact": "牡丹是灌木，花朵单生枝端，被誉为花中之王、国色天香。"
+        },
+        {
+          "id": "rose",
+          "label": "月季（花期很长的花中皇后）",
+          "bucketId": "land",
+          "image": "images/lab/lab-pl9-rose.webp",
+          "fact": "月季是蔷薇科小灌木，从 2 月到 12 月都会陆续开花。"
+        },
+        {
+          "id": "camellia",
+          "label": "山茶（终年亮绿的花中珍品）",
+          "bucketId": "land",
+          "image": "images/lab/lab-pl9-camellia.webp",
+          "fact": "山茶是常绿小乔木或小灌木，叶片革质，花朵艳丽。"
+        }
+      ],
+      "successText": "太棒了！荷花挺出水面开放；牡丹、月季和山茶都开在陆地的枝头。",
+      "successAudio": "audio/lab-pl-09-st2-ok.mp3",
+      "wrongHint": "荷花长在湖塘里；牡丹、月季和山茶都是陆地上的木本花卉。",
+      "wrongAudio": "audio/lab-pl-09-st2-wrong.mp3"
+    }
+  ]
+}

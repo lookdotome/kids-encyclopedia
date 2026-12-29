@@ -1,0 +1,115 @@
+{
+  "id": "sub-plant-11",
+  "subcategoryId": "sub-plant-11",
+  "title": "第 11 小单元巩固工坊：世界五大庭园树木",
+  "subtitle": "完成 2 个庭园树木分类挑战：先分清落叶还是常绿，再分清是不是中国特产！",
+  "badgeName": "庭园小树友",
+  "stages": [
+    {
+      "id": "st-leaf",
+      "type": "classify",
+      "title": "第 1 关：秋天落叶，还是四季常绿？",
+      "instruction": "把下面 4 种庭园树木送进「秋天落叶」和「四季常绿」两个档案盒。",
+      "audio": "audio/lab-pl-11-st1.mp3",
+      "buckets": [
+        {
+          "id": "deciduous",
+          "label": "秋天落叶",
+          "hint": "落叶乔木，秋后叶子变金黄再落下"
+        },
+        {
+          "id": "evergreen",
+          "label": "四季常绿",
+          "hint": "常绿乔木，叶子常绿不凋"
+        }
+      ],
+      "items": [
+        {
+          "id": "golden",
+          "label": "金钱松（秋叶圆如铜钱）",
+          "bucketId": "deciduous",
+          "image": "images/lab/lab-pl11-golden.webp",
+          "fact": "金钱松是落叶乔木，短枝上的叶子秋后变金黄色，圆如铜钱。"
+        },
+        {
+          "id": "cedar",
+          "label": "雪松（分层叠翠的风景树皇后）",
+          "bucketId": "evergreen",
+          "image": "images/lab/lab-pl11-cedar.webp",
+          "fact": "雪松是常绿乔木，树冠塔形，针叶分层叠翠。"
+        },
+        {
+          "id": "sequoia",
+          "label": "巨杉（高耸入云的世界爷）",
+          "bucketId": "evergreen",
+          "image": "images/lab/lab-pl11-sequoia.webp",
+          "fact": "巨杉是常绿大乔木，鳞状短叶辐射伸展，常绿不凋。"
+        },
+        {
+          "id": "umbrella",
+          "label": "金松（仪态万方的伞松）",
+          "bucketId": "evergreen",
+          "image": "images/lab/lab-pl11-umbrella.webp",
+          "fact": "金松是常绿乔木，树形端正，叶子有两种类型。"
+        }
+      ],
+      "successText": "分对了！金钱松秋天落叶；雪松、巨杉和金松四季常绿。",
+      "successAudio": "audio/lab-pl-11-st1-ok.mp3",
+      "wrongHint": "金钱松是落叶乔木；雪松、巨杉和金松都是常绿乔木。",
+      "wrongAudio": "audio/lab-pl-11-st1-wrong.mp3"
+    },
+    {
+      "id": "st-home",
+      "type": "classify",
+      "title": "第 2 关：中国特产，还是原产外国？",
+      "instruction": "把下面 4 种庭园树木送进「中国特产」和「原产外国」两个档案盒。",
+      "audio": "audio/lab-pl-11-st2.mp3",
+      "buckets": [
+        {
+          "id": "china",
+          "label": "中国特产",
+          "hint": "我国特产，全世界唯一的一种"
+        },
+        {
+          "id": "abroad",
+          "label": "原产外国",
+          "hint": "故乡在喜马拉雅、美洲、日本或大洋洲"
+        }
+      ],
+      "items": [
+        {
+          "id": "golden2",
+          "label": "金钱松（我国特产树种）",
+          "bucketId": "china",
+          "image": "images/lab/lab-pl11-golden.webp",
+          "fact": "金钱松是我国特产树种，也是全世界唯一的一种。"
+        },
+        {
+          "id": "cedar2",
+          "label": "雪松（故乡在喜马拉雅一带）",
+          "bucketId": "abroad",
+          "image": "images/lab/lab-pl11-cedar.webp",
+          "fact": "雪松的故乡在印度喜马拉雅山的西北和阿富汗一带。"
+        },
+        {
+          "id": "sequoia2",
+          "label": "巨杉（留在美国加利福尼亚）",
+          "bucketId": "abroad",
+          "image": "images/lab/lab-pl11-sequoia.webp",
+          "fact": "巨杉经过冰川之后，只在美国加利福尼亚内华达山脉西坡留下小片。"
+        },
+        {
+          "id": "araucaria",
+          "label": "南洋杉（原产大洋洲东南沿海）",
+          "bucketId": "abroad",
+          "image": "images/lab/lab-pl11-araucaria.webp",
+          "fact": "南洋杉原产大洋洲东南沿海地区，我国南方也有栽植。"
+        }
+      ],
+      "successText": "太棒了！金钱松是中国特产；雪松、巨杉和南洋杉原产外国。",
+      "successAudio": "audio/lab-pl-11-st2-ok.mp3",
+      "wrongHint": "金钱松是我国特产；雪松来自喜马拉雅一带，巨杉留在美国，南洋杉原产大洋洲。",
+      "wrongAudio": "audio/lab-pl-11-st2-wrong.mp3"
+    }
+  ]
+}

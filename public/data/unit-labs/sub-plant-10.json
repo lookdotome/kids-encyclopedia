@@ -1,0 +1,183 @@
+{
+  "id": "lab-plant-10",
+  "subcategoryId": "sub-plant-10",
+  "title": "世界国花分类小工坊",
+  "subtitle": "认识各国国花，看看它们是长在树上、灌木上，还是草本植物上。",
+  "badgeName": "国花小使者",
+  "stages": [
+    {
+      "id": "st1",
+      "type": "classify",
+      "title": "第一关：木本的国花 vs 草本的国花",
+      "instruction": "梅花、樱花、金合欢是乔木，玫瑰、茉莉、石榴是灌木或小乔木；郁金香、矢车菊、睡莲、鸢尾、雏菊和虞美人是草本。把它们分别送进对应的篮子吧！",
+      "audio": "audio/lab-plant-10-st1.mp3",
+      "buckets": [
+        {
+          "id": "woody",
+          "label": "木本：乔木或灌木",
+          "hint": "梅花、玫瑰、樱花、茉莉、石榴花、金合欢"
+        },
+        {
+          "id": "herb",
+          "label": "草本花卉",
+          "hint": "郁金香、矢车菊、睡莲、鸢尾、雏菊、虞美人"
+        }
+      ],
+      "items": [
+        {
+          "id": "plum",
+          "label": "梅花",
+          "image": "images/lab/lab-pl10-plum.webp",
+          "bucket": "woody"
+        },
+        {
+          "id": "rose",
+          "label": "玫瑰",
+          "image": "images/lab/lab-pl10-rose.webp",
+          "bucket": "woody"
+        },
+        {
+          "id": "cherry",
+          "label": "樱花",
+          "image": "images/lab/lab-pl10-cherry.webp",
+          "bucket": "woody"
+        },
+        {
+          "id": "jasmine",
+          "label": "茉莉",
+          "image": "images/lab/lab-pl10-jasmine.webp",
+          "bucket": "woody"
+        },
+        {
+          "id": "pomegranate",
+          "label": "石榴花",
+          "image": "images/lab/lab-pl10-pomegranate.webp",
+          "bucket": "woody"
+        },
+        {
+          "id": "wattle",
+          "label": "金合欢",
+          "image": "images/lab/lab-pl10-wattle.webp",
+          "bucket": "woody"
+        },
+        {
+          "id": "tulip",
+          "label": "郁金香",
+          "image": "images/lab/lab-pl10-tulip.webp",
+          "bucket": "herb"
+        },
+        {
+          "id": "cornflower",
+          "label": "矢车菊",
+          "image": "images/lab/lab-pl10-cornflower.webp",
+          "bucket": "herb"
+        },
+        {
+          "id": "waterlily",
+          "label": "睡莲",
+          "image": "images/lab/lab-pl10-waterlily.webp",
+          "bucket": "herb"
+        },
+        {
+          "id": "iris",
+          "label": "鸢尾",
+          "image": "images/lab/lab-pl10-iris.webp",
+          "bucket": "herb"
+        },
+        {
+          "id": "daisy",
+          "label": "雏菊",
+          "image": "images/lab/lab-pl10-daisy.webp",
+          "bucket": "herb"
+        },
+        {
+          "id": "poppy",
+          "label": "虞美人",
+          "image": "images/lab/lab-pl10-poppy.webp",
+          "bucket": "herb"
+        }
+      ]
+    },
+    {
+      "id": "st2",
+      "type": "classify",
+      "title": "第二关：亚洲的国花 vs 欧洲的国花",
+      "instruction": "梅花是中华民族的象征，樱花是日本国花，茉莉是菲律宾国花，睡莲是泰国国花。郁金香、石榴花、矢车菊、鸢尾、雏菊和虞美人分别是荷兰、西班牙、德国、法国、意大利和比利时的国花。把它们分开吧！",
+      "audio": "audio/lab-plant-10-st2.mp3",
+      "buckets": [
+        {
+          "id": "asia",
+          "label": "亚洲国家的国花",
+          "hint": "梅花、樱花、茉莉、睡莲"
+        },
+        {
+          "id": "europe",
+          "label": "欧洲国家的国花",
+          "hint": "郁金香、石榴花、矢车菊、鸢尾、雏菊、虞美人"
+        }
+      ],
+      "items": [
+        {
+          "id": "plum2",
+          "label": "梅花",
+          "image": "images/lab/lab-pl10-plum.webp",
+          "bucket": "asia"
+        },
+        {
+          "id": "cherry2",
+          "label": "樱花",
+          "image": "images/lab/lab-pl10-cherry.webp",
+          "bucket": "asia"
+        },
+        {
+          "id": "jasmine2",
+          "label": "茉莉",
+          "image": "images/lab/lab-pl10-jasmine.webp",
+          "bucket": "asia"
+        },
+        {
+          "id": "waterlily2",
+          "label": "睡莲",
+          "image": "images/lab/lab-pl10-waterlily.webp",
+          "bucket": "asia"
+        },
+        {
+          "id": "tulip2",
+          "label": "郁金香",
+          "image": "images/lab/lab-pl10-tulip.webp",
+          "bucket": "europe"
+        },
+        {
+          "id": "pomegranate2",
+          "label": "石榴花",
+          "image": "images/lab/lab-pl10-pomegranate.webp",
+          "bucket": "europe"
+        },
+        {
+          "id": "cornflower2",
+          "label": "矢车菊",
+          "image": "images/lab/lab-pl10-cornflower.webp",
+          "bucket": "europe"
+        },
+        {
+          "id": "iris2",
+          "label": "鸢尾",
+          "image": "images/lab/lab-pl10-iris.webp",
+          "bucket": "europe"
+        },
+        {
+          "id": "daisy2",
+          "label": "雏菊",
+          "image": "images/lab/lab-pl10-daisy.webp",
+          "bucket": "europe"
+        },
+        {
+          "id": "poppy2",
+          "label": "虞美人",
+          "image": "images/lab/lab-pl10-poppy.webp",
+          "bucket": "europe"
+        }
+      ]
+    }
+  ]
+}

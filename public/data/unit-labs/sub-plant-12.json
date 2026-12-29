@@ -1,0 +1,123 @@
+{
+  "id": "lab-plant-12",
+  "subcategoryId": "sub-plant-12",
+  "title": "四季常青树木小工坊",
+  "subtitle": "认识松、柏、杉、樟、楠、冬青、檀香树和菩提树，看看它们为什么四季常青。",
+  "badgeName": "常青小园丁",
+  "stages": [
+    {
+      "id": "st1",
+      "type": "classify",
+      "title": "第一关：针叶树 vs 阔叶常青树",
+      "instruction": "松、柏、杉的叶子细长或成鳞片，是针叶树；樟、楠、冬青、檀香树和菩提树的叶子宽阔，是阔叶常青树。把它们分别送进对应的篮子吧！",
+      "audio": "audio/lab-plant-12-st1.mp3",
+      "buckets": [
+        {
+          "id": "needle",
+          "label": "针叶树",
+          "hint": "松、柏、杉"
+        },
+        {
+          "id": "broad",
+          "label": "阔叶常青树",
+          "hint": "樟、楠、冬青、檀香树、菩提树"
+        }
+      ],
+      "items": [
+        {
+          "id": "pine",
+          "label": "松",
+          "image": "images/lab/lab-pl12-pine.webp",
+          "bucket": "needle"
+        },
+        {
+          "id": "cypress",
+          "label": "柏",
+          "image": "images/lab/lab-pl12-cypress.webp",
+          "bucket": "needle"
+        },
+        {
+          "id": "fir",
+          "label": "杉",
+          "image": "images/lab/lab-pl12-fir.webp",
+          "bucket": "needle"
+        },
+        {
+          "id": "camphor",
+          "label": "樟",
+          "image": "images/lab/lab-pl12-camphor.webp",
+          "bucket": "broad"
+        },
+        {
+          "id": "nanmu",
+          "label": "楠",
+          "image": "images/lab/lab-pl12-nanmu.webp",
+          "bucket": "broad"
+        },
+        {
+          "id": "holly",
+          "label": "冬青",
+          "image": "images/lab/lab-pl12-holly.webp",
+          "bucket": "broad"
+        },
+        {
+          "id": "sandalwood",
+          "label": "檀香树",
+          "image": "images/lab/lab-pl12-sandalwood.webp",
+          "bucket": "broad"
+        },
+        {
+          "id": "bodhi",
+          "label": "菩提树",
+          "image": "images/lab/lab-pl12-bodhi.webp",
+          "bucket": "broad"
+        }
+      ]
+    },
+    {
+      "id": "st2",
+      "type": "classify",
+      "title": "第二关：木材有香气 vs 主要用来造林或做绿篱",
+      "instruction": "樟树和檀香树的木材有香气；松是造林先锋，冬青常被排成绿篱。把它们分开吧！",
+      "audio": "audio/lab-plant-12-st2.mp3",
+      "buckets": [
+        {
+          "id": "scent",
+          "label": "木材有香气",
+          "hint": "樟树能驱虫，檀香木清香四溢"
+        },
+        {
+          "id": "plant",
+          "label": "造林或绿篱",
+          "hint": "松是造林先锋，冬青常作绿篱"
+        }
+      ],
+      "items": [
+        {
+          "id": "camphor2",
+          "label": "樟",
+          "image": "images/lab/lab-pl12-camphor.webp",
+          "bucket": "scent"
+        },
+        {
+          "id": "sandalwood2",
+          "label": "檀香树",
+          "image": "images/lab/lab-pl12-sandalwood.webp",
+          "bucket": "scent"
+        },
+        {
+          "id": "pine2",
+          "label": "松",
+          "image": "images/lab/lab-pl12-pine.webp",
+          "bucket": "plant"
+        },
+        {
+          "id": "holly2",
+          "label": "冬青",
+          "image": "images/lab/lab-pl12-holly.webp",
+          "bucket": "plant"
+        }
+      ]
+    }
+  ]
+}

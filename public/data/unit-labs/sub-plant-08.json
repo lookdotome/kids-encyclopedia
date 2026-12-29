@@ -1,0 +1,147 @@
+{
+  "id": "lab-plant-08",
+  "subcategoryId": "sub-plant-08",
+  "title": "衣料纤维分类小工坊",
+  "subtitle": "认识棉花、桑、柞、大麻和苎麻，看看衣服的纤维是从种子、茎皮，还是从蚕茧来的。",
+  "badgeName": "纤维小工匠",
+  "stages": [
+    {
+      "id": "st1",
+      "type": "classify",
+      "title": "第一关：种子上的绒毛 vs 茎皮里的纤维",
+      "instruction": "棉花的纤维长在种子外面，大麻和苎麻的纤维长在茎的韧皮里。把它们分别送进对应的篮子吧！",
+      "audio": "audio/lab-plant-08-st1.mp3",
+      "buckets": [
+        {
+          "id": "seed",
+          "label": "种子纤维：棉花",
+          "hint": "棉桃吐出的绒毛长在种子外面"
+        },
+        {
+          "id": "bast",
+          "label": "茎皮纤维：大麻和苎麻",
+          "hint": "从茎部韧皮里剥出的长纤维"
+        }
+      ],
+      "items": [
+        {
+          "id": "cotton",
+          "label": "棉花",
+          "image": "images/lab/lab-pl8-cotton.webp",
+          "bucket": "seed"
+        },
+        {
+          "id": "cotton-boll",
+          "label": "吐絮的棉桃",
+          "image": "images/lab/lab-pl8-boll.webp",
+          "bucket": "seed"
+        },
+        {
+          "id": "color-cotton",
+          "label": "天然彩色棉",
+          "image": "images/lab/lab-pl8-color-cotton.webp",
+          "bucket": "seed"
+        },
+        {
+          "id": "cotton-seed",
+          "label": "带绒毛的棉籽",
+          "image": "images/lab/lab-pl8-cotton-seed.webp",
+          "bucket": "seed"
+        },
+        {
+          "id": "hemp",
+          "label": "大麻",
+          "image": "images/lab/lab-pl8-hemp.webp",
+          "bucket": "bast"
+        },
+        {
+          "id": "ramie",
+          "label": "苎麻",
+          "image": "images/lab/lab-pl8-ramie.webp",
+          "bucket": "bast"
+        },
+        {
+          "id": "hemp-fiber",
+          "label": "大麻韧皮纤维",
+          "image": "images/lab/lab-pl8-hemp-fiber.webp",
+          "bucket": "bast"
+        },
+        {
+          "id": "ramie-fiber",
+          "label": "苎麻纤维",
+          "image": "images/lab/lab-pl8-ramie-fiber.webp",
+          "bucket": "bast"
+        }
+      ]
+    },
+    {
+      "id": "st2",
+      "type": "classify",
+      "title": "第二关：直接取纤维的植物 vs 喂蚕吐丝的树",
+      "instruction": "棉花、大麻和苎麻可以直接取出纤维来纺线；桑树和柞树是给蚕吃叶子的，丝是蚕吐出来的。把它们分开吧！",
+      "audio": "audio/lab-plant-08-st2.mp3",
+      "buckets": [
+        {
+          "id": "fiber",
+          "label": "直接取出纤维来纺线",
+          "hint": "棉花、大麻和苎麻"
+        },
+        {
+          "id": "silkworm",
+          "label": "叶子用来喂蚕吐丝",
+          "hint": "桑叶喂家蚕，柞树幼叶喂柞蚕"
+        }
+      ],
+      "items": [
+        {
+          "id": "cotton2",
+          "label": "棉花",
+          "image": "images/lab/lab-pl8-cotton.webp",
+          "bucket": "fiber"
+        },
+        {
+          "id": "hemp2",
+          "label": "大麻",
+          "image": "images/lab/lab-pl8-hemp.webp",
+          "bucket": "fiber"
+        },
+        {
+          "id": "ramie2",
+          "label": "苎麻",
+          "image": "images/lab/lab-pl8-ramie.webp",
+          "bucket": "fiber"
+        },
+        {
+          "id": "boll2",
+          "label": "吐絮的棉桃",
+          "image": "images/lab/lab-pl8-boll.webp",
+          "bucket": "fiber"
+        },
+        {
+          "id": "mulberry",
+          "label": "桑树",
+          "image": "images/lab/lab-pl8-mulberry.webp",
+          "bucket": "silkworm"
+        },
+        {
+          "id": "oak",
+          "label": "柞树",
+          "image": "images/lab/lab-pl8-oak.webp",
+          "bucket": "silkworm"
+        },
+        {
+          "id": "mulberry-leaf",
+          "label": "喂蚕的桑叶",
+          "image": "images/lab/lab-pl8-mulberry-leaf.webp",
+          "bucket": "silkworm"
+        },
+        {
+          "id": "oak-leaf",
+          "label": "柞蚕吃的栎叶",
+          "image": "images/lab/lab-pl8-oak-leaf.webp",
+          "bucket": "silkworm"
+        }
+      ]
+    }
+  ]
+}
