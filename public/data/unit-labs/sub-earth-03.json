@@ -1,0 +1,109 @@
+{
+  "id": "sub-earth-03",
+  "subcategoryId": "sub-earth-03",
+  "title": "第 3 小单元巩固工坊：金属矿产",
+  "subtitle": "完成 2 个矿产宝库小挑战，比一比熔点冠军、分清贵金属与超级工业金属！",
+  "badgeName": "地球寻矿小达人",
+  "stages": [
+    {
+      "id": "st-melting-points",
+      "type": "sequence",
+      "title": "第 1 关：金属熔点“从最怕热到最耐烤”排排座",
+      "instruction": "把下面 4 种金属按熔点**从最低到最高**依次点亮，看看谁最容易融化、谁是耐热之王！",
+      "audio": "audio/lab-earth-03-st1.mp3",
+      "steps": [
+        {
+          "id": "mp1",
+          "label": "1. 汞 / 水银（-39℃，常温就是液体）",
+          "image": "images/lab/lab-earth3-mercury.webp"
+        },
+        {
+          "id": "mp2",
+          "label": "2. 锡（232℃，篝火炭火一烤就能融出）",
+          "image": "images/lab/lab-earth3-tin.webp"
+        },
+        {
+          "id": "mp3",
+          "label": "3. 铁（1535℃，需要高温高炉才能冶炼）",
+          "image": "images/lab/lab-earth3-iron.webp"
+        },
+        {
+          "id": "mp4",
+          "label": "4. 钨（3410℃，金属界最高熔点耐热之王）",
+          "image": "images/lab/lab-earth3-tungsten.webp"
+        }
+      ],
+      "successText": "全对啦！汞(-39℃) → 锡(232℃) → 铁(1535℃) → 钨(3410℃)，熔点整整差了三千多度！",
+      "successAudio": "audio/lab-earth-03-st1-ok.mp3",
+      "wrongHint": "按熔点从低到高排：常温液态的汞最低 → 232℃ 的锡 → 1535℃ 的铁 → 3410℃ 的耐热王钨！",
+      "wrongAudio": "audio/lab-earth-03-st1-wrong.mp3"
+    },
+    {
+      "id": "st-precious-vs-industry",
+      "type": "classify",
+      "title": "第 2 关：贵金属贵族 vs 大国工业脊梁",
+      "instruction": "把下面 6 种金属宝藏分别放进「金银铂贵金属展柜」和「大国工业与航天脊梁展柜」吧！",
+      "audio": "audio/lab-earth-03-st2.mp3",
+      "buckets": [
+        {
+          "id": "precious",
+          "label": "金银铂贵金属贵族",
+          "hint": "自然金、银矿、铂族白金"
+        },
+        {
+          "id": "industry",
+          "label": "工业与航天脊梁",
+          "hint": "钛、稀土、锰结核、铜与锑"
+        }
+      ],
+      "items": [
+        {
+          "id": "gold",
+          "label": "1 克可拉 25 公里细丝的金矿",
+          "bucketId": "precious",
+          "image": "images/lab/lab-earth3-gold.webp",
+          "fact": "黄金稳定稀有，既是硬通货也能镀在宇航员面罩防紫外线！"
+        },
+        {
+          "id": "silver",
+          "label": "3 克能净 50 吨水的银矿",
+          "bucketId": "precious",
+          "image": "images/lab/lab-earth3-silver.webp",
+          "fact": "银和金常作“姐妹矿”共生，如今广泛用于太阳能光伏！"
+        },
+        {
+          "id": "platinum",
+          "label": "催化氢氧瞬间成水的铂族白金",
+          "bucketId": "precious",
+          "image": "images/lab/lab-earth3-platinum.webp",
+          "fact": "铂族六兄弟地壳含量仅十亿分之一，比金银更高贵！"
+        },
+        {
+          "id": "titanium",
+          "label": "攀枝花盛产的航天“空间金属”钛",
+          "bucketId": "industry",
+          "image": "images/lab/lab-earth3-titanium.webp",
+          "fact": "钛轻盈强韧耐极温，造火箭、巨型客机和核潜艇都靠它！"
+        },
+        {
+          "id": "rareearth",
+          "label": "白云鄂博“工业维生素”稀土",
+          "bucketId": "industry",
+          "image": "images/lab/lab-earth3-rareearth.webp",
+          "fact": "稀土 17 姐妹赋能电动车永磁电机、风电和激光高科技！"
+        },
+        {
+          "id": "manganese",
+          "label": "深海 3 万亿吨洋葱头锰结核",
+          "bucketId": "industry",
+          "image": "images/lab/lab-earth3-manganese.webp",
+          "fact": "铺满大洋底的深海金属丸，每年还自行生长 1000 万吨！"
+        }
+      ],
+      "successText": "太棒了！你已经认全了地球深处和海底最酷的金属宝藏，成为小小寻矿达人！",
+      "successAudio": "audio/lab-earth-03-st2-ok.mp3",
+      "wrongHint": "分一分：金、银、铂是贵金属贵族；钛、稀土和深海锰结核属于大国工业与航天宝藏！",
+      "wrongAudio": "audio/lab-earth-03-st2-wrong.mp3"
+    }
+  ]
+}

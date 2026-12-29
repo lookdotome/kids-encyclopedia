@@ -1877,75 +1877,100 @@
               "id": "nature-earth3-01",
               "title": "贵重的硬通货——金矿",
               "page": 121,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 121,
+              "articleFile": "data/articles/nature-earth3-01.json"
             },
             {
               "id": "nature-earth3-02",
               "title": "金矿的姐妹——银矿",
               "page": 121,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 121,
+              "articleFile": "data/articles/nature-earth3-02.json"
             },
             {
               "id": "nature-earth3-03",
               "title": "贵族之家——铂族金属矿",
               "page": 122,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 122,
+              "articleFile": "data/articles/nature-earth3-03.json"
             },
             {
               "id": "nature-earth3-04",
               "title": "钢铁工业的支柱——铁矿",
               "page": 123,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 123,
+              "articleFile": "data/articles/nature-earth3-04.json"
             },
             {
               "id": "nature-earth3-05",
               "title": "人类文明的使者——铜矿",
               "page": 124,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 124,
+              "articleFile": "data/articles/nature-earth3-05.json"
             },
             {
               "id": "nature-earth3-06",
               "title": "洋底金属丸——锰结核",
               "page": 125,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 125,
+              "articleFile": "data/articles/nature-earth3-06.json"
             },
             {
               "id": "nature-earth3-07",
               "title": "罐头金属之源——锡矿",
               "page": 125,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 125,
+              "articleFile": "data/articles/nature-earth3-07.json"
             },
             {
               "id": "nature-earth3-08",
               "title": "光明的使者——钨矿",
               "page": 126,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 126,
+              "articleFile": "data/articles/nature-earth3-08.json"
             },
             {
               "id": "nature-earth3-09",
               "title": "工业维生素——稀土金属矿",
               "page": 127,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 127,
+              "articleFile": "data/articles/nature-earth3-09.json"
             },
             {
               "id": "nature-earth3-10",
               "title": "航天金属之母——钛矿",
               "page": 127,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 127,
+              "articleFile": "data/articles/nature-earth3-10.json"
             },
             {
               "id": "nature-earth3-11",
               "title": "银白色的液体——汞矿",
               "page": 128,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 128,
+              "articleFile": "data/articles/nature-earth3-11.json"
             },
             {
               "id": "nature-earth3-12",
               "title": "热缩冷胀的宝藏——锑矿",
               "page": 129,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 129,
+              "articleFile": "data/articles/nature-earth3-12.json"
             }
-          ]
+          ],
+          "labId": "sub-earth-03"
         },
         {
           "id": "sub-earth-04",
@@ -1955,93 +1980,124 @@
               "id": "nature-earth4-01",
               "title": "能织布的石头——石棉",
               "page": 129,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 129,
+              "articleFile": "data/articles/nature-earth4-01.json"
             },
             {
               "id": "nature-earth4-02",
               "title": "会发光的蛇眼石——萤石",
               "page": 130,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 130,
+              "articleFile": "data/articles/nature-earth4-02.json"
             },
             {
               "id": "nature-earth4-03",
               "title": "可剥离的玻璃纸——云母",
               "page": 130,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 130,
+              "articleFile": "data/articles/nature-earth4-03.json"
             },
             {
               "id": "nature-earth4-04",
               "title": "能吃的石头——石盐",
               "page": 131,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 131,
+              "articleFile": "data/articles/nature-earth4-04.json"
             },
             {
               "id": "nature-earth4-05",
               "title": "肥田的石头——磷块岩",
               "page": 132,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 132,
+              "articleFile": "data/articles/nature-earth4-05.json"
             },
             {
               "id": "nature-earth4-06",
               "title": "用途广泛的矿物——石膏",
               "page": 132,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 132,
+              "articleFile": "data/articles/nature-earth4-06.json"
             },
             {
               "id": "nature-earth4-07",
               "title": "天生丽质的建材——大理岩",
               "page": 133,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 133,
+              "articleFile": "data/articles/nature-earth4-07.json"
             },
             {
               "id": "nature-earth4-08",
               "title": "能筛分子的石头——沸石",
               "page": 133,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 133,
+              "articleFile": "data/articles/nature-earth4-08.json"
             },
             {
               "id": "nature-earth4-09",
               "title": "鸳鸯矿物——雄黄、雌黄",
               "page": 134,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 134,
+              "articleFile": "data/articles/nature-earth4-09.json"
             },
             {
               "id": "nature-earth4-10",
               "title": "矿物蚂蟥——蛭石",
               "page": 135,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 135,
+              "articleFile": "data/articles/nature-earth4-10.json"
             },
             {
               "id": "nature-earth4-11",
               "title": "石头花卉——菊花石",
               "page": 135,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 135,
+              "articleFile": "data/articles/nature-earth4-11.json"
             },
             {
               "id": "nature-earth4-12",
               "title": "黄曲霉素的克星——凹凸棒石",
               "page": 136,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 136,
+              "articleFile": "data/articles/nature-earth4-12.json"
             },
             {
               "id": "nature-earth4-13",
               "title": "刻印章的石头——叶蜡石",
               "page": 136,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 136,
+              "articleFile": "data/articles/nature-earth4-13.json"
             },
             {
               "id": "nature-earth4-14",
               "title": "天然砒霜——砷华",
               "page": 136,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 136,
+              "articleFile": "data/articles/nature-earth4-14.json"
             },
             {
               "id": "nature-earth4-15",
               "title": "净水能手——明矾石",
               "page": 137,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 137,
+              "articleFile": "data/articles/nature-earth4-15.json"
             }
-          ]
+          ],
+          "labId": "sub-earth-04"
         },
         {
           "id": "sub-earth-05",
