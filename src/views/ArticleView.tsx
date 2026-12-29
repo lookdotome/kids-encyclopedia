@@ -243,10 +243,20 @@ export const ArticleView: React.FC<Props> = ({
               )}
             </div>
 
-            <div className="book-page-foot left-foot">
-              <span className="book-page-num">P.{leftPageNum}</span>
-              <span className="book-page-hint">{volumeTitle}</span>
-            </div>
+            <footer className="book-mirror-footer book-mirror-left">
+              <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+                <button
+                  className="pill-btn"
+                  disabled={!prevEntry || !!flipDir}
+                  style={{ opacity: prevEntry ? 1 : 0.4 }}
+                  onClick={() => triggerTurnPage('prev', prevEntry)}
+                >
+                  ← 上一页
+                </button>
+                <span className="book-page-num">P.{leftPageNum}</span>
+              </div>
+              <button className="pill-btn" onClick={onOpenTocDrawer}>目录</button>
+            </footer>
           </aside>
 
           {/* 中缝书脊立体阴影 */}
@@ -296,37 +306,29 @@ export const ArticleView: React.FC<Props> = ({
               })}
             </div>
 
-            <footer className="spread-footer">
-              <button
-                className="pill-btn"
-                disabled={!prevEntry || !!flipDir}
-                style={{ opacity: prevEntry ? 1 : 0.4 }}
-                onClick={() => triggerTurnPage('prev', prevEntry)}
-              >
-                ← 上一页
-              </button>
+            <footer className="book-mirror-footer book-mirror-right">
               <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-                <span className="book-page-num">
-                  {entryIndex >= 0 ? `第 ${entryIndex + 1} / ${totalReady} 篇 · P.${rightPageNum}` : ''}
-                </span>
-                <button className="pill-btn" onClick={onOpenTocDrawer}>目录</button>
                 <button className="pill-btn" onClick={onBackToVolume}>本卷</button>
+                <span className="book-page-num">{entryIndex >= 0 ? `第 ${entryIndex + 1} / ${totalReady} 篇` : ''}</span>
               </div>
-              {nextEntry ? (
-                <button
-                  className="pill-btn primary"
-                  disabled={!!flipDir}
-                  onClick={() => triggerTurnPage('next', nextEntry)}
-                >
-                  下一页 →
-                </button>
-              ) : unitLabId && onOpenUnitLab ? (
-                <button className="pill-btn primary" onClick={() => onOpenUnitLab(unitLabId)}>
-                  单元巩固 →
-                </button>
-              ) : (
-                <button className="pill-btn warm" onClick={onBackToVolume}>返回目录</button>
-              )}
+              <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+                <span className="book-page-num">P.{rightPageNum}</span>
+                {nextEntry ? (
+                  <button
+                    className="pill-btn primary"
+                    disabled={!!flipDir}
+                    onClick={() => triggerTurnPage('next', nextEntry)}
+                  >
+                    下一页 →
+                  </button>
+                ) : unitLabId && onOpenUnitLab ? (
+                  <button className="pill-btn primary" onClick={() => onOpenUnitLab(unitLabId)}>
+                    单元巩固 →
+                  </button>
+                ) : (
+                  <button className="pill-btn warm" onClick={onBackToVolume}>返回目录</button>
+                )}
+              </div>
             </footer>
           </section>
 
