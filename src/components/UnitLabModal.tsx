@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { UnitLabClassifyRound, UnitLabData, UnitLabOrderRound } from '../types/encyclopedia';
+import { LabClassifyStage, LabSequenceStage, LabSliderStage, UnitLabData } from '../types/encyclopedia';
 import { audioPlayer, stopAudio } from '../utils/audio';
 
 interface Props {
@@ -10,56 +10,155 @@ interface Props {
   onClose: () => void;
 }
 
-export const UnitLabModal: React.FC<Props> = ({
-  open,
-  lab,
-  alreadyCompleted,
-  onComplete,
-  onClose
-}) => {
-  const [roundIdx, setRoundIdx] = useState(0);
-  const [finished, setFinished] = useState(false);
+export const UnitLabModal: React.FC<Props> = ({ open, lab, alreadyCompleted, onComplete, onClose }) => {
+  const [stageIdx, setStageIdx] = useState(0);
+  const [doneStages, setDoneStages] = useState<Record<number, boolean>>({});
+  const [victory, setVictory] = useState(false);
+  const [audioState, setAudioState] = useState<{ activeId: string | null; paused: boolean; missingId: string | null }>({
+    activeId: null,
+    paused: false,
+    missingId: null
+  });
 
-  // Lock background scroll when modal is open
+  // Classify state
+  const [selectedItemId, setSelectedItemId] = useState<string | null>(null);
+  const [placed, setPlaced] = useState<Record<string, string>>({});
+  const [classifyMsg, setClassifyMsg] = useState<{ ok: boolean; text: string } | null>(null);
+
+  // Sequence state
+  const [pickedIds, setPickedIds] = useState<string[]>([]);
+  const [seqMsg, setSeqMsg] = useState<{ ok: boolean; text: string } | null>(null);
+
+  // Slider state
+  const [sliderVal, setSliderVal] = useState<number>(500);
+  const [sliderTouched, setSliderTouched] = useState(false);
+
+  const stage = lab?.stages[stageIdx];
+
+  const resetAll = (targetLab: UnitLabData | null) => {
+    stopAudio();
+    setStageIdx(0);
+    setDoneStages({});
+    setVictory(false);
+    setSelectedItemId(null);
+    setPlaced({});
+    setClassifyMsg(null);
+    setPickedIds([]);
+    setSeqMsg(null);
+    const s = targetLab?.stages.find((x) => x.type === 'slider') as LabSliderStage | undefined;
+    setSliderVal(s?.defaultValue ?? 500);
+    setSliderTouched(false);
+  };
+
   useEffect(() => {
-    if (!open) return;
+    if (!open) {
+      stopAudio();
+      return;
+    }
     const prev = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
-    setRoundIdx(0);
-    setFinished(false);
-    if (lab?.introAudio) {
-      audioPlayer.playSingle({ id: 'lab-intro', label: '引导', src: `./${lab.introAudio}` });
-    }
+    resetAll(lab);
+    audioPlayer.subscribe(setAudioState);
     return () => {
       document.body.style.overflow = prev;
       stopAudio();
     };
   }, [open, lab?.id]);
 
-  if (!open || !lab) return null;
+  useEffect(() => {
+    if (!stage) return;
+    setSelectedItemId(null);
+    setClassifyMsg(null);
+    setSeqMsg(null);
+    if (stage.type === 'slider') {
+      setSliderVal(stage.defaultValue);
+    }
+  }, [stageIdx, stage?.id]);
 
-  const round = lab.rounds[roundIdx];
+  const shuffledSteps = useMemo(() => {
+    if (!stage || stage.type !== 'sequence') return [];
+    const arr = [...stage.steps];
+    for (let i = arr.length - 1; i > 0; i--) {
+      const j = (i * 7 + 3) % (i + 1);
+      [arr[i], arr[j]] = [arr[j], arr[i]];
+    }
+    return arr;
+  }, [stage?.id]);
 
-  const playSound = (id: string, src?: string) => {
+  if (!open || !lab || !stage) return null;
+
+  const playClip = (id: string, label: string, src?: string) => {
     if (!src) return;
-    audioPlayer.playSingle({ id, label: id, src: `./${src}` });
+    if (audioState.activeId === id) {
+      audioPlayer.togglePause();
+      return;
+    }
+    audioPlayer.playSingle({ id, label, src: `./${src}` });
   };
 
-  const handleNext = () => {
-    stopAudio();
-    if (roundIdx < lab.rounds.length - 1) {
-      setRoundIdx((i) => i + 1);
-    } else {
-      setFinished(true);
-      onComplete(lab.id);
-      playSound('lab-win', lab.badge.congratsAudio);
+  const markStageDone = (idx: number, successAudio?: string) => {
+    setDoneStages((prev) => ({ ...prev, [idx]: true }));
+    if (successAudio) {
+      audioPlayer.playSingle({ id: `ok-${idx}`, label: '过关', src: `./${successAudio}` });
     }
   };
 
-  const handleReplay = () => {
+  const goNext = () => {
     stopAudio();
-    setFinished(false);
-    setRoundIdx(0);
+    if (stageIdx < lab.stages.length - 1) {
+      setStageIdx((i) => i + 1);
+    } else {
+      setVictory(true);
+      onComplete(lab.id);
+      if (lab.victoryAudio) {
+        audioPlayer.playSingle({ id: 'victory', label: '通关', src: `./${lab.victoryAudio}` });
+      }
+    }
+  };
+
+  const handlePlaceIntoBucket = (st: LabClassifyStage, bucketId: string) => {
+    const remaining = st.items.filter((it) => !placed[it.id]);
+    const targetId = selectedItemId || remaining[0]?.id;
+    if (!targetId) return;
+    const item = st.items.find((it) => it.id === targetId);
+    if (!item) return;
+
+    if (item.bucketId === bucketId) {
+      const nextPlaced = { ...placed, [item.id]: bucketId };
+      setPlaced(nextPlaced);
+      setSelectedItemId(null);
+      const allDone = st.items.every((it) => nextPlaced[it.id]);
+      if (allDone) {
+        setClassifyMsg({ ok: true, text: st.successText });
+        markStageDone(stageIdx, st.successAudio);
+      } else {
+        setClassifyMsg({ ok: true, text: item.fact });
+      }
+    } else {
+      setClassifyMsg({ ok: false, text: st.wrongHint });
+      if (st.wrongAudio) {
+        audioPlayer.playSingle({ id: 'st1-wrong', label: '提示', src: `./${st.wrongAudio}` });
+      }
+    }
+  };
+
+  const handlePickStep = (st: LabSequenceStage, stepId: string) => {
+    if (doneStages[stageIdx] || pickedIds.includes(stepId)) return;
+    const next = [...pickedIds, stepId];
+    setPickedIds(next);
+    setSeqMsg(null);
+    if (next.length === st.steps.length) {
+      const ok = st.steps.every((s, idx) => s.id === next[idx]);
+      if (ok) {
+        setSeqMsg({ ok: true, text: st.successText });
+        markStageDone(stageIdx, st.successAudio);
+      } else {
+        setSeqMsg({ ok: false, text: st.wrongHint });
+        if (st.wrongAudio) {
+          audioPlayer.playSingle({ id: 'st2-wrong', label: '提示', src: `./${st.wrongAudio}` });
+        }
+      }
+    }
   };
 
   return (
@@ -67,275 +166,229 @@ export const UnitLabModal: React.FC<Props> = ({
       <div className="modal-card modal-card-wide" onClick={(e) => e.stopPropagation()}>
         <div className="modal-header">
           <div>
-            <div className="entry-badges" style={{ marginBottom: 4 }}>
-              <span className="badge badge-update">单元巩固互动</span>
-              {(alreadyCompleted || finished) && (
-                <span className="badge badge-done">已点亮：{lab.badge.title}</span>
-              )}
-            </div>
-            <h2 style={{ margin: 0, fontSize: 20, fontWeight: 900 }}>{lab.title}</h2>
+            <span className="badge badge-update">单元巩固互动</span>
+            <h2 style={{ margin: '4px 0 0', fontSize: 19, fontWeight: 900 }}>{lab.title}</h2>
           </div>
-          <button className="pill-btn" onClick={onClose}>关闭</button>
+          <div style={{ display: 'flex', gap: 8 }}>
+            <button className="pill-btn" onClick={() => resetAll(lab)}>重玩</button>
+            <button className="pill-btn" onClick={onClose}>关闭</button>
+          </div>
         </div>
 
         <div className="modal-step-bar">
-          {lab.rounds.map((r, idx) => (
+          {lab.stages.map((st, idx) => (
             <button
-              key={r.id}
-              className={`filter-pill ${!finished && idx === roundIdx ? 'active' : ''}`}
-              onClick={() => {
-                stopAudio();
-                setFinished(false);
-                setRoundIdx(idx);
-              }}
+              key={st.id}
+              className={`pill-btn ${!victory && idx === stageIdx ? 'primary' : ''}`}
+              style={{ minHeight: 34, fontSize: 13 }}
+              onClick={() => { stopAudio(); setVictory(false); setStageIdx(idx); }}
             >
-              第 {idx + 1} 关
+              {doneStages[idx] ? '✓ ' : ''}第 {idx + 1} 关
             </button>
           ))}
         </div>
 
         <div className="modal-body">
-          {finished ? (
-            <div className="lab-victory-box">
-              <div className="lab-badge-pill">{lab.badge.title}</div>
-              <h3 style={{ margin: '10px 0 8px', fontSize: 22, fontWeight: 900 }}>恭喜通关！</h3>
-              <p style={{ margin: '0 0 18px', fontSize: 15.5, lineHeight: 1.7, color: 'var(--ink-soft)' }}>
-                {lab.badge.congratsText}
+          {victory ? (
+            <div className="panel-card" style={{ textAlign: 'center', padding: '26px 20px' }}>
+              <div className="badge badge-done" style={{ fontSize: 14, padding: '6px 14px', marginBottom: 10 }}>
+                ★ 获得徽章：{lab.badgeName}
+              </div>
+              <h3 style={{ margin: '8px 0 10px', fontSize: 22, fontWeight: 900 }}>
+                {alreadyCompleted ? '再次通关！记忆更牢啦' : '第 1 小单元全部通关！'}
+              </h3>
+              <p style={{ maxWidth: 500, margin: '0 auto 18px', fontSize: 15.5, lineHeight: 1.7, color: 'var(--ink-soft)' }}>
+                {lab.victoryText}
               </p>
               <div style={{ display: 'flex', justifyContent: 'center', gap: 10, flexWrap: 'wrap' }}>
-                <button className="pill-btn primary" onClick={onClose}>完成并返回</button>
-                <button className="pill-btn warm" onClick={handleReplay}>再玩一次</button>
+                <button className="pill-btn" onClick={() => resetAll(lab)}>再玩一次</button>
+                <button className="pill-btn primary" onClick={onClose}>返回词条阅读</button>
               </div>
             </div>
-          ) : round.type === 'classify' ? (
-            <ClassifyRoundView
-              key={round.id}
-              round={round}
-              onPlay={playSound}
-              onNext={handleNext}
-              isLast={roundIdx === lab.rounds.length - 1}
-            />
           ) : (
-            <OrderRoundView
-              key={round.id}
-              round={round}
-              onPlay={playSound}
-              onNext={handleNext}
-              isLast={roundIdx === lab.rounds.length - 1}
-            />
+            <div className="panel-card" style={{ marginBottom: 0 }}>
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10, marginBottom: 8 }}>
+                <h3 style={{ margin: 0, fontSize: 17.5, fontWeight: 900 }}>{stage.title}</h3>
+                {stage.audio && (
+                  <button
+                    className={`mini-audio-btn ${audioState.activeId === stage.id ? 'playing' : ''}`}
+                    onClick={() => playClip(stage.id, stage.title, stage.audio)}
+                  >
+                    {audioState.activeId === stage.id ? (audioState.paused ? '继续' : '暂停') : '听题目'}
+                  </button>
+                )}
+              </div>
+              <p style={{ margin: '0 0 14px', fontSize: 14.5, lineHeight: 1.6, color: 'var(--ink-soft)' }}>
+                {stage.instruction}
+              </p>
+
+              {/* 第 1 关：归类 */}
+              {stage.type === 'classify' && (() => {
+                const remaining = stage.items.filter((it) => !placed[it.id]);
+                const activeId = selectedItemId || remaining[0]?.id || null;
+                return (
+                  <>
+                    <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, marginBottom: 14 }}>
+                      {remaining.map((it) => (
+                        <button
+                          key={it.id}
+                          className={`lab-chip ${activeId === it.id ? 'selected' : ''}`}
+                          onClick={() => setSelectedItemId(it.id)}
+                        >
+                          {it.label}
+                        </button>
+                      ))}
+                      {remaining.length === 0 && (
+                        <span className="badge badge-done">所有成员已归位！</span>
+                      )}
+                    </div>
+
+                    <div className="lab-buckets">
+                      {stage.buckets.map((b) => {
+                        const inside = stage.items.filter((it) => placed[it.id] === b.id);
+                        return (
+                          <button
+                            key={b.id}
+                            className="lab-bucket"
+                            onClick={() => handlePlaceIntoBucket(stage, b.id)}
+                          >
+                            <div style={{ fontWeight: 900, fontSize: 15.5, color: 'var(--ink)' }}>{b.label}</div>
+                            {b.hint && <div style={{ fontSize: 12, color: 'var(--muted)', margin: '3px 0 8px' }}>{b.hint}</div>}
+                            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, justifyContent: 'center' }}>
+                              {inside.map((it) => (
+                                <span key={it.id} className="badge badge-done">{it.label}</span>
+                              ))}
+                              {inside.length === 0 && (
+                                <span style={{ fontSize: 12, color: 'var(--muted)' }}>点击放入</span>
+                              )}
+                            </div>
+                          </button>
+                        );
+                      })}
+                    </div>
+
+                    {classifyMsg && (
+                      <div className={`lab-feedback ${classifyMsg.ok ? 'ok' : 'err'}`}>{classifyMsg.text}</div>
+                    )}
+                  </>
+                );
+              })()}
+
+              {/* 第 2 关：排序 */}
+              {stage.type === 'sequence' && (
+                <>
+                  <div className="lab-order-slots">
+                    {stage.steps.map((_, idx) => {
+                      const pid = pickedIds[idx];
+                      const step = stage.steps.find((s) => s.id === pid);
+                      return (
+                        <div key={idx} className={`lab-slot ${step ? 'filled' : ''}`}>
+                          <span className="lab-slot-num">{idx + 1}</span>
+                          <span>{step ? step.label : '待选择'}</span>
+                        </div>
+                      );
+                    })}
+                  </div>
+
+                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, margin: '12px 0' }}>
+                    {shuffledSteps.map((s) => (
+                      <button
+                        key={s.id}
+                        className="lab-chip"
+                        disabled={pickedIds.includes(s.id) || !!doneStages[stageIdx]}
+                        style={{ opacity: pickedIds.includes(s.id) ? 0.35 : 1 }}
+                        onClick={() => handlePickStep(stage, s.id)}
+                      >
+                        {s.label}
+                      </button>
+                    ))}
+                  </div>
+
+                  {!doneStages[stageIdx] && pickedIds.length > 0 && (
+                    <button className="pill-btn" style={{ minHeight: 34, fontSize: 13 }} onClick={() => { setPickedIds([]); setSeqMsg(null); }}>
+                      重新排顺序
+                    </button>
+                  )}
+
+                  {seqMsg && (
+                    <div className={`lab-feedback ${seqMsg.ok ? 'ok' : 'err'}`}>{seqMsg.text}</div>
+                  )}
+                </>
+              )}
+
+              {/* 第 3 关：500→50→5→0.5 公斤生物能量金字塔滑块实验 */}
+              {stage.type === 'slider' && (
+                <div>
+                  <div className="pyramid-slider-bar">
+                    <span style={{ fontWeight: 800, fontSize: 14.5 }}>
+                      底层水草重量：<strong style={{ color: 'var(--brand)', fontSize: 18 }}>{sliderVal}</strong> {stage.unit}
+                    </span>
+                    <input
+                      type="range"
+                      min={stage.min}
+                      max={stage.max}
+                      step={stage.step}
+                      value={sliderVal}
+                      aria-label="调整底层水草重量"
+                      onChange={(e) => {
+                        setSliderVal(Number(e.target.value));
+                        if (!sliderTouched) {
+                          setSliderTouched(true);
+                          markStageDone(stageIdx, stage.conclusionAudio);
+                        }
+                      }}
+                      style={{ flex: 1, minWidth: 160, accentColor: 'var(--brand)' }}
+                    />
+                  </div>
+
+                  <div className="pyramid-stack">
+                    {stage.tiers.map((t, idx) => {
+                      const val = Number((sliderVal * t.ratio).toFixed(2));
+                      const widthPct = 42 + idx * 19;
+                      return (
+                        <div
+                          key={t.label}
+                          className="pyramid-tier"
+                          style={{ width: `${widthPct}%`, background: t.color }}
+                        >
+                          <span className="pyramid-tier-label">{t.label}</span>
+                          <strong className="pyramid-tier-val">{val} {stage.unit}</strong>
+                        </div>
+                      );
+                    })}
+                  </div>
+
+                  <div className="lab-feedback ok" style={{ marginTop: 12 }}>
+                    {stage.conclusion}
+                  </div>
+
+                  {!doneStages[stageIdx] && (
+                    <div style={{ marginTop: 10, textAlign: 'right' }}>
+                      <button
+                        className="pill-btn primary"
+                        onClick={() => {
+                          setSliderTouched(true);
+                          markStageDone(stageIdx, stage.conclusionAudio);
+                        }}
+                      >
+                        我看懂十分之一规律了！
+                      </button>
+                    </div>
+                  )}
+                </div>
+              )}
+
+              {doneStages[stageIdx] && (
+                <div style={{ marginTop: 14, display: 'flex', justifyContent: 'flex-end' }}>
+                  <button className="pill-btn primary" onClick={goNext}>
+                    {stageIdx < lab.stages.length - 1 ? '进入下一关 →' : '领取单元徽章 →'}
+                  </button>
+                </div>
+              )}
+            </div>
           )}
         </div>
       </div>
-    </div>
-  );
-};
-
-const ClassifyRoundView: React.FC<{
-  round: UnitLabClassifyRound;
-  onPlay: (id: string, src?: string) => void;
-  onNext: () => void;
-  isLast: boolean;
-}> = ({ round, onPlay, onNext, isLast }) => {
-  const [placed, setPlaced] = useState<Record<string, string>>({});
-  const [activeId, setActiveId] = useState<string>(round.items[0]?.id || '');
-  const [feedback, setFeedback] = useState<{ ok: boolean; text: string } | null>(null);
-
-  const remaining = round.items.filter((it) => !placed[it.id]);
-  const allDone = remaining.length === 0;
-  const activeItem = remaining.find((it) => it.id === activeId) || remaining[0];
-
-  const pickBucket = (bucketId: string) => {
-    if (!activeItem) return;
-    if (activeItem.bucketId === bucketId) {
-      const nextPlaced = { ...placed, [activeItem.id]: bucketId };
-      setPlaced(nextPlaced);
-      const nextRem = round.items.filter((it) => !nextPlaced[it.id]);
-      if (nextRem.length === 0) {
-        setFeedback({ ok: true, text: round.successText });
-        onPlay(`${round.id}-ok`, round.successAudio);
-      } else {
-        setActiveId(nextRem[0].id);
-        setFeedback({ ok: true, text: activeItem.correctText });
-      }
-    } else {
-      setFeedback({ ok: false, text: activeItem.wrongHint });
-    }
-  };
-
-  return (
-    <div className="lab-stage-box">
-      <div className="section-head" style={{ marginBottom: 8, paddingBottom: 8 }}>
-        <h3 style={{ margin: 0, fontSize: 18, fontWeight: 900 }}>{round.title}</h3>
-        {round.instructionAudio && (
-          <button className="pill-btn" onClick={() => onPlay(round.id, round.instructionAudio)}>听题目</button>
-        )}
-      </div>
-      <p style={{ margin: '0 0 12px', fontSize: 15, color: 'var(--ink-soft)' }}>{round.instruction}</p>
-
-      {!allDone && (
-        <div className="lab-items-pool">
-          {remaining.map((it) => (
-            <button
-              key={it.id}
-              className={`lab-item-chip ${activeItem?.id === it.id ? 'selected' : ''}`}
-              onClick={() => setActiveId(it.id)}
-            >
-              {it.label}
-            </button>
-          ))}
-        </div>
-      )}
-
-      <div className="lab-buckets-grid">
-        {round.buckets.map((b) => {
-          const list = round.items.filter((it) => placed[it.id] === b.id);
-          return (
-            <button
-              key={b.id}
-              className="lab-bucket-card"
-              onClick={() => !allDone && pickBucket(b.id)}
-              disabled={allDone}
-            >
-              <div style={{ fontSize: 16.5, fontWeight: 900, color: 'var(--deep)', marginBottom: 3 }}>{b.label}</div>
-              {b.hint && <div style={{ fontSize: 12, color: 'var(--muted)', marginBottom: 8 }}>{b.hint}</div>}
-              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 5, justifyContent: 'center' }}>
-                {list.length === 0 ? (
-                  <span style={{ fontSize: 12.5, color: 'var(--muted)' }}>点击放入</span>
-                ) : (
-                  list.map((it) => <span key={it.id} className="badge badge-done">✓ {it.label}</span>)
-                )}
-              </div>
-            </button>
-          );
-        })}
-      </div>
-
-      {feedback && <div className={`lab-feedback ${feedback.ok ? 'ok' : 'warn'}`}>{feedback.text}</div>}
-
-      {allDone && (
-        <div style={{ marginTop: 14, display: 'flex', justifyContent: 'flex-end' }}>
-          <button className="pill-btn primary" onClick={onNext}>
-            {isLast ? '领取单元徽章 →' : '进入下一关 →'}
-          </button>
-        </div>
-      )}
-    </div>
-  );
-};
-
-const OrderRoundView: React.FC<{
-  round: UnitLabOrderRound;
-  onPlay: (id: string, src?: string) => void;
-  onNext: () => void;
-  isLast: boolean;
-}> = ({ round, onPlay, onNext, isLast }) => {
-  const shuffled = useMemo(() => {
-    const arr = [...round.items];
-    if (arr.length > 2) {
-      const mid = Math.floor(arr.length / 2);
-      return [...arr.slice(mid), ...arr.slice(0, mid)].reverse();
-    }
-    return arr.reverse();
-  }, [round.id]);
-
-  const [order, setOrder] = useState<string[]>([]);
-  const [checked, setChecked] = useState<{ ok: boolean; text: string } | null>(null);
-
-  const verify = () => {
-    const ok =
-      order.length === round.correctOrder.length &&
-      round.correctOrder.every((id, i) => order[i] === id);
-    if (ok) {
-      setChecked({ ok: true, text: round.successText });
-      onPlay(`${round.id}-ok`, round.successAudio);
-    } else {
-      setChecked({ ok: false, text: round.wrongText });
-      onPlay(`${round.id}-err`, round.wrongAudio);
-    }
-  };
-
-  return (
-    <div className="lab-stage-box">
-      <div className="section-head" style={{ marginBottom: 8, paddingBottom: 8 }}>
-        <h3 style={{ margin: 0, fontSize: 18, fontWeight: 900 }}>{round.title}</h3>
-        {round.instructionAudio && (
-          <button className="pill-btn" onClick={() => onPlay(round.id, round.instructionAudio)}>听题目</button>
-        )}
-      </div>
-      <p style={{ margin: '0 0 10px', fontSize: 15, color: 'var(--ink-soft)' }}>{round.instruction}</p>
-      {round.directionLabel && (
-        <div style={{ fontSize: 12.5, fontWeight: 800, color: 'var(--deep)', marginBottom: 10 }}>
-          方向：{round.directionLabel}
-        </div>
-      )}
-
-      <div className="lab-seq-slots">
-        {round.correctOrder.map((_, idx) => {
-          const sid = order[idx];
-          const item = round.items.find((x) => x.id === sid);
-          return (
-            <React.Fragment key={idx}>
-              <button
-                className={`lab-seq-slot ${item ? 'filled' : ''}`}
-                onClick={() => {
-                  if (!item) return;
-                  setChecked(null);
-                  setOrder((prev) => prev.filter((_, i) => i !== idx));
-                }}
-                disabled={!item}
-              >
-                <div style={{ fontSize: 11, color: 'var(--muted)', fontWeight: 700 }}>第 {idx + 1} 步</div>
-                <div style={{ fontSize: 14.5, fontWeight: 800, marginTop: 2 }}>
-                  {item ? item.label : '点下方填入'}
-                </div>
-              </button>
-              {idx < round.correctOrder.length - 1 && <span className="lab-seq-arrow">→</span>}
-            </React.Fragment>
-          );
-        })}
-      </div>
-
-      <div className="lab-items-pool" style={{ marginTop: 12 }}>
-        {shuffled.map((it) => {
-          const used = order.includes(it.id);
-          return (
-            <button
-              key={it.id}
-              className={`lab-item-chip ${used ? 'used' : ''}`}
-              disabled={used}
-              onClick={() => {
-                setChecked(null);
-                setOrder((prev) => [...prev, it.id]);
-              }}
-            >
-              {it.label}
-            </button>
-          );
-        })}
-      </div>
-
-      <div style={{ display: 'flex', gap: 10, marginTop: 12, flexWrap: 'wrap' }}>
-        <button
-          className="pill-btn primary"
-          onClick={verify}
-          disabled={order.length !== round.correctOrder.length}
-        >
-          检查顺序
-        </button>
-        <button className="pill-btn" onClick={() => { setOrder([]); setChecked(null); }}>
-          清空重排
-        </button>
-      </div>
-
-      {checked && <div className={`lab-feedback ${checked.ok ? 'ok' : 'warn'}`}>{checked.text}</div>}
-
-      {checked?.ok && (
-        <div style={{ marginTop: 14, display: 'flex', justifyContent: 'flex-end' }}>
-          <button className="pill-btn primary" onClick={onNext}>
-            {isLast ? '领取单元徽章 →' : '进入下一关 →'}
-          </button>
-        </div>
-      )}
     </div>
   );
 };

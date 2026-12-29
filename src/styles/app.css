@@ -237,7 +237,7 @@ button, input {
   min-height: 46px;
   border: none;
   border-radius: 14px;
-  background: #f5ca5c;
+  background: #38bdf8;
   color: #2b2109;
   font-size: 15.5px;
   font-weight: 900;
@@ -990,8 +990,28 @@ button, input {
 
 @media (max-width: 767px) {
   :root {
-    --body-size: 17px;
-  }
+  --paper: #f3f6fa;
+  --paper-deep: #e8eef6;
+  --card: #ffffff;
+  --ink: #162433;
+  --ink-soft: #3a4f66;
+  --muted: #647991;
+  --line: #dce4ee;
+  --line-strong: #c2d1e3;
+  --brand: #1a6fd4;
+  --deep: #18794e;
+  --gold: #38bdf8;
+  --gold-soft: #e8f3ff;
+  --terra: #e05a3f;
+  --blue: #1a6fd4;
+  --blue-bg: #eaf3ff;
+  --green-bg: #e7f6ee;
+  --shadow-card: 0 6px 20px rgba(22, 36, 51, 0.06);
+  --shadow-pop: 0 18px 46px rgba(22, 36, 51, 0.16);
+  --radius-xl: 22px;
+  --radius-lg: 16px;
+  --radius-md: 12px;
+}
   .app-shell {
     padding: 10px 12px 28px;
     gap: 12px;
@@ -1226,7 +1246,7 @@ button, input {
   display: inline-block;
   padding: 7px 18px;
   border-radius: 999px;
-  background: #f5ca5c;
+  background: #38bdf8;
   color: #2b2109;
   font-size: 15px;
   font-weight: 900;
@@ -1597,4 +1617,61 @@ button, input {
     font-size: 17px;
     line-height: 1.78;
   }
+}
+
+
+/* ===== iPad 原生 App 触控手感 & 能量金字塔滑块 ===== */
+html, body {
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button, .pill-btn, .vol-tab, .spread-tab, .lab-chip, .lab-bucket {
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.pyramid-slider-bar {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding: 10px 14px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  margin-bottom: 12px;
+}
+
+.pyramid-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+}
+
+.pyramid-tier {
+  min-height: 44px;
+  padding: 8px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(22, 36, 51, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  transition: width 0.2s ease;
+}
+
+.pyramid-tier-label {
+  font-size: 13.5px;
+  font-weight: 800;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.pyramid-tier-val {
+  font-size: 15px;
+  font-weight: 900;
+  color: #162433;
+  white-space: nowrap;
 }

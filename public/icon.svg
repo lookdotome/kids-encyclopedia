@@ -1,5 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
-  <rect width="180" height="180" rx="40" fill="#2f5e36"/>
-  <rect x="24" y="24" width="132" height="132" rx="28" fill="none" stroke="#f5ca5c" stroke-width="5" opacity="0.7"/>
-  <text x="90" y="114" text-anchor="middle" fill="#fffdf5" font-size="82" font-weight="900" font-family="PingFang SC, Microsoft YaHei, sans-serif">百</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E244B"/>
+      <stop offset="52%" stop-color="#1A4585"/>
+      <stop offset="100%" stop-color="#2662DD"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="34%" r="46%">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cover" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="leafL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6EE7B7"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="leafR" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7DD3FC"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="256" cy="184" r="220" fill="url(#glow)"/>
+
+  <!-- Crisp white & ice-blue stars -->
+  <circle cx="96" cy="96" r="4.5" fill="#E0F2FE" opacity="0.9"/>
+  <circle cx="422" cy="112" r="5" fill="#FFFFFF" opacity="0.88"/>
+  <circle cx="136" cy="154" r="3" fill="#7DD3FC" opacity="0.8"/>
+  <circle cx="384" cy="168" r="3.5" fill="#BAE6FD" opacity="0.82"/>
+  <circle cx="436" cy="240" r="3" fill="#E0F2FE" opacity="0.7"/>
+  <circle cx="80" cy="236" r="3.5" fill="#FFFFFF" opacity="0.65"/>
+
+  <!-- Radiant pure-white & ice-blue 4-point discovery star -->
+  <path d="M256 80 L270 130 L320 144 L270 158 L256 208 L242 158 L192 144 L242 130 Z" fill="#FFFFFF"/>
+  <circle cx="256" cy="144" r="14" fill="#BAE6FD"/>
+
+  <!-- Fresh emerald & sky-blue botanical sprout -->
+  <path d="M256 254 C256 218, 224 198, 198 206 C198 232, 222 254, 256 254 Z" fill="url(#leafL)"/>
+  <path d="M256 254 C256 218, 288 198, 314 206 C314 232, 290 254, 256 254 Z" fill="url(#leafR)"/>
+
+  <!-- Crisp blue hardcover & pure white open pages -->
+  <path d="M88 260 Q172 240 256 272 Q340 240 424 260 L432 396 Q340 374 256 408 Q172 374 80 396 Z" fill="url(#cover)"/>
+  <path d="M100 248 Q176 232 252 266 L252 390 Q176 358 94 378 Z" fill="#FFFFFF"/>
+  <path d="M412 248 Q336 232 260 266 L260 390 Q336 358 418 378 Z" fill="#EEF4FF"/>
+  <line x1="256" y1="266" x2="256" y2="394" stroke="#60A5FA" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Clean sky-blue editorial page lines -->
+  <path d="M126 286 Q178 276 228 294" stroke="#93C5FD" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M124 314 Q178 304 228 322" stroke="#93C5FD" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M122 342 Q170 334 210 347" stroke="#BFDBFE" stroke-width="7" stroke-linecap="round" fill="none"/>
+
+  <path d="M284 294 Q334 276 386 286" stroke="#93C5FD" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M284 322 Q334 304 388 314" stroke="#93C5FD" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M284 348 Q326 336 368 342" stroke="#BFDBFE" stroke-width="7" stroke-linecap="round" fill="none"/>
 </svg>
