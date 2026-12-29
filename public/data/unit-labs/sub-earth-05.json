@@ -1,0 +1,109 @@
+{
+  "id": "sub-earth-05",
+  "subcategoryId": "sub-earth-05",
+  "title": "第 5 小单元巩固工坊：能量资源",
+  "subtitle": "完成 2 个地球能源小挑战，串联远古森林变煤炭、分清可再生清洁能源与不可再生化石能源！",
+  "badgeName": "绿色能源小卫士",
+  "stages": [
+    {
+      "id": "st-coal-evolution",
+      "type": "sequence",
+      "title": "第 1 关：“黑色金子”煤炭的四级进化阶梯",
+      "instruction": "把煤炭按**含碳量从低到高**（从刚埋入地下的泥炭到最纯净耐烧的无烟煤）依次点亮吧！",
+      "audio": "audio/lab-earth-05-st1.mp3",
+      "steps": [
+        {
+          "id": "c1",
+          "label": "1. 泥炭（植物残体初埋沼泽，含碳最低）",
+          "image": "images/lab/lab-earth5-peat.webp"
+        },
+        {
+          "id": "c2",
+          "label": "2. 褐煤（浅埋压实呈褐黑色）",
+          "image": "images/lab/lab-earth5-lignite.webp"
+        },
+        {
+          "id": "c3",
+          "label": "3. 烟煤（深埋高温，工业炼焦发电主力）",
+          "image": "images/lab/lab-earth5-bituminous.webp"
+        },
+        {
+          "id": "c4",
+          "label": "4. 无烟煤（含碳最高、烧起来烟少耐烧）",
+          "image": "images/lab/lab-earth5-anthracite.webp"
+        }
+      ],
+      "successText": "全对啦！泥炭 → 褐煤 → 烟煤 → 无烟煤，远古大森林历经亿万年变身“黑色金子”！",
+      "successAudio": "audio/lab-earth-05-st1-ok.mp3",
+      "wrongHint": "按含碳量由低到高排：泥炭 → 褐煤 → 烟煤 → 含碳最高的无烟煤！",
+      "wrongAudio": "audio/lab-earth-05-st1-wrong.mp3"
+    },
+    {
+      "id": "st-renewable-vs-fossil",
+      "type": "classify",
+      "title": "第 2 关：取之不尽清洁能源 vs 地下化石能源",
+      "instruction": "把下面 6 种地球能量资源分别放进「可再生清洁能源」和「亿年形成的地下化石能源」两个展柜吧！",
+      "audio": "audio/lab-earth-05-st2.mp3",
+      "buckets": [
+        {
+          "id": "renewable",
+          "label": "可再生清洁能源",
+          "hint": "阳光、风、水与地球内部热能"
+        },
+        {
+          "id": "fossil",
+          "label": "地下化石能源",
+          "hint": "远古生物深埋百万年形成，用一点少一点"
+        }
+      ],
+      "items": [
+        {
+          "id": "solar",
+          "label": "每秒送来 80 万亿千瓦的太阳能",
+          "bucketId": "renewable",
+          "image": "images/lab/lab-earth5-solar.webp",
+          "fact": "太阳光伏把光直接变成电，零污染且用之不竭！"
+        },
+        {
+          "id": "wind",
+          "label": "转动草原与海面大叶片的风能",
+          "bucketId": "renewable",
+          "image": "images/lab/lab-earth5-wind.webp",
+          "fact": "风能无污染，中国风电装机规模已稳居世界第一！"
+        },
+        {
+          "id": "geothermal",
+          "label": "冰岛温暖城市的地下热能",
+          "bucketId": "renewable",
+          "image": "images/lab/lab-earth5-geo.webp",
+          "fact": "地热是地球自带的巨型热水库，稳定又环保！"
+        },
+        {
+          "id": "oil",
+          "label": "工业“血液”——原油与石油",
+          "bucketId": "fossil",
+          "image": "images/lab/lab-earth5-oil.webp",
+          "fact": "远古动植物历经数百万年形成，一定要节约使用！"
+        },
+        {
+          "id": "gas",
+          "label": "厨房蓝火焰主力——天然气",
+          "bucketId": "fossil",
+          "image": "images/lab/lab-earth5-gas.webp",
+          "fact": "天然气虽无烟洁净，但仍属于不可再生的地下化石燃料！"
+        },
+        {
+          "id": "shale",
+          "label": "千层糕“固体石油”——油页岩",
+          "bucketId": "fossil",
+          "image": "images/lab/lab-earth5-shale.webp",
+          "fact": "油页岩是远古藻类与泥沙沉淀而成的化石能源宝库！"
+        }
+      ],
+      "successText": "太棒了！分清清洁可再生能源和宝贵的化石能源，做小小绿色节能卫士！",
+      "successAudio": "audio/lab-earth-05-st2-ok.mp3",
+      "wrongHint": "想一想：太阳能、风能和地热是可再生清洁能源；石油、天然气和油页岩都是远古生物变来的地下化石能源！",
+      "wrongAudio": "audio/lab-earth-05-st2-wrong.mp3"
+    }
+  ]
+}

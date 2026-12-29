@@ -2107,57 +2107,76 @@
               "id": "nature-earth5-01",
               "title": "丰富的地下热能",
               "page": 137,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 137,
+              "articleFile": "data/articles/nature-earth5-01.json"
             },
             {
               "id": "nature-earth5-02",
               "title": "取之不尽的风能",
               "page": 138,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 138,
+              "articleFile": "data/articles/nature-earth5-02.json"
             },
             {
               "id": "nature-earth5-03",
               "title": "用之不竭的太阳能",
               "page": 138,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 138,
+              "articleFile": "data/articles/nature-earth5-03.json"
             },
             {
               "id": "nature-earth5-04",
               "title": "能量充沛的水资源",
               "page": 139,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 139,
+              "articleFile": "data/articles/nature-earth5-04.json"
             },
             {
               "id": "nature-earth5-05",
               "title": "原子燃料——铀",
               "page": 140,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 140,
+              "articleFile": "data/articles/nature-earth5-05.json"
             },
             {
               "id": "nature-earth5-06",
               "title": "工业“血液”——石油",
               "page": 140,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 140,
+              "articleFile": "data/articles/nature-earth5-06.json"
             },
             {
               "id": "nature-earth5-07",
               "title": "黑色金子——煤",
               "page": 141,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 141,
+              "articleFile": "data/articles/nature-earth5-07.json"
             },
             {
               "id": "nature-earth5-08",
               "title": "洁净燃料——天然气",
               "page": 142,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 142,
+              "articleFile": "data/articles/nature-earth5-08.json"
             },
             {
               "id": "nature-earth5-09",
               "title": "固体石油——油页岩",
               "page": 142,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 142,
+              "articleFile": "data/articles/nature-earth5-09.json"
             }
-          ]
+          ],
+          "labId": "sub-earth-05"
         },
         {
           "id": "sub-earth-06",
