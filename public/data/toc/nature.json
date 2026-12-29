@@ -1450,7 +1450,7 @@
               "id": "nature-uni6-01",
               "title": "太阳的自转和公转",
               "page": 87,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 87,
               "articleFile": "data/articles/nature-uni6-01.json"
             },
@@ -1458,7 +1458,7 @@
               "id": "nature-uni6-02",
               "title": "太阳的视运动和黄道",
               "page": 88,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 88,
               "articleFile": "data/articles/nature-uni6-02.json"
             },
@@ -1466,7 +1466,7 @@
               "id": "nature-uni6-03",
               "title": "罕见的行星聚会——九星联珠",
               "page": 88,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 88,
               "articleFile": "data/articles/nature-uni6-03.json"
             },
@@ -1474,7 +1474,7 @@
               "id": "nature-uni6-04",
               "title": "盈亏圆缺的月相",
               "page": 89,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 89,
               "articleFile": "data/articles/nature-uni6-04.json"
             },
@@ -1482,7 +1482,7 @@
               "id": "nature-uni6-05",
               "title": "日食和月食",
               "page": 90,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 90,
               "articleFile": "data/articles/nature-uni6-05.json"
             },
@@ -1490,7 +1490,7 @@
               "id": "nature-uni6-06",
               "title": "跟着月亮变化的潮汐",
               "page": 90,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 90,
               "articleFile": "data/articles/nature-uni6-06.json"
             },
@@ -1498,7 +1498,7 @@
               "id": "nature-uni6-07",
               "title": "摄动和进动",
               "page": 91,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 91,
               "articleFile": "data/articles/nature-uni6-07.json"
             },
@@ -1506,7 +1506,7 @@
               "id": "nature-uni6-08",
               "title": "年月日的由来——历法",
               "page": 91,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 91,
               "articleFile": "data/articles/nature-uni6-08.json"
             },
@@ -1514,7 +1514,7 @@
               "id": "nature-uni6-09",
               "title": "体现季节变化的阳历",
               "page": 92,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 92,
               "articleFile": "data/articles/nature-uni6-09.json"
             },
@@ -1522,7 +1522,7 @@
               "id": "nature-uni6-10",
               "title": "反映月相变化的阴历",
               "page": 93,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 93,
               "articleFile": "data/articles/nature-uni6-10.json"
             },
@@ -1530,7 +1530,7 @@
               "id": "nature-uni6-11",
               "title": "阴阳兼顾的阴阳历",
               "page": 94,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 94,
               "articleFile": "data/articles/nature-uni6-11.json"
             },
@@ -1538,7 +1538,7 @@
               "id": "nature-uni6-12",
               "title": "农历中的阳历成分——二十四节气",
               "page": 94,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 94,
               "articleFile": "data/articles/nature-uni6-12.json"
             },
@@ -1546,7 +1546,7 @@
               "id": "nature-uni6-13",
               "title": "中国人民的伟大创造——农历",
               "page": 95,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 95,
               "articleFile": "data/articles/nature-uni6-13.json"
             },
@@ -1554,7 +1554,7 @@
               "id": "nature-uni6-14",
               "title": "串联中国历史年月的线条——干支纪时",
               "page": 96,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 96,
               "articleFile": "data/articles/nature-uni6-14.json"
             }

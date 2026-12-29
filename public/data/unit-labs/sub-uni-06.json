@@ -1,0 +1,109 @@
+{
+  "id": "sub-uni-06",
+  "subcategoryId": "sub-uni-06",
+  "title": "第 6 小单元巩固工坊：太阳系的运行",
+  "subtitle": "完成 2 个天文历法小挑战，玩转月相循环与三大历法！",
+  "badgeName": "天文历法小博士",
+  "stages": [
+    {
+      "id": "st-moon-phases",
+      "type": "sequence",
+      "title": "第 1 关：一个农历月的月相变身秀",
+      "instruction": "从农历初一到月底，按时间先后依次点亮下面 4 个经典月相吧！",
+      "audio": "audio/lab-uni-06-st1.mp3",
+      "steps": [
+        {
+          "id": "m1",
+          "label": "1. 新月 / 朔（初一，黑面朝向地球）",
+          "image": "images/lab/lab-uni6-newmoon.webp"
+        },
+        {
+          "id": "m2",
+          "label": "2. 上弦月（初八，西半边亮）",
+          "image": "images/lab/lab-uni6-firstq.webp"
+        },
+        {
+          "id": "m3",
+          "label": "3. 满月 / 望（十五十六，圆圆银盘）",
+          "image": "images/lab/lab-uni6-fullmoon.webp"
+        },
+        {
+          "id": "m4",
+          "label": "4. 下弦月（廿二廿三，东半边亮）",
+          "image": "images/lab/lab-uni6-lastq.webp"
+        }
+      ],
+      "successText": "太棒了！新月 → 上弦月 → 满月 → 下弦月，这就是 29.53 天一个朔望月的奇妙循环！",
+      "successAudio": "audio/lab-uni-06-st1-ok.mp3",
+      "wrongHint": "记住一个月的月相顺序：初一新月 → 初八上弦 → 十五满月 → 下半月下弦！",
+      "wrongAudio": "audio/lab-uni-06-st1-wrong.mp3"
+    },
+    {
+      "id": "st-calendars",
+      "type": "classify",
+      "title": "第 2 关：天文现象与历法归位赛",
+      "instruction": "把下面 6 个天文与历法知识分进「跟月亮有关（阴/月相）」和「跟太阳有关（阳/四季）」两个宝箱！",
+      "audio": "audio/lab-uni-06-st2.mp3",
+      "buckets": [
+        {
+          "id": "moon",
+          "label": "跟月亮有关",
+          "hint": "朔望月、月食、潮汐、纯阴历"
+        },
+        {
+          "id": "sun",
+          "label": "跟太阳有关",
+          "hint": "回归年、黄道、公历、二十四节气"
+        }
+      ],
+      "items": [
+        {
+          "id": "tide",
+          "label": "每日两涨两落的潮汐",
+          "bucketId": "moon",
+          "image": "images/lab/lab-uni6-tide.webp",
+          "fact": "潮汐主要由月球引力掀起，东汉王充早说“随月盛衰”！"
+        },
+        {
+          "id": "lunar_eclipse",
+          "label": "望日出现的古铜色月全食",
+          "bucketId": "moon",
+          "image": "images/lab/lab-uni6-eclipse.webp",
+          "fact": "月全食必发生在满月（望日），地球大气折射红光染红月面。"
+        },
+        {
+          "id": "islamic",
+          "label": "一年 354 天的纯阴历（回历）",
+          "bucketId": "moon",
+          "image": "images/lab/lab-uni6-lunarcal.webp",
+          "fact": "纯阴历只按 29.53 天朔望月排 12 个月，不对应四季。"
+        },
+        {
+          "id": "gregorian",
+          "label": "400 年 97 闰的现行公历",
+          "bucketId": "sun",
+          "image": "images/lab/lab-uni6-solarcal.webp",
+          "fact": "格里历（公历）紧盯 365.2422 天四季回归年，是典型阳历！"
+        },
+        {
+          "id": "solarterm",
+          "label": "太阳黄道每走 15° 的二十四节气",
+          "bucketId": "sun",
+          "image": "images/lab/lab-uni6-solarterm.webp",
+          "fact": "二十四节气是藏在农历里的纯阳历成分，精准指导农时！"
+        },
+        {
+          "id": "ecliptic",
+          "label": "太阳穿行 12 星座的黄道",
+          "bucketId": "sun",
+          "image": "images/lab/lab-uni6-ecliptic.webp",
+          "fact": "黄道是地球绕太阳公转造成的太阳周年视运动大圆。"
+        }
+      ],
+      "successText": "全对通关！你已经彻底分清了太阳回归年和月亮朔望月，成为小小天文历法博士啦！",
+      "successAudio": "audio/lab-uni-06-st2-ok.mp3",
+      "wrongHint": "想想看：潮汐、月食、纯阴历看月亮；公历、二十四节气、黄道看太阳！",
+      "wrongAudio": "audio/lab-uni-06-st2-wrong.mp3"
+    }
+  ]
+}
