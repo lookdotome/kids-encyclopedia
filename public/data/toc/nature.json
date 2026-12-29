@@ -3582,105 +3582,140 @@
               "id": "nature-geo4-01",
               "title": "世界第一长河——尼罗河",
               "page": 235,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 235,
+              "articleFile": "data/articles/nature-geo4-01.json"
             },
             {
               "id": "nature-geo4-02",
               "title": "河流之王——亚马孙河",
               "page": 235,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 235,
+              "articleFile": "data/articles/nature-geo4-02.json"
             },
             {
               "id": "nature-geo4-03",
               "title": "中国第一大河——长江",
               "page": 236,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 236,
+              "articleFile": "data/articles/nature-geo4-03.json"
             },
             {
               "id": "nature-geo4-04",
               "title": "欧洲第一大河——伏尔加河",
               "page": 237,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 237,
+              "articleFile": "data/articles/nature-geo4-04.json"
             },
             {
               "id": "nature-geo4-05",
               "title": "美丽的国际河流——多瑙河",
               "page": 237,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 237,
+              "articleFile": "data/articles/nature-geo4-05.json"
             },
             {
               "id": "nature-geo4-06",
               "title": "印度的“圣河”——恒河",
               "page": 237,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 237,
+              "articleFile": "data/articles/nature-geo4-06.json"
             },
             {
               "id": "nature-geo4-07",
               "title": "中华民族的摇篮——黄河",
               "page": 238,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 238,
+              "articleFile": "data/articles/nature-geo4-07.json"
             },
             {
               "id": "nature-geo4-08",
               "title": "世界最长的运河——京杭大运河",
               "page": 239,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 239,
+              "articleFile": "data/articles/nature-geo4-08.json"
             },
             {
               "id": "nature-geo4-09",
               "title": "“东方伟大的航道”——苏伊士运河",
               "page": 240,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 240,
+              "articleFile": "data/articles/nature-geo4-09.json"
             },
             {
               "id": "nature-geo4-10",
               "title": "“老人河”——密西西比河",
               "page": 240,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 240,
+              "articleFile": "data/articles/nature-geo4-10.json"
             },
             {
               "id": "nature-geo4-11",
               "title": "欧洲的黄金水道——莱茵河",
               "page": 240,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 240,
+              "articleFile": "data/articles/nature-geo4-11.json"
             },
             {
               "id": "nature-geo4-12",
               "title": "“淡水机枪”——刚果河",
               "page": 241,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 241,
+              "articleFile": "data/articles/nature-geo4-12.json"
             },
             {
               "id": "nature-geo4-13",
               "title": "印、巴共属的河流——印度河",
               "page": 241,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 241,
+              "articleFile": "data/articles/nature-geo4-13.json"
             },
             {
               "id": "nature-geo4-14",
               "title": "世界最宽的瀑布——莫西奥图尼亚瀑布",
               "page": 242,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 242,
+              "articleFile": "data/articles/nature-geo4-14.json"
             },
             {
               "id": "nature-geo4-15",
               "title": "横跨两国的大水帘——尼亚加拉瀑布",
               "page": 242,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 242,
+              "articleFile": "data/articles/nature-geo4-15.json"
             },
             {
               "id": "nature-geo4-16",
               "title": "世界最高的瀑布——安赫尔瀑布",
               "page": 243,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 243,
+              "articleFile": "data/articles/nature-geo4-16.json"
             },
             {
               "id": "nature-geo4-17",
               "title": "人间天堂——博卡拉河谷",
               "page": 243,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 243,
+              "articleFile": "data/articles/nature-geo4-17.json"
             }
-          ]
+          ],
+          "labId": "sub-geo-04"
         },
         {
           "id": "sub-geo-05",

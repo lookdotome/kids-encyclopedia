@@ -1,0 +1,109 @@
+{
+  "id": "sub-geo-04",
+  "subcategoryId": "sub-geo-04",
+  "title": "第 4 小单元巩固工坊：源远流长的河",
+  "subtitle": "完成 2 个江河大探险挑战：先把“世界四大长河”按长度排排队，再分清“人类开凿的伟大运河”和“大自然雕琢的世界名瀑”！",
+  "badgeName": "江河飞瀑大航海家",
+  "stages": [
+    {
+      "id": "st-world-rivers-order",
+      "type": "sequence",
+      "title": "第 1 关：世界四大长河比身高！（从最长到第四长）",
+      "instruction": "把下面 4 条地球上最长的超级大河，按照**原书河流长度从第一到第四**的顺序依次点亮吧！",
+      "audio": "audio/lab-geo-04-st1.mp3",
+      "steps": [
+        {
+          "id": "rv1",
+          "label": "1. 尼罗河（6670 公里）：非洲沙漠“绿色长廊”",
+          "image": "images/lab/lab-geo4-nile.webp"
+        },
+        {
+          "id": "rv2",
+          "label": "2. 亚马孙河（6400 公里）：南美雨林“河流之王”",
+          "image": "images/lab/lab-geo4-amazon.webp"
+        },
+        {
+          "id": "rv3",
+          "label": "3. 长江（6300 公里）：中国第一大河“黄金水道”",
+          "image": "images/lab/lab-geo4-yangtze.webp"
+        },
+        {
+          "id": "rv4",
+          "label": "4. 密西西比河（6020 公里）：北美洲“老人河”",
+          "image": "images/lab/lab-geo4-mississippi.webp"
+        }
+      ],
+      "successText": "太稳了！尼罗河（6670）→ 亚马孙河（6400）→ 长江（6300）→ 密西西比河（6020），世界四大长河顺序烂熟于心！",
+      "successAudio": "audio/lab-geo-04-st1-ok.mp3",
+      "wrongHint": "记住世界四大长河顺序：尼罗河（6670 公里）→ 亚马孙河（6400 公里）→ 长江（6300 公里）→ 密西西比河（6020 公里）！",
+      "wrongAudio": "audio/lab-geo-04-st1-wrong.mp3"
+    },
+    {
+      "id": "st-river-vs-canal-waterfall",
+      "type": "classify",
+      "title": "第 2 关：人工黄金运河 vs 震撼世界名瀑大分类！",
+      "instruction": "把下面 6 个水上奇迹，准确送进「人类开凿的伟大运河」和「大自然雕琢的世界名瀑」两个探险档案盒！",
+      "audio": "audio/lab-geo-04-st2.mp3",
+      "buckets": [
+        {
+          "id": "canal",
+          "label": "人类开凿·伟大运河",
+          "hint": "古代或近代人类用智慧挖通的南北或跨洋黄金航道"
+        },
+        {
+          "id": "waterfall",
+          "label": "自然奇迹·世界名瀑",
+          "hint": "滔滔大河飞越悬崖断层造就的震天水帘奇观"
+        }
+      ],
+      "items": [
+        {
+          "id": "grandcanal",
+          "label": "京杭大运河（1794 公里世界最长，连通五大水系）",
+          "bucketId": "canal",
+          "image": "images/lab/lab-geo4-grandcanal.webp",
+          "fact": "始凿于公元前 485 年，是与万里长城媲美的世界遗产！"
+        },
+        {
+          "id": "suez",
+          "label": "苏伊士运河（172.5 公里，沟通红海与地中海）",
+          "bucketId": "canal",
+          "image": "images/lab/lab-geo4-suez.webp",
+          "fact": "全程无船闸，替海轮省去绕道好望角上万公里航程！"
+        },
+        {
+          "id": "victoria",
+          "label": "莫西奥图尼亚瀑布（宽 1800 米，声若雷鸣的雨雾）",
+          "bucketId": "waterfall",
+          "image": "images/lab/lab-geo4-victoria.webp",
+          "fact": "非洲赞比西河上世界最宽巨瀑，日出日落架起绚丽彩虹！"
+        },
+        {
+          "id": "niagara",
+          "label": "尼亚加拉瀑布（横跨美加两国，三倍黄河水量）",
+          "bucketId": "waterfall",
+          "image": "images/lab/lab-geo4-niagara.webp",
+          "fact": "山羊岛隔开加拿大马蹄形瀑布与美国亚美利加瀑布！"
+        },
+        {
+          "id": "angel",
+          "label": "安赫尔瀑布（落差 979 米，世界最高瀑布）",
+          "bucketId": "waterfall",
+          "image": "images/lab/lab-geo4-angel.webp",
+          "fact": "藏身委内瑞拉云雾魔鬼崖，高度是莫西奥图尼亚瀑布的八倍多！"
+        },
+        {
+          "id": "rhine",
+          "label": "莱茵河瀑布（瑞德交界宽 110 米欧洲最大瀑布）",
+          "bucketId": "waterfall",
+          "image": "images/lab/lab-geo4-rhine.webp",
+          "fact": "位于欧洲黄金水道莱茵河上游，可乘小船直抵瀑底！"
+        }
+      ],
+      "successText": "满分通关！人类运河与自然名瀑你一眼就能认出来，恭喜荣获“江河飞瀑大航海家”勋章！",
+      "successAudio": "audio/lab-geo-04-st2-ok.mp3",
+      "wrongHint": "分一分：京杭大运河和苏伊士运河是人类开凿的伟大运河；莫西奥图尼亚、尼亚加拉、安赫尔和莱茵河瀑布都是大自然造就的瀑布！",
+      "wrongAudio": "audio/lab-geo-04-st2-wrong.mp3"
+    }
+  ]
+}
