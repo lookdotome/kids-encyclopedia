@@ -1,0 +1,95 @@
+{
+  "id": "lab-bs-06",
+  "subcategoryId": "sub-bs-06",
+  "title": "人体运动支架小工坊",
+  "subtitle": "分清中轴骨、四肢骨与肌肉关节的分工，搭建你的人体运动系统！",
+  "badgeName": "骨骼运动小达人",
+  "stages": [
+    {
+      "id": "st1",
+      "type": "classify",
+      "title": "第一关：中轴骨 vs 四肢骨",
+      "instruction": "颅骨、脊柱和胸廓属于保护脏器的大梁——中轴骨；上肢骨、下肢骨和足弓属于负责运动的四肢骨。把它们放进对应的篮子里吧！",
+      "audio": "audio/lab-bs-06-st1.mp3",
+      "buckets": [
+        {
+          "id": "axial",
+          "label": "中轴骨（大梁）",
+          "hint": "颅骨、脊柱、胸廓"
+        },
+        {
+          "id": "appendicular",
+          "label": "四肢骨（运动支柱）",
+          "hint": "上肢骨、下肢骨、足弓"
+        }
+      ],
+      "items": [
+        {
+          "id": "skull",
+          "label": "颅骨",
+          "image": "images/lab/lab-bs6-skull.webp",
+          "bucket": "axial"
+        },
+        {
+          "id": "spine",
+          "label": "脊柱",
+          "image": "images/lab/lab-bs6-spine.webp",
+          "bucket": "axial"
+        },
+        {
+          "id": "arm",
+          "label": "上肢骨",
+          "image": "images/lab/lab-bs6-arm.webp",
+          "bucket": "appendicular"
+        },
+        {
+          "id": "foot",
+          "label": "足弓与下肢骨",
+          "image": "images/lab/lab-bs6-foot.webp",
+          "bucket": "appendicular"
+        }
+      ]
+    },
+    {
+      "id": "st2",
+      "type": "classify",
+      "title": "第二关：动力发动机 vs 稳固与顺滑连接",
+      "instruction": "肌肉收缩提供运动动力，韧带和关节负责稳固连接和灵活转动。再来分一分吧！",
+      "audio": "audio/lab-bs-06-st2.mp3",
+      "buckets": [
+        {
+          "id": "power",
+          "label": "动力发动机",
+          "hint": "骨骼肌、平滑肌、心肌"
+        },
+        {
+          "id": "connector",
+          "label": "连接与轴承",
+          "hint": "韧带、关节"
+        }
+      ],
+      "items": [
+        {
+          "id": "muscle",
+          "label": "骨骼肌",
+          "image": "images/lab/lab-bs6-muscle.webp",
+          "bucket": "power"
+        },
+        {
+          "id": "ligament",
+          "label": "韧带",
+          "image": "images/lab/lab-bs6-ligament.webp",
+          "bucket": "connector"
+        },
+        {
+          "id": "joint",
+          "label": "膝关节",
+          "image": "images/lab/lab-bs6-joint.webp",
+          "bucket": "connector"
+        }
+      ]
+    }
+  ],
+  "victoryText": "太棒了！你已经掌握了骨骼、肌肉、韧带和关节协同工作的秘密，获得骨骼运动小达人徽章！",
+  "victoryAudio": "audio/lab-bs-06-victory.mp3"
+}

@@ -7711,61 +7711,61 @@
               "id": "nature-bs2-01",
               "title": "科学的食物加工厂——消化道和消化腺",
               "page": 494,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bs2-02",
               "title": "食物的加工方式——消化与吸收",
               "page": 495,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bs2-03",
               "title": "人体最坚硬的结构——牙齿",
               "page": 495,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bs2-04",
               "title": "微妙的消化液——唾液",
               "page": 496,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bs2-05",
               "title": "食物的中间加工站——胃",
               "page": 497,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bs2-06",
               "title": "人体化工厂——肝脏",
               "page": 497,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bs2-07",
               "title": "高级乳化剂——胆汁",
               "page": 498,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bs2-08",
               "title": "人体重要的消化腺——胰",
               "page": 498,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bs2-09",
               "title": "吸收营养的主要器官——小肠",
               "page": 499,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bs2-10",
               "title": "消化道的最后肠段——大肠",
               "page": 500,
-              "status": "planned"
+              "status": "ready"
             }
           ]
         },
@@ -7880,43 +7880,43 @@
               "id": "nature-bs4-01",
               "title": "出色的通气管道——呼吸系统",
               "page": 508,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bs4-02",
               "title": "空气的预处理站——鼻",
               "page": 508,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bs4-03",
               "title": "人体交通的要塞——咽和喉",
               "page": 509,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bs4-04",
               "title": "气体交换的主道——气管和支气管",
               "page": 510,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bs4-05",
               "title": "结构巧妙的换气站——肺和肺泡",
               "page": 510,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bs4-06",
               "title": "肺活量并不是肺的总容量",
               "page": 511,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bs4-07",
               "title": "吐故纳新——人体的气体交换",
               "page": 512,
-              "status": "planned"
+              "status": "ready"
             }
           ]
         },
@@ -7967,37 +7967,37 @@
               "id": "nature-bs6-01",
               "title": "精密的人体支架——骨和骨骼",
               "page": 515,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bs6-02",
               "title": "人体的大梁——中轴骨",
               "page": 516,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bs6-03",
               "title": "运动的支柱——四肢骨",
               "page": 516,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bs6-04",
               "title": "人体运动的发动机——肌肉",
               "page": 517,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bs6-05",
               "title": "坚韧的纽带——韧带",
               "page": 518,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bs6-06",
               "title": "巧妙的轴承——关节",
               "page": 518,
-              "status": "planned"
+              "status": "ready"
             }
           ]
         },
@@ -8009,7 +8009,7 @@
               "id": "nature-bs7-01",
               "title": "统帅人体的神经系统",
               "page": 519,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 519,
               "articleFile": "data/articles/nature-bs7-01.json"
             },
@@ -8017,7 +8017,7 @@
               "id": "nature-bs7-02",
               "title": "人体的最高司令部——大脑",
               "page": 520,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 520,
               "articleFile": "data/articles/nature-bs7-02.json"
             },
@@ -8025,7 +8025,7 @@
               "id": "nature-bs7-03",
               "title": "使动作谐调准确的小脑",
               "page": 521,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 521,
               "articleFile": "data/articles/nature-bs7-03.json"
             },
@@ -8033,7 +8033,7 @@
               "id": "nature-bs7-04",
               "title": "两个大脑半球之间的脑——间脑",
               "page": 521,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 521,
               "articleFile": "data/articles/nature-bs7-04.json"
             },
@@ -8041,7 +8041,7 @@
               "id": "nature-bs7-05",
               "title": "维系生命基本活动的脑干",
               "page": 521,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 521,
               "articleFile": "data/articles/nature-bs7-05.json"
             },
@@ -8049,7 +8049,7 @@
               "id": "nature-bs7-06",
               "title": "脊髓——中枢神经的一部分",
               "page": 522,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 522,
               "articleFile": "data/articles/nature-bs7-06.json"
             },
@@ -8057,7 +8057,7 @@
               "id": "nature-bs7-07",
               "title": "独立作战的植物性神经",
               "page": 522,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 522,
               "articleFile": "data/articles/nature-bs7-07.json"
             },
@@ -8065,7 +8065,7 @@
               "id": "nature-bs7-08",
               "title": "精密灵敏的眼睛",
               "page": 523,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 523,
               "articleFile": "data/articles/nature-bs7-08.json"
             },
@@ -8073,7 +8073,7 @@
               "id": "nature-bs7-09",
               "title": "视觉的产生",
               "page": 524,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 524,
               "articleFile": "data/articles/nature-bs7-09.json"
             },
@@ -8081,7 +8081,7 @@
               "id": "nature-bs7-10",
               "title": "耳朵与听觉",
               "page": 524,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 524,
               "articleFile": "data/articles/nature-bs7-10.json"
             },
@@ -8089,7 +8089,7 @@
               "id": "nature-bs7-11",
               "title": "舌头与味觉",
               "page": 525,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 525,
               "articleFile": "data/articles/nature-bs7-11.json"
             },
@@ -8097,7 +8097,7 @@
               "id": "nature-bs7-12",
               "title": "嗅觉的特点",
               "page": 525,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 525,
               "articleFile": "data/articles/nature-bs7-12.json"
             },
@@ -8105,7 +8105,7 @@
               "id": "nature-bs7-13",
               "title": "皮肤的感觉",
               "page": 526,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 526,
               "articleFile": "data/articles/nature-bs7-13.json"
             },
@@ -8113,7 +8113,7 @@
               "id": "nature-bs7-14",
               "title": "体温与体温调节",
               "page": 526,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 526,
               "articleFile": "data/articles/nature-bs7-14.json"
             }
@@ -8126,45 +8126,45 @@
           "entries": [
             {
               "id": "nature-bs8-01",
-              "title": "调节体液的内分泌系统",
+              "title": "内分泌系统",
               "page": 528,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bs8-02",
               "title": "神奇的脑垂体",
               "page": 528,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bs8-03",
               "title": "“急中生智”和肾上腺",
               "page": 529,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bs8-04",
               "title": "血糖和胰岛",
               "page": 529,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bs8-05",
               "title": "生殖活动的原动力——性激素",
               "page": 530,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bs8-06",
               "title": "甲状腺——生命的调节剂",
               "page": 530,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bs8-07",
               "title": "体液调节",
               "page": 531,
-              "status": "planned"
+              "status": "ready"
             }
           ]
         },
@@ -8176,45 +8176,60 @@
               "id": "nature-bs9-01",
               "title": "生长发育的几个阶段",
               "page": 531,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 531,
+              "articleFile": "data/articles/nature-bs9-01.json"
             },
             {
               "id": "nature-bs9-02",
               "title": "遗传与变异的奥秘",
               "page": 532,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 532,
+              "articleFile": "data/articles/nature-bs9-02.json"
             },
             {
               "id": "nature-bs9-03",
               "title": "遗传的密码",
               "page": 532,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 532,
+              "articleFile": "data/articles/nature-bs9-03.json"
             },
             {
               "id": "nature-bs9-04",
               "title": "人类的返祖现象",
               "page": 533,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 533,
+              "articleFile": "data/articles/nature-bs9-04.json"
             },
             {
               "id": "nature-bs9-05",
               "title": "双胞胎的秘密",
               "page": 534,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 534,
+              "articleFile": "data/articles/nature-bs9-05.json"
             },
             {
               "id": "nature-bs9-06",
               "title": "人类学家的警告和计划生育",
               "page": 534,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 534,
+              "articleFile": "data/articles/nature-bs9-06.json"
             },
             {
               "id": "nature-bs9-07",
               "title": "消极优生与积极优生",
               "page": 534,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 535,
+              "articleFile": "data/articles/nature-bs9-07.json"
             }
-          ]
+          ],
+          "labFile": "data/unit-labs/sub-bs-09.json"
         }
       ]
     },
@@ -8232,63 +8247,84 @@
               "id": "nature-bh1-01",
               "title": "生命在于运动",
               "page": 536,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 536,
+              "articleFile": "data/articles/nature-bh1-01.json"
             },
             {
               "id": "nature-bh1-02",
               "title": "预防接种",
               "page": 537,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 537,
+              "articleFile": "data/articles/nature-bh1-02.json"
             },
             {
               "id": "nature-bh1-03",
               "title": "皮肤的保健",
               "page": 537,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 537,
+              "articleFile": "data/articles/nature-bh1-03.json"
             },
             {
               "id": "nature-bh1-04",
               "title": "爱护眼睛",
               "page": 537,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 537,
+              "articleFile": "data/articles/nature-bh1-04.json"
             },
             {
               "id": "nature-bh1-05",
               "title": "姿势与体态",
               "page": 538,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 538,
+              "articleFile": "data/articles/nature-bh1-05.json"
             },
             {
               "id": "nature-bh1-06",
               "title": "呼吸与健康",
               "page": 539,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 539,
+              "articleFile": "data/articles/nature-bh1-06.json"
             },
             {
               "id": "nature-bh1-07",
               "title": "睡眠与健康",
               "page": 539,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 539,
+              "articleFile": "data/articles/nature-bh1-07.json"
             },
             {
               "id": "nature-bh1-08",
               "title": "吸烟——慢性自杀",
               "page": 540,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 540,
+              "articleFile": "data/articles/nature-bh1-08.json"
             },
             {
               "id": "nature-bh1-09",
               "title": "牙齿保健",
               "page": 541,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 541,
+              "articleFile": "data/articles/nature-bh1-09.json"
             },
             {
               "id": "nature-bh1-10",
               "title": "饮酒与健康",
               "page": 541,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 541,
+              "articleFile": "data/articles/nature-bh1-10.json"
             }
-          ]
+          ],
+          "labFile": "data/unit-labs/sub-bh-01.json"
         },
         {
           "id": "sub-bh-02",
@@ -8308,7 +8344,7 @@
             },
             {
               "id": "nature-bh2-03",
-              "title": "维生素与维生素缺乏症",
+              "title": "维生素和维生素缺乏症",
               "page": 543,
               "status": "planned"
             },
@@ -8346,21 +8382,28 @@
               "id": "nature-bh3-01",
               "title": "青春发育期",
               "page": 546,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 546,
+              "articleFile": "data/articles/nature-bh3-01.json"
             },
             {
               "id": "nature-bh3-02",
               "title": "青春期卫生",
               "page": 547,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 547,
+              "articleFile": "data/articles/nature-bh3-02.json"
             },
             {
               "id": "nature-bh3-03",
               "title": "青春期的性冲动",
               "page": 547,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 547,
+              "articleFile": "data/articles/nature-bh3-03.json"
             }
-          ]
+          ],
+          "labFile": "data/unit-labs/sub-bh-03.json"
         },
         {
           "id": "sub-bh-04",
@@ -8436,37 +8479,49 @@
               "id": "nature-bh5-01",
               "title": "注射——输入药物的捷径",
               "page": 553,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 553,
+              "articleFile": "data/articles/nature-bh5-01.json"
             },
             {
               "id": "nature-bh5-02",
               "title": "输液——抢救的有效手段",
               "page": 553,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 553,
+              "articleFile": "data/articles/nature-bh5-02.json"
             },
             {
               "id": "nature-bh5-03",
               "title": "输血——挽救生命的应急措施",
               "page": 554,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 554,
+              "articleFile": "data/articles/nature-bh5-03.json"
             },
             {
               "id": "nature-bh5-04",
               "title": "心电图——观察心脏的眼睛",
               "page": 554,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 554,
+              "articleFile": "data/articles/nature-bh5-04.json"
             },
             {
               "id": "nature-bh5-05",
               "title": "显示大脑活动的脑电图",
               "page": 555,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 555,
+              "articleFile": "data/articles/nature-bh5-05.json"
             },
             {
               "id": "nature-bh5-06",
               "title": "透视、拍片与造影",
               "page": 556,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 556,
+              "articleFile": "data/articles/nature-bh5-06.json"
             },
             {
               "id": "nature-bh5-07",

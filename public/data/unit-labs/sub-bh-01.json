@@ -1,0 +1,118 @@
+{
+  "id": "sub-bh-01",
+  "volumeId": "nature",
+  "categoryId": "cat-body-health",
+  "title": "爱护身体好习惯大闯关",
+  "subtitle": "帮健康小卫士辨别日常护体好习惯与伤身坏习惯，把身体照顾得棒棒的！",
+  "badgeName": "健康生活小达人",
+  "stages": [
+    {
+      "id": "st1",
+      "type": "classify",
+      "prompt": "第一关：把下面 6 张习惯卡片分到“爱护身体好习惯”和“伤身坏习惯”两个阵营吧！",
+      "audio": "audio/lab-bh-01-st1.mp3",
+      "buckets": [
+        {
+          "id": "good",
+          "label": "爱护身体好习惯",
+          "color": "#5B9A8B"
+        },
+        {
+          "id": "bad",
+          "label": "伤身坏习惯",
+          "color": "#D96B52"
+        }
+      ],
+      "items": [
+        {
+          "id": "sport",
+          "label": "每天跑跳锻炼",
+          "image": "images/lab/bh1-sport.webp",
+          "bucket": "good"
+        },
+        {
+          "id": "vaccine",
+          "label": "按计划接种疫苗",
+          "image": "images/lab/bh1-vaccine.webp",
+          "bucket": "good"
+        },
+        {
+          "id": "tooth",
+          "label": "早晚刷牙、饭后漱口",
+          "image": "images/lab/bh1-tooth.webp",
+          "bucket": "good"
+        },
+        {
+          "id": "sleep",
+          "label": "早睡早起、睡足 10 小时",
+          "image": "images/lab/bh1-sleep.webp",
+          "bucket": "good"
+        },
+        {
+          "id": "eye",
+          "label": "躺着或暗光下近距离看书",
+          "image": "images/lab/bh1-eye.webp",
+          "bucket": "bad"
+        },
+        {
+          "id": "nosmoke",
+          "label": "吸烟或未成年饮酒",
+          "image": "images/lab/bh1-nosmoke.webp",
+          "bucket": "bad"
+        }
+      ],
+      "feedbackOk": "全对啦！坚持运动、按时接种、早晚护牙和充足睡眠是四大护体法宝，不良用眼和烟酒一定要坚决说不！",
+      "audioOk": "audio/lab-bh-01-st1-ok.mp3",
+      "feedbackWrong": "再仔细看看卡片上的做法：躺着看书和吸烟饮酒都会伤害身体，其余四项都是超棒的健康好习惯哦！",
+      "audioWrong": "audio/lab-bh-01-st1-wrong.mp3"
+    },
+    {
+      "id": "st2",
+      "type": "classify",
+      "prompt": "第二关：对号入座！下面 4 个好习惯主要在保护哪类身体功能？",
+      "audio": "audio/lab-bh-01-st2.mp3",
+      "buckets": [
+        {
+          "id": "grow",
+          "label": "促进长高与体态发育",
+          "color": "#4D88B8"
+        },
+        {
+          "id": "guard",
+          "label": "预防疾病与保护五官",
+          "color": "#D97B93"
+        }
+      ],
+      "items": [
+        {
+          "id": "g-sport",
+          "label": "跳绳游泳促骺软骨板生长",
+          "image": "images/lab/bh1-sport.webp",
+          "bucket": "grow"
+        },
+        {
+          "id": "g-sleep",
+          "label": "熟睡分泌更多生长激素",
+          "image": "images/lab/bh1-sleep.webp",
+          "bucket": "grow"
+        },
+        {
+          "id": "g-vaccine",
+          "label": "预防接种筑起免疫防线",
+          "image": "images/lab/bh1-vaccine.webp",
+          "bucket": "guard"
+        },
+        {
+          "id": "g-tooth",
+          "label": "竖刷清洁防产酸菌蛀牙",
+          "image": "images/lab/bh1-tooth.webp",
+          "bucket": "guard"
+        }
+      ],
+      "feedbackOk": "太棒了！运动加充足睡眠让你长得更高更挺拔，接种疫苗和认真刷牙帮身体和牙齿挡住病菌侵袭！",
+      "audioOk": "audio/lab-bh-01-st2-ok.mp3",
+      "feedbackWrong": "提示一下：跳绳锻炼和熟睡分泌生长激素最能帮我们长高，接种疫苗和刷牙主要是防病护牙哦！",
+      "audioWrong": "audio/lab-bh-01-st2-wrong.mp3"
+    }
+  ]
+}

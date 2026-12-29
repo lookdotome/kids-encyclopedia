@@ -1,0 +1,106 @@
+{
+  "id": "sub-bh-03",
+  "volumeId": "nature",
+  "categoryId": "cat-body-health",
+  "title": "青春期阳光成长加油站",
+  "subtitle": "掌握青春期身心变化与科学保健要点，分辨健康好做法与伤身小误区！",
+  "badgeName": "阳光成长小先锋",
+  "stages": [
+    {
+      "id": "st1",
+      "type": "classify",
+      "prompt": "第一关：把下面 4 张卡片分成“青春期科学保健好做法”和“影响发育的误区”！",
+      "audio": "audio/lab-bh-03-st1.mp3",
+      "buckets": [
+        {
+          "id": "good",
+          "label": "科学保健好做法",
+          "color": "#5B9A8B"
+        },
+        {
+          "id": "bad",
+          "label": "影响发育的误区",
+          "color": "#D96B52"
+        }
+      ],
+      "items": [
+        {
+          "id": "i-food",
+          "label": "均衡摄入蛋白与绿叶蔬果",
+          "image": "images/lab/bh3-food.webp",
+          "bucket": "good"
+        },
+        {
+          "id": "i-hobby",
+          "label": "投入学习、运动与健康兴趣",
+          "image": "images/lab/bh3-hobby.webp",
+          "bucket": "good"
+        },
+        {
+          "id": "i-routine",
+          "label": "规律作息、注意个人清洁",
+          "image": "images/lab/bh3-routine.webp",
+          "bucket": "good"
+        },
+        {
+          "id": "i-grow",
+          "label": "过分节食、束胸或手拔胡须",
+          "image": "images/lab/bh3-grow.webp",
+          "bucket": "bad"
+        }
+      ],
+      "feedbackOk": "全对啦！均衡饮食、规律作息、热爱运动和学习是青春期最棒的护身符，盲目节食、束胸和拔胡须都会伤害发育哦！",
+      "audioOk": "audio/lab-bh-03-st1-ok.mp3",
+      "feedbackWrong": "再仔细看看哦：过分节食、束胸束腰和手拔胡须都会损害健康，其余三项都是科学的青春期好习惯！",
+      "audioWrong": "audio/lab-bh-03-st1-wrong.mp3"
+    },
+    {
+      "id": "st2",
+      "type": "classify",
+      "prompt": "第二关：对应一下！下面 4 项分别属于“青春期自然发育变化”还是“日常自我管理行动”？",
+      "audio": "audio/lab-bh-03-st2.mp3",
+      "buckets": [
+        {
+          "id": "body",
+          "label": "青春期自然发育变化",
+          "color": "#4D88B8"
+        },
+        {
+          "id": "action",
+          "label": "日常自我管理行动",
+          "color": "#D97B93"
+        }
+      ],
+      "items": [
+        {
+          "id": "c2-grow",
+          "label": "身高猛蹿与出现第二性征",
+          "image": "images/lab/bh3-grow.webp",
+          "bucket": "body"
+        },
+        {
+          "id": "c2-food",
+          "label": "多吃豆类蛋奶补充成长营养",
+          "image": "images/lab/bh3-food.webp",
+          "bucket": "action"
+        },
+        {
+          "id": "c2-routine",
+          "label": "按时早睡早起、温水清洁",
+          "image": "images/lab/bh3-routine.webp",
+          "bucket": "action"
+        },
+        {
+          "id": "c2-hobby",
+          "label": "用运动和才艺保持阳光心态",
+          "image": "images/lab/bh3-hobby.webp",
+          "bucket": "action"
+        }
+      ],
+      "feedbackOk": "答得太棒了！身高猛蹿和第二性征是身体自然成长的美好信号，配合营养、作息和兴趣管理，就能阳光度过青春期！",
+      "audioOk": "audio/lab-bh-03-st2-ok.mp3",
+      "feedbackWrong": "提示一下：身高猛蹿与第二性征属于身体的自然发育变化，吃好、睡好、培养兴趣都是我们可以主动做到的好行动！",
+      "audioWrong": "audio/lab-bh-03-st2-wrong.mp3"
+    }
+  ]
+}

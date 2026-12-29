@@ -1,0 +1,118 @@
+{
+  "id": "sub-bs-07",
+  "volumeId": "nature",
+  "title": "神经系统与五官探秘工坊",
+  "subtitle": "帮“人体指挥部”分清中枢司令部和前线感觉器官，再给每种感官找到专属本领！",
+  "badgeName": "神经系统小指挥官",
+  "stages": [
+    {
+      "id": "st1",
+      "type": "classify",
+      "prompt": "第一关：中枢指挥部 vs 前线感官哨兵：把下面 6 个结构分到正确阵营：哪些属于“中枢神经指挥部”，哪些属于“前线感觉器官”？",
+      "audio": "audio/lab-bs-07-st1.mp3",
+      "buckets": [
+        {
+          "id": "cns",
+          "label": "中枢神经指挥部（发布指令）",
+          "color": "#4D88B8"
+        },
+        {
+          "id": "sense",
+          "label": "前线感觉器官（收集信号）",
+          "color": "#D97B93"
+        }
+      ],
+      "items": [
+        {
+          "id": "c-brain",
+          "label": "大脑与小脑",
+          "image": "images/lab/bs7-brain.webp",
+          "bucket": "cns"
+        },
+        {
+          "id": "c-spinal",
+          "label": "脊髓",
+          "image": "images/lab/bs7-spinal.webp",
+          "bucket": "cns"
+        },
+        {
+          "id": "c-eye",
+          "label": "眼睛",
+          "image": "images/lab/bs7-eye.webp",
+          "bucket": "sense"
+        },
+        {
+          "id": "c-ear",
+          "label": "耳朵",
+          "image": "images/lab/bs7-ear.webp",
+          "bucket": "sense"
+        },
+        {
+          "id": "c-tongue",
+          "label": "舌头与味蕾",
+          "image": "images/lab/bs7-tongue.webp",
+          "bucket": "sense"
+        },
+        {
+          "id": "c-nose",
+          "label": "鼻腔嗅粘膜",
+          "image": "images/lab/bs7-nose.webp",
+          "bucket": "sense"
+        }
+      ],
+      "feedbackOk": "太棒了！脑和脊髓组成中枢神经系统这个“总司令部”，眼、耳、舌、鼻则是收集外界消息的前线感觉器官！",
+      "audioOk": "audio/lab-bs-07-st1-ok.mp3",
+      "feedbackWrong": "再想想哦：藏在颅腔和脊柱里的脑与脊髓是“中枢指挥部”，负责看、听、尝、闻的是“前线感觉器官”。",
+      "audioWrong": "audio/lab-bs-07-st1-wrong.mp3"
+    },
+    {
+      "id": "st2",
+      "type": "classify",
+      "prompt": "第二关：物理信号 vs 化学分子信号：四大感官收到的外界信息各不一样：哪些感受光波和声波等“物理信号”，哪些感受溶解的“化学分子”？",
+      "audio": "audio/lab-bs-07-st2.mp3",
+      "buckets": [
+        {
+          "id": "phys",
+          "label": "接收光波 / 声波（物理信号）",
+          "color": "#5B9A8B"
+        },
+        {
+          "id": "chem",
+          "label": "感受溶解的化学分子",
+          "color": "#D96B52"
+        }
+      ],
+      "items": [
+        {
+          "id": "c2-eye",
+          "label": "眼睛（视网膜感光）",
+          "image": "images/lab/bs7-eye.webp",
+          "bucket": "phys"
+        },
+        {
+          "id": "c2-ear",
+          "label": "耳朵（耳蜗听声波）",
+          "image": "images/lab/bs7-ear.webp",
+          "bucket": "phys"
+        },
+        {
+          "id": "c2-tongue",
+          "label": "舌头（味蕾尝百味）",
+          "image": "images/lab/bs7-tongue.webp",
+          "bucket": "chem"
+        },
+        {
+          "id": "c2-nose",
+          "label": "鼻子（嗅细胞闻香气）",
+          "image": "images/lab/bs7-nose.webp",
+          "bucket": "chem"
+        }
+      ],
+      "feedbackOk": "全对啦！眼睛接收光波、耳朵接收声波振动（物理信号）；舌头味蕾和鼻腔嗅粘膜靠溶解在唾液或粘液里的化学分子辨味闻香！",
+      "audioOk": "audio/lab-bs-07-st2-ok.mp3",
+      "feedbackWrong": "提示一下：光线和声音振动属于物理信号，食物滋味和空气香味则来自微小的化学分子哦！",
+      "audioWrong": "audio/lab-bs-07-st2-wrong.mp3"
+    }
+  ],
+  "categoryId": "cat-body-struct"
+}

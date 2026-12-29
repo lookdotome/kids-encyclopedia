@@ -1,0 +1,95 @@
+{
+  "id": "lab-bs-08",
+  "subcategoryId": "sub-bs-08",
+  "title": "内分泌激素小工坊",
+  "subtitle": "认清总管脑垂体、代谢甲状腺、应急肾上腺与控糖胰岛的分工！",
+  "badgeName": "激素平衡小专家",
+  "stages": [
+    {
+      "id": "st1",
+      "type": "classify",
+      "title": "第一关：生长与代谢调节 vs 应急与血糖调节",
+      "instruction": "脑垂体与甲状腺主要管生长发育和全身代谢，肾上腺管应急冲刺，胰岛管血糖平衡。把它们分到对应的篮子里吧！",
+      "audio": "audio/lab-bs-08-st1.mp3",
+      "buckets": [
+        {
+          "id": "growth_meta",
+          "label": "生长与代谢调节",
+          "hint": "脑垂体、甲状腺"
+        },
+        {
+          "id": "stress_sugar",
+          "label": "应急与血糖调节",
+          "hint": "肾上腺、胰岛"
+        }
+      ],
+      "items": [
+        {
+          "id": "pituitary",
+          "label": "脑垂体",
+          "image": "images/lab/lab-bs8-pituitary.webp",
+          "bucket": "growth_meta"
+        },
+        {
+          "id": "thyroid",
+          "label": "甲状腺",
+          "image": "images/lab/lab-bs8-thyroid.webp",
+          "bucket": "growth_meta"
+        },
+        {
+          "id": "adrenal",
+          "label": "肾上腺",
+          "image": "images/lab/lab-bs8-adrenal.webp",
+          "bucket": "stress_sugar"
+        },
+        {
+          "id": "islet",
+          "label": "胰岛",
+          "image": "images/lab/lab-bs8-islet.webp",
+          "bucket": "stress_sugar"
+        }
+      ]
+    },
+    {
+      "id": "st2",
+      "type": "classify",
+      "title": "第二关：内分泌腺（无管腺） vs 外分泌腺（有管腺）",
+      "instruction": "内分泌腺没有导管，激素直接进血液；外分泌腺有导管，把分泌物排到特定部位。快来分一分吧！",
+      "audio": "audio/lab-bs-08-st2.mp3",
+      "buckets": [
+        {
+          "id": "endocrine",
+          "label": "内分泌腺（无管腺）",
+          "hint": "分泌激素进入血液"
+        },
+        {
+          "id": "exocrine",
+          "label": "外分泌腺（有管腺）",
+          "hint": "经导管排送分泌物"
+        }
+      ],
+      "items": [
+        {
+          "id": "thyroid2",
+          "label": "甲状腺",
+          "image": "images/lab/lab-bs8-thyroid.webp",
+          "bucket": "endocrine"
+        },
+        {
+          "id": "islet2",
+          "label": "胰岛",
+          "image": "images/lab/lab-bs8-islet.webp",
+          "bucket": "endocrine"
+        },
+        {
+          "id": "sweat",
+          "label": "汗腺与唾液腺",
+          "image": "images/lab/lab-bs8-exocrine.webp",
+          "bucket": "exocrine"
+        }
+      ]
+    }
+  ],
+  "victoryText": "太棒了！你已经分清了无管腺与有管腺，认识了神奇的激素信使家族，获得激素平衡小专家徽章！",
+  "victoryAudio": "audio/lab-bs-08-victory.mp3"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "lab-bs-04",
+  "subcategoryId": "sub-bs-04",
+  "title": "呼吸通气站小工坊",
+  "subtitle": "分清上呼吸道、下呼吸道与肺部换气站，认识呼吸系统的默契分工！",
+  "badgeName": "呼吸健康小卫士",
+  "stages": [
+    {
+      "id": "st1",
+      "type": "classify",
+      "title": "第一关：上呼吸道 vs 下呼吸道与换气站",
+      "instruction": "鼻、咽、喉属于上呼吸道；气管、支气管和肺泡属于下呼吸道与气体交换站。把它们分到对应的篮子里吧！",
+      "audio": "audio/lab-bs-04-st1.mp3",
+      "buckets": [
+        {
+          "id": "upper",
+          "label": "上呼吸道",
+          "hint": "鼻、咽、喉"
+        },
+        {
+          "id": "lower",
+          "label": "下呼吸道与肺",
+          "hint": "气管、支气管、肺泡"
+        }
+      ],
+      "items": [
+        {
+          "id": "nose",
+          "label": "鼻",
+          "image": "images/lab/lab-bs4-nose.webp",
+          "bucket": "upper"
+        },
+        {
+          "id": "pharynx",
+          "label": "咽与会厌",
+          "image": "images/lab/lab-bs4-pharynx.webp",
+          "bucket": "upper"
+        },
+        {
+          "id": "larynx",
+          "label": "喉与声带",
+          "image": "images/lab/lab-bs4-larynx.webp",
+          "bucket": "upper"
+        },
+        {
+          "id": "trachea",
+          "label": "气管与支气管",
+          "image": "images/lab/lab-bs4-trachea.webp",
+          "bucket": "lower"
+        },
+        {
+          "id": "alveoli",
+          "label": "肺与肺泡",
+          "image": "images/lab/lab-bs4-alveoli.webp",
+          "bucket": "lower"
+        }
+      ]
+    },
+    {
+      "id": "st2",
+      "type": "classify",
+      "title": "第二关：空气预处理与发声 vs 气体交换与通气动力",
+      "instruction": "鼻腔预处理空气、喉部声带振动发声；肺泡负责氧气与二氧化碳交换，膈肌收缩舒张带动胸廓吸气呼气。来分一分吧！",
+      "audio": "audio/lab-bs-04-st2.mp3",
+      "buckets": [
+        {
+          "id": "prep_voice",
+          "label": "预处理与发声",
+          "hint": "鼻、喉与声带"
+        },
+        {
+          "id": "exchange_power",
+          "label": "气体交换与动力",
+          "hint": "肺泡、膈肌"
+        }
+      ],
+      "items": [
+        {
+          "id": "nose2",
+          "label": "鼻腔过滤加温",
+          "image": "images/lab/lab-bs4-nose.webp",
+          "bucket": "prep_voice"
+        },
+        {
+          "id": "larynx2",
+          "label": "声带振动发声",
+          "image": "images/lab/lab-bs4-larynx.webp",
+          "bucket": "prep_voice"
+        },
+        {
+          "id": "alveoli2",
+          "label": "肺泡气体交换",
+          "image": "images/lab/lab-bs4-alveoli.webp",
+          "bucket": "exchange_power"
+        },
+        {
+          "id": "diaphragm",
+          "label": "膈肌带动呼吸",
+          "image": "images/lab/lab-bs4-diaphragm.webp",
+          "bucket": "exchange_power"
+        }
+      ]
+    }
+  ],
+  "victoryText": "太棒了！你已经摸清了从鼻腔到肺泡的整条呼吸路线和换气原理，获得呼吸健康小卫士徽章！",
+  "victoryAudio": "audio/lab-bs-04-victory.mp3"
+}

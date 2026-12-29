@@ -1,0 +1,125 @@
+{
+  "id": "lab-bs-02",
+  "subcategoryId": "sub-bs-02",
+  "title": "人体食物加工厂小工坊",
+  "subtitle": "分清消化道生产线和消化腺试剂车间，配对每个器官的拿手绝活吧！",
+  "badgeName": "消化系统小专家",
+  "stages": [
+    {
+      "id": "st1",
+      "type": "classify",
+      "title": "第一关：消化道生产线 vs 消化腺车间",
+      "instruction": "胃、小肠和大肠是食物依次经过的消化道器官；唾液腺、肝脏和胰腺是专门分泌消化液的消化腺。把它们分到对应的篮子里吧！",
+      "audio": "audio/lab-bs-02-st1.mp3",
+      "buckets": [
+        {
+          "id": "tract",
+          "label": "消化道器官",
+          "hint": "胃、小肠、大肠"
+        },
+        {
+          "id": "gland",
+          "label": "消化腺器官",
+          "hint": "唾液腺、肝脏、胰腺"
+        }
+      ],
+      "items": [
+        {
+          "id": "stomach",
+          "label": "胃",
+          "image": "images/lab/lab-bs2-stomach.webp",
+          "bucket": "tract"
+        },
+        {
+          "id": "small_intestine",
+          "label": "小肠",
+          "image": "images/lab/lab-bs2-small-intestine.webp",
+          "bucket": "tract"
+        },
+        {
+          "id": "large_intestine",
+          "label": "大肠",
+          "image": "images/lab/lab-bs2-large-intestine.webp",
+          "bucket": "tract"
+        },
+        {
+          "id": "salivary",
+          "label": "唾液腺",
+          "image": "images/lab/lab-bs2-salivary.webp",
+          "bucket": "gland"
+        },
+        {
+          "id": "liver",
+          "label": "肝脏",
+          "image": "images/lab/lab-bs2-liver.webp",
+          "bucket": "gland"
+        },
+        {
+          "id": "pancreas",
+          "label": "胰腺",
+          "image": "images/lab/lab-bs2-pancreas.webp",
+          "bucket": "gland"
+        }
+      ]
+    },
+    {
+      "id": "st2",
+      "type": "classify",
+      "title": "第二关：前端切磨与初步消化 vs 后端主要吸收与收尾",
+      "instruction": "牙齿、唾液腺和胃负责切磨食物、初步分解淀粉和蛋白质；小肠绒毛、胆汁和大肠负责在肠道完成主要消化吸收与残渣水分回收。来分一分吧！",
+      "audio": "audio/lab-bs-02-st2.mp3",
+      "buckets": [
+        {
+          "id": "front",
+          "label": "口腔与胃部前端加工",
+          "hint": "牙齿、唾液腺、胃"
+        },
+        {
+          "id": "back",
+          "label": "肠道主要吸收与收尾",
+          "hint": "胆汁、小肠、大肠"
+        }
+      ],
+      "items": [
+        {
+          "id": "tooth",
+          "label": "牙齿",
+          "image": "images/lab/lab-bs2-tooth.webp",
+          "bucket": "front"
+        },
+        {
+          "id": "salivary2",
+          "label": "唾液腺",
+          "image": "images/lab/lab-bs2-salivary.webp",
+          "bucket": "front"
+        },
+        {
+          "id": "stomach2",
+          "label": "胃",
+          "image": "images/lab/lab-bs2-stomach.webp",
+          "bucket": "front"
+        },
+        {
+          "id": "bile",
+          "label": "胆囊与胆汁",
+          "image": "images/lab/lab-bs2-bile.webp",
+          "bucket": "back"
+        },
+        {
+          "id": "small_intestine2",
+          "label": "小肠",
+          "image": "images/lab/lab-bs2-small-intestine.webp",
+          "bucket": "back"
+        },
+        {
+          "id": "large_intestine2",
+          "label": "大肠",
+          "image": "images/lab/lab-bs2-large-intestine.webp",
+          "bucket": "back"
+        }
+      ]
+    }
+  ],
+  "victoryText": "太棒了！你已经摸清了人体食物加工厂里消化道和消化腺的分工，获得消化系统小专家徽章！",
+  "victoryAudio": "audio/lab-bs-02-victory.mp3"
+}
