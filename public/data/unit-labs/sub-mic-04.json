@@ -1,0 +1,107 @@
+{
+  "id": "lab-mic-04",
+  "subcategoryId": "sub-mic-04",
+  "title": "微生物未来生力军小工坊",
+  "subtitle": "把这些神通广大的微生物本领分配到食品能源、环保采矿和医药农业岗位上吧！",
+  "badgeName": "未来生物科技小达人",
+  "stages": [
+    {
+      "id": "st1",
+      "type": "classify",
+      "title": "第一关：食品与新能源 vs 环保与采矿",
+      "instruction": "单细胞蛋白、绿色汽油乙醇和微生物电池负责提供食品和新能源；假单孢杆菌和海洋微生物负责净化含汞污水和海水采矿。把它们分到对应的岗位吧！",
+      "audio": "audio/lab-mic-04-st1.mp3",
+      "buckets": [
+        {
+          "id": "food_energy",
+          "label": "食品与新能源",
+          "hint": "单细胞蛋白、乙醇、微生物电池"
+        },
+        {
+          "id": "env_mining",
+          "label": "环保与采矿",
+          "hint": "假单孢杆菌、海洋微生物"
+        }
+      ],
+      "items": [
+        {
+          "id": "scp",
+          "label": "单细胞蛋白",
+          "image": "images/lab/lab-mic4-scp.webp",
+          "bucket": "food_energy"
+        },
+        {
+          "id": "ethanol",
+          "label": "绿色汽油乙醇",
+          "image": "images/lab/lab-mic4-ethanol.webp",
+          "bucket": "food_energy"
+        },
+        {
+          "id": "battery",
+          "label": "微生物电池",
+          "image": "images/lab/lab-mic4-battery.webp",
+          "bucket": "food_energy"
+        },
+        {
+          "id": "pseudomonas",
+          "label": "假单孢杆菌",
+          "image": "images/lab/lab-mic4-pseudomonas.webp",
+          "bucket": "env_mining"
+        },
+        {
+          "id": "marine",
+          "label": "海洋微生物",
+          "image": "images/lab/lab-mic4-marine.webp",
+          "bucket": "env_mining"
+        }
+      ]
+    },
+    {
+      "id": "st2",
+      "type": "classify",
+      "title": "第二关：医药基因工程 vs 日化与农业植保",
+      "instruction": "干扰素和基因工程大肠杆菌负责医疗制药与创造新性状；蛋白酶用于加酶洗衣粉和制革脱毛，白僵菌是守护农田的微生物农药。来分一分吧！",
+      "audio": "audio/lab-mic-04-st2.mp3",
+      "buckets": [
+        {
+          "id": "med_gene",
+          "label": "医药与基因工程",
+          "hint": "干扰素、基因工程微生物"
+        },
+        {
+          "id": "daily_agri",
+          "label": "日化与农业植保",
+          "hint": "蛋白酶、微生物农药白僵菌"
+        }
+      ],
+      "items": [
+        {
+          "id": "interferon",
+          "label": "干扰素",
+          "image": "images/lab/lab-mic4-interferon.webp",
+          "bucket": "med_gene"
+        },
+        {
+          "id": "gene",
+          "label": "基因工程微生物",
+          "image": "images/lab/lab-mic4-gene.webp",
+          "bucket": "med_gene"
+        },
+        {
+          "id": "protease",
+          "label": "蛋白酶",
+          "image": "images/lab/lab-mic4-protease.webp",
+          "bucket": "daily_agri"
+        },
+        {
+          "id": "beauveria",
+          "label": "白僵菌农药",
+          "image": "images/lab/lab-mic4-beauveria.webp",
+          "bucket": "daily_agri"
+        }
+      ]
+    }
+  ],
+  "victoryText": "太棒了！你已经认识了微生物在食品、新能源、环保采矿、基因医药和绿色农业中的神奇本领，获得未来生物科技小达人徽章！",
+  "victoryAudio": "audio/lab-mic-04-victory.mp3"
+}

@@ -1,0 +1,106 @@
+{
+  "id": "sub-bs-05",
+  "volumeId": "nature",
+  "categoryId": "cat-body-struct",
+  "title": "清洁与生命小卫士",
+  "subtitle": "认识泌尿与生殖系统的 4 位关键角色，帮它们回到正确的岗位吧！",
+  "badgeName": "身体奥秘小行家",
+  "stages": [
+    {
+      "id": "st1",
+      "type": "classify",
+      "prompt": "第一关：分清“负责清洁血液与排尿的器官”和“负责生命延续与成长信号的器官”！",
+      "audio": "audio/lab-bs-05-st1.mp3",
+      "buckets": [
+        {
+          "id": "urinary",
+          "label": "泌尿清洁系统",
+          "color": "#4D88B8"
+        },
+        {
+          "id": "repro",
+          "label": "生命延续与成长",
+          "color": "#D97B93"
+        }
+      ],
+      "items": [
+        {
+          "id": "kidney",
+          "label": "肾脏",
+          "image": "images/lab/bs5-kidney.webp",
+          "bucket": "urinary"
+        },
+        {
+          "id": "bladder",
+          "label": "膀胱与输尿管",
+          "image": "images/lab/bs5-bladder.webp",
+          "bucket": "urinary"
+        },
+        {
+          "id": "gonad",
+          "label": "性腺（睾丸/卵巢）",
+          "image": "images/lab/bs5-gonad.webp",
+          "bucket": "repro"
+        },
+        {
+          "id": "cycle",
+          "label": "28 天生理周期",
+          "image": "images/lab/bs5-cycle.webp",
+          "bucket": "repro"
+        }
+      ],
+      "feedbackOk": "分得真准确！肾脏和膀胱组成泌尿系统清洁血液、排出废物；性腺和青春期生理周期守护着生命的延续与成长！",
+      "audioOk": "audio/lab-bs-05-st1-ok.mp3",
+      "feedbackWrong": "再想想：肾脏和膀胱负责过滤血液与储尿排尿；性腺和生理周期属于生殖与青春期成长哦！",
+      "audioWrong": "audio/lab-bs-05-st1-wrong.mp3"
+    },
+    {
+      "id": "st2",
+      "type": "classify",
+      "prompt": "第二关：健康好习惯大考验！哪些做法保护泌尿与经期健康，哪些做法会伤害身体？",
+      "audio": "audio/lab-bs-05-st2.mp3",
+      "buckets": [
+        {
+          "id": "good",
+          "label": "科学护体好习惯",
+          "color": "#5B9A8B"
+        },
+        {
+          "id": "bad",
+          "label": "伤身坏习惯",
+          "color": "#D96B52"
+        }
+      ],
+      "items": [
+        {
+          "id": "drink",
+          "label": "多喝水、及时排尿",
+          "image": "images/lab/bs5-kidney.webp",
+          "bucket": "good"
+        },
+        {
+          "id": "clean",
+          "label": "勤洗淋浴、保持清洁",
+          "image": "images/lab/bs5-cycle.webp",
+          "bucket": "good"
+        },
+        {
+          "id": "hold",
+          "label": "长时间故意憋尿",
+          "image": "images/lab/bs5-bladder.webp",
+          "bucket": "bad"
+        },
+        {
+          "id": "tired",
+          "label": "经期熬夜又剧烈运动",
+          "image": "images/lab/bs5-gonad.webp",
+          "bucket": "bad"
+        }
+      ],
+      "feedbackOk": "全对啦！多喝水不憋尿、注意清洁卫生与劳逸结合，就能把身体的清洁机和成长节奏照顾得妥妥当当！",
+      "audioOk": "audio/lab-bs-05-st2-ok.mp3",
+      "feedbackWrong": "再对照一下：故意憋尿、熬夜和经期剧烈运动都会加重身体负担，是不好的习惯哦！",
+      "audioWrong": "audio/lab-bs-05-st2-wrong.mp3"
+    }
+  ]
+}

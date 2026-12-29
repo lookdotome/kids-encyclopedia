@@ -1,0 +1,130 @@
+{
+  "id": "sub-bs-03",
+  "volumeId": "nature",
+  "categoryId": "cat-body-struct",
+  "title": "循环系统大调度",
+  "subtitle": "认一认血液循环里的 6 位明星成员，把它们安排到最擅长的岗位吧！",
+  "badgeName": "循环系统小达人",
+  "stages": [
+    {
+      "id": "st1",
+      "type": "classify",
+      "prompt": "第一关：分清“动力站与交通管道”和“在血管里奔跑的血液成员”！",
+      "audio": "audio/lab-bs-03-st1.mp3",
+      "buckets": [
+        {
+          "id": "pipe",
+          "label": "动力站与管道",
+          "color": "#E07A5F"
+        },
+        {
+          "id": "blood",
+          "label": "血液里的成员",
+          "color": "#4D88B8"
+        }
+      ],
+      "items": [
+        {
+          "id": "heart",
+          "label": "心脏",
+          "image": "images/lab/bs3-heart.webp",
+          "bucket": "pipe"
+        },
+        {
+          "id": "artery",
+          "label": "动脉与静脉",
+          "image": "images/lab/bs3-vessel.webp",
+          "bucket": "pipe"
+        },
+        {
+          "id": "capillary",
+          "label": "毛细血管网",
+          "image": "images/lab/bs3-capillary.webp",
+          "bucket": "pipe"
+        },
+        {
+          "id": "rbc",
+          "label": "红细胞",
+          "image": "images/lab/bs3-rbc.webp",
+          "bucket": "blood"
+        },
+        {
+          "id": "wbc",
+          "label": "白细胞",
+          "image": "images/lab/bs3-wbc.webp",
+          "bucket": "blood"
+        },
+        {
+          "id": "platelet",
+          "label": "血小板",
+          "image": "images/lab/bs3-platelet.webp",
+          "bucket": "blood"
+        }
+      ],
+      "feedbackOk": "分得太准啦！心脏、动静脉和毛细血管网组成动力与管道系统；红细胞、白细胞和血小板都是在血管里日夜奔忙的血液成员！",
+      "audioOk": "audio/lab-bs-03-st1-ok.mp3",
+      "feedbackWrong": "再想想：心脏和各种血管负责推动和输送；红细胞、白细胞和血小板都住在血液里哦！",
+      "audioWrong": "audio/lab-bs-03-st1-wrong.mp3"
+    },
+    {
+      "id": "st2",
+      "type": "classify",
+      "prompt": "第二关：按拿手绝活分组！谁负责“送氧与物质交换”，谁负责“防病与伤口止血”？",
+      "audio": "audio/lab-bs-03-st2.mp3",
+      "buckets": [
+        {
+          "id": "transport",
+          "label": "送氧与物质交换",
+          "color": "#C95D63"
+        },
+        {
+          "id": "defense",
+          "label": "防病与伤口止血",
+          "color": "#5B9A8B"
+        }
+      ],
+      "items": [
+        {
+          "id": "heart2",
+          "label": "心脏（推血循环）",
+          "image": "images/lab/bs3-heart.webp",
+          "bucket": "transport"
+        },
+        {
+          "id": "artery2",
+          "label": "动脉与静脉（干线运输）",
+          "image": "images/lab/bs3-vessel.webp",
+          "bucket": "transport"
+        },
+        {
+          "id": "capillary2",
+          "label": "毛细血管网（交换氧气养分）",
+          "image": "images/lab/bs3-capillary.webp",
+          "bucket": "transport"
+        },
+        {
+          "id": "rbc2",
+          "label": "红细胞（装载氧气）",
+          "image": "images/lab/bs3-rbc.webp",
+          "bucket": "transport"
+        },
+        {
+          "id": "wbc2",
+          "label": "白细胞（吞噬病菌）",
+          "image": "images/lab/bs3-wbc.webp",
+          "bucket": "defense"
+        },
+        {
+          "id": "platelet2",
+          "label": "血小板（聚集止血）",
+          "image": "images/lab/bs3-platelet.webp",
+          "bucket": "defense"
+        }
+      ],
+      "feedbackOk": "全对啦！心脏、血管、毛细血管和红细胞默契配合运送氧气和养分，白细胞和血小板则随时防病治伤，共同守护生命之河！",
+      "audioOk": "audio/lab-bs-03-st2-ok.mp3",
+      "feedbackWrong": "再检查一下：白细胞捉拿病菌、血小板封堵伤口，它们俩专门负责防病和止血哦！",
+      "audioWrong": "audio/lab-bs-03-st2-wrong.mp3"
+    }
+  ]
+}

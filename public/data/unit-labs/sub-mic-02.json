@@ -1,0 +1,119 @@
+{
+  "id": "lab-mic-02",
+  "subcategoryId": "sub-mic-02",
+  "title": "看不见的杀手防护小工坊",
+  "subtitle": "分清不同微生物杀手的身份，选对灭菌、消毒与防腐方法，守住健康防线！",
+  "badgeName": "微生物防护小卫士",
+  "stages": [
+    {
+      "id": "st1",
+      "type": "classify",
+      "title": "第一关：认清身份——病毒 vs 细菌与真菌",
+      "instruction": "流感病毒、肝炎病毒、人类免疫缺陷病毒和噬菌体都属于病毒；麦角菌是真菌，肉毒梭菌和腐败菌是细菌。把它们分到对应的篮子里吧！",
+      "audio": "audio/lab-mic-02-st1.mp3",
+      "buckets": [
+        {
+          "id": "virus",
+          "label": "病毒家族",
+          "hint": "流感病毒、肝炎病毒、艾滋病病毒、噬菌体"
+        },
+        {
+          "id": "bac_fungi",
+          "label": "细菌与真菌",
+          "hint": "麦角菌、肉毒梭菌、腐败菌"
+        }
+      ],
+      "items": [
+        {
+          "id": "flu",
+          "label": "流感病毒",
+          "image": "images/lab/lab-mic2-flu.webp",
+          "bucket": "virus"
+        },
+        {
+          "id": "hepatitis",
+          "label": "肝炎病毒",
+          "image": "images/lab/lab-mic2-hepatitis.webp",
+          "bucket": "virus"
+        },
+        {
+          "id": "hiv",
+          "label": "艾滋病病毒",
+          "image": "images/lab/lab-mic2-hiv.webp",
+          "bucket": "virus"
+        },
+        {
+          "id": "phage",
+          "label": "噬菌体",
+          "image": "images/lab/lab-mic2-phage.webp",
+          "bucket": "virus"
+        },
+        {
+          "id": "ergot",
+          "label": "麦角菌",
+          "image": "images/lab/lab-mic2-ergot.webp",
+          "bucket": "bac_fungi"
+        },
+        {
+          "id": "botulinum",
+          "label": "肉毒梭菌",
+          "image": "images/lab/lab-mic2-botulinum.webp",
+          "bucket": "bac_fungi"
+        },
+        {
+          "id": "spoilage",
+          "label": "腐败菌",
+          "image": "images/lab/lab-mic2-spoilage.webp",
+          "bucket": "bac_fungi"
+        }
+      ]
+    },
+    {
+      "id": "st2",
+      "type": "classify",
+      "title": "第二关：选对武器——灭菌消毒 vs 抑制防腐",
+      "instruction": "高压蒸汽灭菌和巴氏消毒直接杀灭微生物；冰箱冷藏和把鱼肉晒干盐腌则是抑制微生物繁殖的防腐法。来分一分吧！",
+      "audio": "audio/lab-mic-02-st2.mp3",
+      "buckets": [
+        {
+          "id": "kill",
+          "label": "灭菌与消毒",
+          "hint": "直接杀灭微生物"
+        },
+        {
+          "id": "preserve",
+          "label": "抑制与防腐",
+          "hint": "降低水分或温度让微生物休眠"
+        }
+      ],
+      "items": [
+        {
+          "id": "autoclave",
+          "label": "高压蒸汽灭菌",
+          "image": "images/lab/lab-mic2-autoclave.webp",
+          "bucket": "kill"
+        },
+        {
+          "id": "pasteurize",
+          "label": "巴氏消毒牛奶",
+          "image": "images/lab/lab-mic2-pasteurize.webp",
+          "bucket": "kill"
+        },
+        {
+          "id": "fridge",
+          "label": "冰箱低温冷藏",
+          "image": "images/lab/lab-mic2-fridge.webp",
+          "bucket": "preserve"
+        },
+        {
+          "id": "dryfood",
+          "label": "晒干与盐腌",
+          "image": "images/lab/lab-mic2-dryfood.webp",
+          "bucket": "preserve"
+        }
+      ]
+    }
+  ],
+  "victoryText": "太棒了！你已经分清了常见有害微生物的身份，也掌握了灭菌、消毒和防腐的科学方法，获得微生物防护小卫士徽章！",
+  "victoryAudio": "audio/lab-mic-02-victory.mp3"
+}

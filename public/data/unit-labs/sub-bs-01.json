@@ -1,0 +1,124 @@
+{
+  "id": "sub-bs-01",
+  "volumeId": "nature",
+  "categoryId": "cat-body-struct",
+  "title": "人体防卫总动员",
+  "subtitle": "认一认守护身体的 6 位防卫官，把它们派回正确的防线吧！",
+  "badge": "人体构造 · 一、人体防卫系统",
+  "stages": [
+    {
+      "id": "st1",
+      "type": "classify",
+      "prompt": "第一关：分清“守在体表的第一道天然防线”和“藏在体内的免疫防御部队”！",
+      "audio": "audio/lab-bs-01-st1.mp3",
+      "buckets": [
+        {
+          "id": "surface",
+          "label": "体表第一道防线",
+          "hint": "皮肤、毛发与皮脂保护膜，挡住碰撞、风沙与病菌"
+        },
+        {
+          "id": "internal",
+          "label": "体内免疫防御部队",
+          "hint": "免疫细胞与淋巴器官，消灭闯入体内的病菌"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "皮肤（天然外衣）",
+          "image": "images/lab/lab-bs1-skin.webp",
+          "bucket": "surface"
+        },
+        {
+          "id": "i2",
+          "label": "毛发与竖毛肌",
+          "image": "images/lab/lab-bs1-hair.webp",
+          "bucket": "surface"
+        },
+        {
+          "id": "i3",
+          "label": "皮脂保护膜",
+          "image": "images/lab/lab-bs1-sebum.webp",
+          "bucket": "surface"
+        },
+        {
+          "id": "i4",
+          "label": "抗体（免疫球蛋白）",
+          "image": "images/lab/lab-bs1-antibody.webp",
+          "bucket": "internal"
+        },
+        {
+          "id": "i5",
+          "label": "扁桃体（咽喉门卫）",
+          "image": "images/lab/lab-bs1-tonsil.webp",
+          "bucket": "internal"
+        },
+        {
+          "id": "i6",
+          "label": "胸腺（T 细胞学院）",
+          "image": "images/lab/lab-bs1-thymus.webp",
+          "bucket": "internal"
+        }
+      ],
+      "feedbackOk": "分得太准啦！皮肤、毛发和皮脂是守在身体最外面的第一道防线；抗体、扁桃体和胸腺则是体内的免疫防御精锐！",
+      "audioOk": "audio/lab-bs-01-st1-ok.mp3",
+      "feedbackWrong": "再想想：皮肤、毛发和皮脂长在身体表面；抗体、扁桃体和胸腺都在体内守护健康哦！",
+      "audioWrong": "audio/lab-bs-01-st1-wrong.mp3"
+    },
+    {
+      "id": "st2",
+      "type": "classify",
+      "prompt": "第二关：对号入座！谁是“咽喉与体表的物理屏障”，谁负责“生产抗体或培育 T 细胞”？",
+      "audio": "audio/lab-bs-01-st2.mp3",
+      "buckets": [
+        {
+          "id": "barrier",
+          "label": "体表物理与弱酸屏障",
+          "hint": "缓冲碰撞、遮阳挡尘、形成弱酸脂质膜"
+        },
+        {
+          "id": "immune_core",
+          "label": "免疫细胞与抗体主力",
+          "hint": "培育 T 细胞、制造抗体或把守咽喉淋巴环"
+        }
+      ],
+      "items": [
+        {
+          "id": "j1",
+          "label": "皮肤（缓冲与控温）",
+          "image": "images/lab/lab-bs1-skin.webp",
+          "bucket": "barrier"
+        },
+        {
+          "id": "j2",
+          "label": "皮脂（弱酸性脂质膜）",
+          "image": "images/lab/lab-bs1-sebum.webp",
+          "bucket": "barrier"
+        },
+        {
+          "id": "j3",
+          "label": "胸腺（培育 T 细胞）",
+          "image": "images/lab/lab-bs1-thymus.webp",
+          "bucket": "immune_core"
+        },
+        {
+          "id": "j4",
+          "label": "抗体（精准锁住抗原）",
+          "image": "images/lab/lab-bs1-antibody.webp",
+          "bucket": "immune_core"
+        },
+        {
+          "id": "j5",
+          "label": "扁桃体（咽喉淋巴环）",
+          "image": "images/lab/lab-bs1-tonsil.webp",
+          "bucket": "immune_core"
+        }
+      ],
+      "feedbackOk": "全对啦！外有皮肤、毛发和皮脂挡风遮雨，内有扁桃体、胸腺和抗体精准作战，人体防卫系统真是严密又默契！",
+      "audioOk": "audio/lab-bs-01-st2-ok.mp3",
+      "feedbackWrong": "再检查一下：皮肤和皮脂构成体表屏障，胸腺、抗体和扁桃体都是免疫作战主力哦！",
+      "audioWrong": "audio/lab-bs-01-st2-wrong.mp3"
+    }
+  ]
+}

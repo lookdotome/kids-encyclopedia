@@ -1,0 +1,112 @@
+{
+  "id": "sub-mic-01",
+  "volumeId": "nature",
+  "categoryId": "cat-microbes",
+  "title": "微生物王国身份牌",
+  "subtitle": "认一认显微镜下的微生物家族成员，帮它们找到正确阵营！",
+  "badge": "微生物大观 · 一、微生物王国",
+  "stages": [
+    {
+      "id": "st1",
+      "type": "classify",
+      "prompt": "第一关：分清“有细胞结构的微生物”和“没有细胞、必须住进活细胞的病毒”！",
+      "audio": "audio/lab-mic-01-st1.mp3",
+      "buckets": [
+        {
+          "id": "cell",
+          "label": "有细胞结构",
+          "hint": "细菌、放线菌或真菌"
+        },
+        {
+          "id": "nocell",
+          "label": "无细胞结构，寄生活细胞",
+          "hint": "只有核酸和蛋白质外壳"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "球菌与杆菌",
+          "image": "images/lab/lab-mic1-bacteria.webp",
+          "bucket": "cell"
+        },
+        {
+          "id": "i2",
+          "label": "放线菌",
+          "image": "images/lab/lab-mic1-actino.webp",
+          "bucket": "cell"
+        },
+        {
+          "id": "i3",
+          "label": "蘑菇（真菌）",
+          "image": "images/lab/lab-mic1-fungi.webp",
+          "bucket": "cell"
+        },
+        {
+          "id": "i4",
+          "label": "病毒",
+          "image": "images/lab/lab-mic1-virus.webp",
+          "bucket": "nocell"
+        },
+        {
+          "id": "i5",
+          "label": "噬菌体",
+          "image": "images/lab/lab-mic1-phage.webp",
+          "bucket": "nocell"
+        }
+      ],
+      "feedbackOk": "分得真准！细菌、放线菌和真菌都有细胞结构；病毒和噬菌体没有细胞，必须寄生在活细胞里！",
+      "audioOk": "audio/lab-mic-01-st1-ok.mp3",
+      "feedbackWrong": "再想想：病毒和专门寄生细菌的噬菌体都没有细胞壁和细胞结构哦！",
+      "audioWrong": "audio/lab-mic-01-st1-wrong.mp3"
+    },
+    {
+      "id": "st2",
+      "type": "classify",
+      "prompt": "第二关：认清敌友！哪些是帮人类大忙的好帮手，哪些需要我们防备小心？",
+      "audio": "audio/lab-mic-01-st2.mp3",
+      "buckets": [
+        {
+          "id": "helper",
+          "label": "帮人类大忙的好帮手",
+          "hint": "造抗生素或发面酿造"
+        },
+        {
+          "id": "careful",
+          "label": "要小心防备的麻烦鬼",
+          "hint": "引起疾病或让食物发霉产毒"
+        }
+      ],
+      "items": [
+        {
+          "id": "j1",
+          "label": "放线菌（造抗生素）",
+          "image": "images/lab/lab-mic1-actino.webp",
+          "bucket": "helper"
+        },
+        {
+          "id": "j2",
+          "label": "酵母菌（发面酿酒）",
+          "image": "images/lab/lab-mic1-yeast.webp",
+          "bucket": "helper"
+        },
+        {
+          "id": "j3",
+          "label": "黄曲霉菌（发霉产毒）",
+          "image": "images/lab/lab-mic1-mold.webp",
+          "bucket": "careful"
+        },
+        {
+          "id": "j4",
+          "label": "病毒（引起流感）",
+          "image": "images/lab/lab-mic1-virus.webp",
+          "bucket": "careful"
+        }
+      ],
+      "feedbackOk": "太棒了！放线菌帮我们生产一半以上的抗生素，酵母菌帮我们发面酿酒；发霉产毒的黄曲霉菌和致病病毒就要提高警惕！",
+      "audioOk": "audio/lab-mic-01-st2-ok.mp3",
+      "feedbackWrong": "再检查一下：放线菌和酵母菌是人类的好帮手，黄曲霉菌和病毒则需要小心防备哦！",
+      "audioWrong": "audio/lab-mic-01-st2-wrong.mp3"
+    }
+  ]
+}

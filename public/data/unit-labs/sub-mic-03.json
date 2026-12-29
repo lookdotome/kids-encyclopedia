@@ -1,0 +1,106 @@
+{
+  "id": "sub-mic-03",
+  "volumeId": "nature",
+  "categoryId": "cat-microbes",
+  "title": "微生物帮手大本营",
+  "subtitle": "帮 4 位造福人类的微生物小能手找到它们最拿手的岗位！",
+  "badge": "微生物大观 · 三、造福人类的小生命",
+  "stages": [
+    {
+      "id": "st1",
+      "type": "classify",
+      "prompt": "第一关：分清“餐桌与农田帮手”和“能源与健康卫士”！",
+      "audio": "audio/lab-mic-03-st1.mp3",
+      "buckets": [
+        {
+          "id": "food_farm",
+          "label": "餐桌与农田帮手",
+          "hint": "发面酿造，或为庄稼空中取氮肥田"
+        },
+        {
+          "id": "energy_health",
+          "label": "能源与健康卫士",
+          "hint": "水底产清洁沼气，或激发身体产生防病抗体"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "酵母菌（发面蒸馒头）",
+          "image": "images/lab/mic3-yeast.webp",
+          "bucket": "food_farm"
+        },
+        {
+          "id": "i2",
+          "label": "固氮菌（根瘤菌肥田）",
+          "image": "images/lab/mic3-rhizobium.webp",
+          "bucket": "food_farm"
+        },
+        {
+          "id": "i3",
+          "label": "甲烷菌（沼气池产气）",
+          "image": "images/lab/mic3-methanogen.webp",
+          "bucket": "energy_health"
+        },
+        {
+          "id": "i4",
+          "label": "疫苗（激活抗体防病）",
+          "image": "images/lab/mic3-vaccine.webp",
+          "bucket": "energy_health"
+        }
+      ],
+      "feedbackOk": "分得真准！酵母菌帮我们蒸出松软馒头，固氮菌为豆科植物制作天然氮肥；甲烷菌生产清洁沼气，疫苗则帮人体筑起免疫防线！",
+      "audioOk": "audio/lab-mic-03-st1-ok.mp3",
+      "feedbackWrong": "再想想：发面和肥田属于餐桌与农田，沼气和防病抗体属于能源与健康哦！",
+      "audioWrong": "audio/lab-mic-03-st1-wrong.mp3"
+    },
+    {
+      "id": "st2",
+      "type": "classify",
+      "prompt": "第二关：按绝招配对！谁擅长“吐气体”，谁擅长“变养分或造防线”？",
+      "audio": "audio/lab-mic-03-st2.mp3",
+      "buckets": [
+        {
+          "id": "gas",
+          "label": "产气小能手",
+          "hint": "吹出二氧化碳撑松馒头，或呼出沼气泡作燃料"
+        },
+        {
+          "id": "protect",
+          "label": "营养与免疫卫士",
+          "hint": "用固氮酶切开氮气，或以毒攻毒唤醒抗体"
+        }
+      ],
+      "items": [
+        {
+          "id": "j1",
+          "label": "酵母菌（产二氧化碳）",
+          "image": "images/lab/mic3-yeast.webp",
+          "bucket": "gas"
+        },
+        {
+          "id": "j2",
+          "label": "甲烷菌（产甲烷沼气）",
+          "image": "images/lab/mic3-methanogen.webp",
+          "bucket": "gas"
+        },
+        {
+          "id": "j3",
+          "label": "固氮菌（固氮酶制氮肥）",
+          "image": "images/lab/mic3-rhizobium.webp",
+          "bucket": "protect"
+        },
+        {
+          "id": "j4",
+          "label": "疫苗（刺激人体产抗体）",
+          "image": "images/lab/mic3-vaccine.webp",
+          "bucket": "protect"
+        }
+      ],
+      "feedbackOk": "全对啦！酵母菌和甲烷菌都是爱“吹气泡”的产气高手；固氮菌和疫苗则分别守护庄稼营养与人类健康，都是了不起的小生命！",
+      "audioOk": "audio/lab-mic-03-st2-ok.mp3",
+      "feedbackWrong": "再对照一下：酵母菌产二氧化碳、甲烷菌产沼气，它们俩都是产气小能手哦！",
+      "audioWrong": "audio/lab-mic-03-st2-wrong.mp3"
+    }
+  ]
+}
