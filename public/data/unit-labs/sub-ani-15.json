@@ -1,0 +1,115 @@
+{
+  "id": "sub-ani-15",
+  "subcategoryId": "sub-ani-15",
+  "title": "第 15 小单元巩固工坊：人类的帮手",
+  "subtitle": "完成 2 个帮手大分类：先分清松土清道夫与灭虫灭鼠大将，再分清白班与夜班卫士！",
+  "badgeName": "益虫益鸟小卫士",
+  "stages": [
+    {
+      "id": "st-cleaner-or-hunter",
+      "type": "classify",
+      "title": "第 1 关：大地松土清道夫，还是捉虫灭鼠大将？",
+      "instruction": "把下面 4 位人类帮手送进「大地松土与清道夫」和「捉虫灭鼠大将」两个档案盒。",
+      "audio": "audio/lab-ani-15-st1.mp3",
+      "buckets": [
+        {
+          "id": "cleaner",
+          "label": "大地松土与清道夫",
+          "hint": "默默疏松土壤、制造有机肥或清理粪便污物"
+        },
+        {
+          "id": "hunter",
+          "label": "捉虫灭鼠大将",
+          "hint": "专门捕食危害庄稼的蚜虫或偷粮野鼠"
+        }
+      ],
+      "items": [
+        {
+          "id": "earthworm",
+          "label": "蚯蚓（地下耕耘松土、排肥）",
+          "bucketId": "cleaner",
+          "image": "images/lab/lab-ani15-earthworm.webp",
+          "fact": "蚯蚓在土壤中钻洞松土、排出高效蚯蚓粪，被达尔文称为地下耕耘者。"
+        },
+        {
+          "id": "dungbeetle",
+          "label": "蜣螂（推粪球打扫草场）",
+          "bucketId": "cleaner",
+          "image": "images/lab/lab-ani15-dungbeetle.webp",
+          "fact": "蜣螂把人畜粪便滚成球埋入土中，曾帮澳大利亚牧场清理海量牛羊粪。"
+        },
+        {
+          "id": "ladybug",
+          "label": "七星瓢虫（日吃百余只蚜虫）",
+          "bucketId": "hunter",
+          "image": "images/lab/lab-ani15-ladybug.webp",
+          "fact": "一只七星瓢虫平均每天能吃掉 138 只蚜虫，是农学家爱用的治虫益虫。"
+        },
+        {
+          "id": "owl",
+          "label": "猫头鹰（一夏捕鼠上千只）",
+          "bucketId": "hunter",
+          "image": "images/lab/lab-ani15-owl.webp",
+          "fact": "一只猫头鹰一夏天能捕上千只野鼠，为人类保护约 1000 公斤粮食。"
+        }
+      ],
+      "successText": "分对了！蚯蚓和蜣螂是改善土壤、清理环境的清道夫；七星瓢虫和猫头鹰是灭蚜捕鼠大将。",
+      "successAudio": "audio/lab-ani-15-st1-ok.mp3",
+      "wrongHint": "蚯蚓松土、蜣螂清粪属于大地清道夫；七星瓢虫吃蚜虫、猫头鹰捕野鼠属于捉虫灭鼠大将。",
+      "wrongAudio": "audio/lab-ani-15-st1-wrong.mp3"
+    },
+    {
+      "id": "st-day-or-night",
+      "type": "classify",
+      "title": "第 2 关：白班勤劳帮手，还是夜班悄悄守护者？",
+      "instruction": "把下面 4 位帮手送进「白班勤劳小帮手」和「夜班悄悄守护者」两个档案盒。",
+      "audio": "audio/lab-ani-15-st2.mp3",
+      "buckets": [
+        {
+          "id": "day",
+          "label": "白班勤劳小帮手",
+          "hint": "白天在阳光下疾飞捕蚊或叩树除虫"
+        },
+        {
+          "id": "night",
+          "label": "夜班悄悄守护者",
+          "hint": "夜幕降临后在墙面或草丛里除蚊灭鼠"
+        }
+      ],
+      "items": [
+        {
+          "id": "dragonfly",
+          "label": "蜻蜓（白天池畔疾飞捕蚊蝇）",
+          "bucketId": "day",
+          "image": "images/lab/lab-ani15-dragonfly.webp",
+          "fact": "蜻蜓白天在阳光下飞翔捕虫，一小时能消灭 20 只苍蝇或 840 只蚊子。"
+        },
+        {
+          "id": "woodpecker",
+          "label": "啄木鸟（白天叩树勾蛀虫）",
+          "bucketId": "day",
+          "image": "images/lab/lab-ani15-woodpecker.webp",
+          "fact": "啄木鸟白天在树干间攀爬叩木，伸出带倒刺的 14 厘米长舌勾出蛀虫。"
+        },
+        {
+          "id": "gecko",
+          "label": "壁虎（夜晚墙面天花板捕蚊蝇）",
+          "bucketId": "night",
+          "image": "images/lab/lab-ani15-gecko.webp",
+          "fact": "壁虎在夜晚借着超强脚趾粘附力爬在墙壁和天花板上默默捕捉蚊蝇。"
+        },
+        {
+          "id": "weasel",
+          "label": "黄鼠狼（昼伏夜出专捕野鼠）",
+          "bucketId": "night",
+          "image": "images/lab/lab-ani15-weasel.webp",
+          "fact": "黄鼠狼昼伏夜出，在草丛和田间飞速穿行，专门捕捉小鼠和家鼠。"
+        }
+      ],
+      "successText": "太棒了！蜻蜓和啄木鸟是勤劳的白班帮手；壁虎和黄鼠狼则是夜晚默默守护家园的夜班卫士。",
+      "successAudio": "audio/lab-ani-15-st2-ok.mp3",
+      "wrongHint": "蜻蜓和啄木鸟主要在白天除害；壁虎和黄鼠狼都是夜晚出来捕蚊灭鼠的夜班卫士。",
+      "wrongAudio": "audio/lab-ani-15-st2-wrong.mp3"
+    }
+  ]
+}

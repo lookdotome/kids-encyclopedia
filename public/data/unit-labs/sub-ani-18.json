@@ -1,0 +1,147 @@
+{
+  "id": "lab-ani-18",
+  "subcategoryId": "sub-ani-18",
+  "title": "动物世界吉尼斯冠军殿堂",
+  "subtitle": "祝贺你走完《动物世界》全篇！快来把这些响当当的世界冠军按本领和栖息地请上领奖台吧！",
+  "badgeName": "动物吉尼斯总冠军",
+  "stages": [
+    {
+      "id": "st1",
+      "type": "classify",
+      "title": "第一关：海陆空赛场——它们在哪片天地称王？",
+      "instruction": "把这些动物界的超级冠军分别送进“陆地赛场”和“天空与海洋赛场”吧！",
+      "audio": "audio/lab-ani-18-st1.mp3",
+      "buckets": [
+        {
+          "id": "land",
+          "label": "陆地赛场冠军",
+          "hint": "草原、沙漠或潮湿林地里的陆生王者"
+        },
+        {
+          "id": "seaair",
+          "label": "海洋与天空赛场冠军",
+          "hint": "碧海深处或高空花丛里的飞游健将"
+        }
+      ],
+      "items": [
+        {
+          "id": "giraffe",
+          "label": "长颈鹿",
+          "image": "images/lab/lab-ani18-giraffe.webp",
+          "bucket": "land"
+        },
+        {
+          "id": "cheetah",
+          "label": "猎豹",
+          "image": "images/lab/lab-ani18-cheetah.webp",
+          "bucket": "land"
+        },
+        {
+          "id": "ostrich",
+          "label": "鸵鸟",
+          "image": "images/lab/lab-ani18-ostrich.webp",
+          "bucket": "land"
+        },
+        {
+          "id": "millipede",
+          "label": "千足虫",
+          "image": "images/lab/lab-ani18-millipede.webp",
+          "bucket": "land"
+        },
+        {
+          "id": "bluewhale",
+          "label": "蓝鲸",
+          "image": "images/lab/lab-ani18-bluewhale.webp",
+          "bucket": "seaair"
+        },
+        {
+          "id": "frigatebird",
+          "label": "军舰鸟",
+          "image": "images/lab/lab-ani18-frigatebird.webp",
+          "bucket": "seaair"
+        },
+        {
+          "id": "hummingbird",
+          "label": "蜂鸟",
+          "image": "images/lab/lab-ani18-hummingbird.webp",
+          "bucket": "seaair"
+        },
+        {
+          "id": "sailfish",
+          "label": "旗鱼",
+          "image": "images/lab/lab-ani18-sailfish.webp",
+          "bucket": "seaair"
+        }
+      ]
+    },
+    {
+      "id": "st2",
+      "type": "classify",
+      "title": "第二关：体型之最 vs 速度与奇技之最",
+      "instruction": "分辨一下：哪几位是以“最高、最大、最小、脚最多”夺冠，哪几位是以“飞得远、跑得快、游得猛”称霸？",
+      "audio": "audio/lab-ani-18-st2.mp3",
+      "buckets": [
+        {
+          "id": "body",
+          "label": "身形与结构之最",
+          "hint": "最大哺乳动物、最高、最大鸟、最小鸟、脚最多"
+        },
+        {
+          "id": "speed",
+          "label": "极速与续航健将",
+          "hint": "短跑冠军、海洋游速健将、高空滑翔大师"
+        }
+      ],
+      "items": [
+        {
+          "id": "bluewhale2",
+          "label": "蓝鲸",
+          "image": "images/lab/lab-ani18-bluewhale.webp",
+          "bucket": "body"
+        },
+        {
+          "id": "giraffe2",
+          "label": "长颈鹿",
+          "image": "images/lab/lab-ani18-giraffe.webp",
+          "bucket": "body"
+        },
+        {
+          "id": "ostrich2",
+          "label": "鸵鸟",
+          "image": "images/lab/lab-ani18-ostrich.webp",
+          "bucket": "body"
+        },
+        {
+          "id": "hummingbird2",
+          "label": "蜂鸟",
+          "image": "images/lab/lab-ani18-hummingbird.webp",
+          "bucket": "body"
+        },
+        {
+          "id": "millipede2",
+          "label": "千足虫",
+          "image": "images/lab/lab-ani18-millipede.webp",
+          "bucket": "body"
+        },
+        {
+          "id": "cheetah2",
+          "label": "猎豹",
+          "image": "images/lab/lab-ani18-cheetah.webp",
+          "bucket": "speed"
+        },
+        {
+          "id": "frigatebird2",
+          "label": "军舰鸟",
+          "image": "images/lab/lab-ani18-frigatebird.webp",
+          "bucket": "speed"
+        },
+        {
+          "id": "sailfish2",
+          "label": "旗鱼",
+          "image": "images/lab/lab-ani18-sailfish.webp",
+          "bucket": "speed"
+        }
+      ]
+    }
+  ]
+}

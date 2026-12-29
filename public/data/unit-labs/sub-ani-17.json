@@ -1,0 +1,115 @@
+{
+  "id": "sub-ani-17",
+  "subcategoryId": "sub-ani-17",
+  "title": "第 17 小单元巩固工坊：十二生肖动物",
+  "subtitle": "完成 2 个十二生肖大分类：先分清吃草与吃肉，再分清家畜家禽与野生神话！",
+  "badgeName": "十二生肖百科王",
+  "stages": [
+    {
+      "id": "st-herb-or-carn",
+      "type": "classify",
+      "title": "第 1 关：温和吃草吃菜，还是凶猛吃肉？",
+      "instruction": "把下面 4 位生肖动物送进「温和吃草吃菜族」和「猛兽与食肉猎手」两个档案盒。",
+      "audio": "audio/lab-ani-17-st1.mp3",
+      "buckets": [
+        {
+          "id": "herb",
+          "label": "温和吃草吃菜族",
+          "hint": "爱啃青草嫩叶的食草动物"
+        },
+        {
+          "id": "carn",
+          "label": "猛兽与食肉猎手",
+          "hint": "靠捕食其他动物为生的纯肉食高手"
+        }
+      ],
+      "items": [
+        {
+          "id": "ox",
+          "label": "牛（拥有四个胃的反刍吃草高手）",
+          "bucketId": "herb",
+          "image": "images/lab/lab-ani17-ox.webp",
+          "fact": "牛有瘤胃、网胃、瓣胃、皱胃四个胃，专门用来反刍消化草料。"
+        },
+        {
+          "id": "rabbit",
+          "label": "兔（机警善跑的食草小精灵）",
+          "bucketId": "herb",
+          "image": "images/lab/lab-ani17-rabbit.webp",
+          "fact": "兔子手无寸铁、爱吃青草，靠长耳灵敏听觉和一跃三五米躲避猛兽。"
+        },
+        {
+          "id": "tiger",
+          "label": "虎（亚洲森林里的食肉之王）",
+          "bucketId": "carn",
+          "image": "images/lab/lab-ani17-tiger.webp",
+          "fact": "老虎是亚洲特产的大型食肉猛兽，善用潜行突袭和扑、掀、剪捕猎。"
+        },
+        {
+          "id": "snake",
+          "label": "蛇（靠舌头嗅味、囫囵吞猎物）",
+          "bucketId": "carn",
+          "image": "images/lab/lab-ani17-snake.webp",
+          "fact": "所有蛇类都是纯肉食动物，下颌由韧带联结，能吞下比头大好几倍的猎物。"
+        }
+      ],
+      "successText": "分对了！牛和兔是温和的食草动物；虎和蛇则是地道的食肉猎手。",
+      "successAudio": "audio/lab-ani-17-st1-ok.mp3",
+      "wrongHint": "牛和兔都以青草植物为食；虎和蛇都是捕食其他动物的食肉动物。",
+      "wrongAudio": "audio/lab-ani-17-st1-wrong.mp3"
+    },
+    {
+      "id": "st-domestic-or-wild",
+      "type": "classify",
+      "title": "第 2 关：人类驯养的家畜家禽，还是野生与神话代表？",
+      "instruction": "把下面 4 位生肖动物送进「人类驯养的好伙伴」和「野生动物与神话象征」两个档案盒。",
+      "audio": "audio/lab-ani-17-st2.mp3",
+      "buckets": [
+        {
+          "id": "domestic",
+          "label": "人类驯养的好伙伴",
+          "hint": "早被人类驯化并走进千家万户的家畜或家禽"
+        },
+        {
+          "id": "wild-myth",
+          "label": "野生动物与神话象征",
+          "hint": "生活在山林里的野生灵长类或中华神话图腾"
+        }
+      ],
+      "items": [
+        {
+          "id": "dog",
+          "label": "狗（人类最早驯化、嗅觉极灵）",
+          "bucketId": "domestic",
+          "image": "images/lab/lab-ani17-dog.webp",
+          "fact": "狗是人类最早驯化的动物，能分辨二百多万种气味，是人类的忠诚伙伴。"
+        },
+        {
+          "id": "rooster",
+          "label": "鸡（由丛林红原鸡驯化的家禽）",
+          "bucketId": "domestic",
+          "image": "images/lab/lab-ani17-rooster.webp",
+          "fact": "家鸡由南亚及我国西南丛林的红原鸡驯化而来，已培育出 70 多个品种。"
+        },
+        {
+          "id": "monkey",
+          "label": "猴（山林里由猴王率领的灵长类）",
+          "bucketId": "wild-myth",
+          "image": "images/lab/lab-ani17-monkey.webp",
+          "fact": "野生猴子大多在山林里群居生活，才智仅次于人类和类人猿。"
+        },
+        {
+          "id": "dragon",
+          "label": "龙（马头蛇身、鹿角虎爪的神话图腾）",
+          "bucketId": "wild-myth",
+          "image": "images/lab/lab-ani17-dragon.webp",
+          "fact": "十二生肖里只有龙是古代神话传说中的动物，是中华民族吉祥威严的象征。"
+        }
+      ],
+      "successText": "太厉害了！狗和鸡是人类驯养的忠实伙伴与家禽；猴生活在山林，龙则是独一无二的中华神话图腾。",
+      "successAudio": "audio/lab-ani-17-st2-ok.mp3",
+      "wrongHint": "狗和鸡是人类长期驯养的家畜家禽；猴是野生灵长类，龙是古代神话传说中的象征。",
+      "wrongAudio": "audio/lab-ani-17-st2-wrong.mp3"
+    }
+  ]
+}

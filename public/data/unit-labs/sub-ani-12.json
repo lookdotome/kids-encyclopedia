@@ -1,0 +1,107 @@
+{
+  "id": "sub-ani-12",
+  "subcategoryId": "sub-ani-12",
+  "title": "第 12 小单元巩固工坊：巧妙合作的动物",
+  "subtitle": "完成 2 个动物好搭档挑战：先分清陆地好伙伴和水中好搭档，再分清谁靠带路放哨、谁靠互借家园！",
+  "badgeName": "动物共生观察家",
+  "stages": [
+    {
+      "id": "st-land-or-water",
+      "type": "classify",
+      "title": "第 1 关：陆地河岸拍档，还是海洋湖沼拍档？",
+      "instruction": "把下面 4 组动物好搭档送进「陆地与河岸拍档」和「海洋与淡水拍档」两个档案盒。",
+      "audio": "audio/lab-ani-12-st1.mp3",
+      "buckets": [
+        {
+          "id": "land",
+          "label": "陆地与河岸拍档",
+          "hint": "犀牛与犀牛鸟、蜜獾与导蜜鸟在草原树林里默契配合"
+        },
+        {
+          "id": "water",
+          "label": "海洋与淡水拍档",
+          "hint": "鲨鱼与向导鱼、寄居蟹与海葵在水中并肩生活"
+        }
+      ],
+      "items": [
+        {
+          "id": "rhino",
+          "label": "犀牛与犀牛鸟",
+          "bucketId": "land",
+          "image": "images/lab/lab-ani12-rhino.webp",
+          "fact": "犀牛鸟帮犀牛清理皮肤皱褶里的寄生虫，还能鸣叫盘旋报警！"
+        },
+        {
+          "id": "badger",
+          "label": "蜜獾与导蜜鸟",
+          "bucketId": "land",
+          "image": "images/lab/lab-ani12-badger.webp",
+          "fact": "导蜜鸟找蜂巢发信号，皮厚爪硬的蜜獾捣巢吃蜜后，导蜜鸟再享蜂蜡。"
+        },
+        {
+          "id": "shark",
+          "label": "鲨鱼与向导鱼",
+          "bucketId": "water",
+          "image": "images/lab/lab-ani12-shark.webp",
+          "fact": "30 厘米长的向导鱼像护驾卫队紧随鲨鱼，清理皮肤并分享碎屑。"
+        },
+        {
+          "id": "hermitcrab",
+          "label": "寄居蟹与海葵",
+          "bucketId": "water",
+          "image": "images/lab/lab-ani12-hermitcrab.webp",
+          "fact": "海葵用有毒触手给寄居蟹看门，寄居蟹背着海葵四处觅食换活水。"
+        }
+      ]
+    },
+    {
+      "id": "st-helper-type",
+      "type": "classify",
+      "title": "第 2 关：清洁与警戒搭档，还是互借家园与消化搭档？",
+      "instruction": "分辨下面 4 组拍档的合作秘密，送进对应的档案盒！",
+      "audio": "audio/lab-ani-12-st2.mp3",
+      "buckets": [
+        {
+          "id": "guard",
+          "label": "清洁、诱敌与避险搭档",
+          "hint": "鳄鱼与千鸟、霞水母与牧鱼互相提供保护与食物"
+        },
+        {
+          "id": "home",
+          "label": "互育后代与体内共生",
+          "hint": "白蚁与披发虫、鳑鲏鱼与河蚌把生存和后代紧密连在一起"
+        }
+      ],
+      "items": [
+        {
+          "id": "croc",
+          "label": "鳄鱼与千鸟",
+          "bucketId": "guard",
+          "image": "images/lab/lab-ani12-croc.webp",
+          "fact": "经典故事里千鸟帮鳄鱼清理口腔并放哨报警，鳄鱼从不伤害它。"
+        },
+        {
+          "id": "jellyfish",
+          "label": "霞水母与牧鱼",
+          "bucketId": "guard",
+          "image": "images/lab/lab-ani12-jellyfish.webp",
+          "fact": "小牧鱼在霞水母几十米长的毒触手间安全避难，还帮水母诱敌。"
+        },
+        {
+          "id": "termite",
+          "label": "白蚁与披发虫",
+          "bucketId": "home",
+          "image": "images/lab/lab-ani12-termite.webp",
+          "fact": "白蚁靠肠道里的披发虫分泌酶消化木材纤维，彼此缺一不可。"
+        },
+        {
+          "id": "bitterling",
+          "label": "鳑鲏鱼与河蚌",
+          "bucketId": "home",
+          "image": "images/lab/lab-ani12-bitterling.webp",
+          "fact": "鳑鲏鱼借河蚌贝壳孵卵，河蚌借鳑鲏鱼的鳃和鳍养育钩介幼虫。"
+        }
+      ]
+    }
+  ]
+}

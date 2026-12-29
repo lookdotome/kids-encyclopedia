@@ -1,0 +1,115 @@
+{
+  "id": "sub-ani-13",
+  "subcategoryId": "sub-ani-13",
+  "title": "第 13 小单元巩固工坊：发电发光的动物",
+  "subtitle": "完成 2 个声光电挑战：先分清发光小灯笼与放电活电站，再分清江河深海与陆地夜空！",
+  "badgeName": "声光电动物探险家",
+  "stages": [
+    {
+      "id": "st-light-or-electric",
+      "type": "classify",
+      "title": "第 1 关：会发光的“小灯笼”，还是会放电的“活电站”？",
+      "instruction": "把下面 4 种奇特动物送进「夜间发光小灯笼」和「水下放电活电站」两个档案盒。",
+      "audio": "audio/lab-ani-13-st1.mp3",
+      "buckets": [
+        {
+          "id": "light",
+          "label": "夜间发光小灯笼",
+          "hint": "发出冷光用来求偶、照明或诱捕猎物"
+        },
+        {
+          "id": "electric",
+          "label": "水下放电活电站",
+          "hint": "靠肌肉特化的电板释放高压电流击退敌人"
+        }
+      ],
+      "items": [
+        {
+          "id": "firefly",
+          "label": "萤火虫（夏夜草丛闪烁绿色冷光）",
+          "bucketId": "light",
+          "image": "images/lab/lab-ani13-firefly.webp",
+          "fact": "萤火虫腹部末端的荧光素在荧光素酶和氧气作用下发出几乎不产热的冷光。"
+        },
+        {
+          "id": "flashlightfish",
+          "label": "光睑鲷（眼下共生细菌当生物手电筒）",
+          "bucketId": "light",
+          "image": "images/lab/lab-ani13-flashlightfish.webp",
+          "fact": "光睑鲷眼下住着数亿个发光细菌，靠黑色皮肤褶膜像手电筒一样开关。"
+        },
+        {
+          "id": "torpedoray",
+          "label": "电鳐（胸鳍内藏电板的海中活电站）",
+          "bucketId": "electric",
+          "image": "images/lab/lab-ani13-torpedoray.webp",
+          "fact": "电鳐胸鳍内侧的柱状电板能每秒放电 50 次，曾启发人类发明电池。"
+        },
+        {
+          "id": "electriceel",
+          "label": "电鳗（能放数百伏高压的水中高压线）",
+          "bucketId": "electric",
+          "image": "images/lab/lab-ani13-electriceel.webp",
+          "fact": "南美电鳗身体两侧布满发电器电板，最高能放出 800 多伏高压电。"
+        }
+      ],
+      "successText": "分对了！萤火虫和光睑鲷是夜里的生物小灯笼；电鳐和电鳗则是水里自带电池的放电高手。",
+      "successAudio": "audio/lab-ani-13-st1-ok.mp3",
+      "wrongHint": "萤火虫和光睑鲷靠发光照明求偶；电鳐和电鳗靠发电器放电捕猎自卫。",
+      "wrongAudio": "audio/lab-ani-13-st1-wrong.mp3"
+    },
+    {
+      "id": "st-water-or-land",
+      "type": "classify",
+      "title": "第 2 关：江河深海居民，还是草丛森林夜行客？",
+      "instruction": "把下面 4 种动物送进「江河深海居民」和「草丛与森林夜行客」两个档案盒。",
+      "audio": "audio/lab-ani-13-st2.mp3",
+      "buckets": [
+        {
+          "id": "water",
+          "label": "江河深海居民",
+          "hint": "生活在漆黑大洋深处或南美热带大河里"
+        },
+        {
+          "id": "land",
+          "label": "草丛与森林夜行客",
+          "hint": "在夏夜草丛飞舞，或在澳洲桉树林间滑翔"
+        }
+      ],
+      "items": [
+        {
+          "id": "lanternfish",
+          "label": "灯笼鱼（深海里披着彩灯的游鱼）",
+          "bucketId": "water",
+          "image": "images/lab/lab-ani13-lanternfish.webp",
+          "fact": "灯笼鱼生活在漆黑深海，身体侧线与尾柄排列着成行圆形发光器。"
+        },
+        {
+          "id": "electriceel2",
+          "label": "电鳗（亚马孙河里的淡水放电之王）",
+          "bucketId": "water",
+          "image": "images/lab/lab-ani13-electriceel.webp",
+          "fact": "电鳗生活在南美洲亚马孙河和圭亚那河，是放电最强的淡水鱼。"
+        },
+        {
+          "id": "firefly2",
+          "label": "萤火虫（盛夏夜晚草丛里飞舞的昆虫）",
+          "bucketId": "land",
+          "image": "images/lab/lab-ani13-firefly.webp",
+          "fact": "盛夏晴朗夜晚，雄萤火虫在陆地草丛间闪烁飞舞寻找草丛里的配偶。"
+        },
+        {
+          "id": "greaterglider",
+          "label": "大袋鼯（澳洲森林里滑翔百米的有袋类）",
+          "bucketId": "land",
+          "image": "images/lab/lab-ani13-greaterglider.webp",
+          "fact": "大袋鼯栖息在澳大利亚桉树林中，夜晚张开三角形翼膜轻盈滑翔。"
+        }
+      ],
+      "successText": "太棒了！灯笼鱼和电鳗生活在水下世界；萤火虫在夏夜草丛飞舞，大袋鼯在澳洲树冠间滑翔。",
+      "successAudio": "audio/lab-ani-13-st2-ok.mp3",
+      "wrongHint": "灯笼鱼在深海、电鳗在南美河流；萤火虫生活在草丛，大袋鼯生活在澳大利亚森林里。",
+      "wrongAudio": "audio/lab-ani-13-st2-wrong.mp3"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "id": "lab-ani-16",
+  "subcategoryId": "sub-ani-16",
+  "title": "病媒害虫与防身卫士工坊",
+  "subtitle": "识破“人类敌人”的真面目，按危害方式和奇特本领把它们分类归队！",
+  "badgeName": "卫生防害小卫士",
+  "stages": [
+    {
+      "id": "st1",
+      "type": "classify",
+      "title": "第一关：室内病媒 vs 户外田野海疆麻烦制造者",
+      "instruction": "把常在家庭和人体传播疾病的“健康隐患”与在山林、农田、海船制造麻烦的“户外破坏者”分别归队吧！",
+      "audio": "audio/lab-ani-16-st1.mp3",
+      "buckets": [
+        {
+          "id": "health",
+          "label": "家居病媒与人体寄生",
+          "hint": "爱叮人、污染饭菜或寄生体内"
+        },
+        {
+          "id": "outdoor",
+          "label": "山林农田与海船破坏者",
+          "hint": "毁庄稼、损树木、吸路人血或粘船底"
+        }
+      ],
+      "items": [
+        {
+          "id": "fly",
+          "label": "苍蝇",
+          "image": "images/lab/lab-ani16-fly.webp",
+          "bucket": "health"
+        },
+        {
+          "id": "mosquito",
+          "label": "蚊子",
+          "image": "images/lab/lab-ani16-mosquito.webp",
+          "bucket": "health"
+        },
+        {
+          "id": "cockroach",
+          "label": "蟑螂",
+          "image": "images/lab/lab-ani16-cockroach.webp",
+          "bucket": "health"
+        },
+        {
+          "id": "ascaris",
+          "label": "蛔虫",
+          "image": "images/lab/lab-ani16-ascaris.webp",
+          "bucket": "health"
+        },
+        {
+          "id": "leech",
+          "label": "山蛭",
+          "image": "images/lab/lab-ani16-leech.webp",
+          "bucket": "outdoor"
+        },
+        {
+          "id": "locust",
+          "label": "蝗虫",
+          "image": "images/lab/lab-ani16-locust.webp",
+          "bucket": "outdoor"
+        },
+        {
+          "id": "cicada",
+          "label": "蝉",
+          "image": "images/lab/lab-ani16-cicada.webp",
+          "bucket": "outdoor"
+        },
+        {
+          "id": "barnacle",
+          "label": "藤壶",
+          "image": "images/lab/lab-ani16-barnacle.webp",
+          "bucket": "outdoor"
+        }
+      ]
+    },
+    {
+      "id": "st2",
+      "type": "classify",
+      "title": "第二关：科学防身——它们最怕哪一招？",
+      "instruction": "想想每种小麻烦最核心的防治或科学认识，把它们送进对应的防身策略箱！",
+      "audio": "audio/lab-ani-16-st2.mp3",
+      "buckets": [
+        {
+          "id": "hygiene",
+          "label": "清洁卫生 + 清除积水污秽",
+          "hint": "饭前洗手、管好粪便、清理积水与厨房缝隙"
+        },
+        {
+          "id": "science",
+          "label": "生态治虫 + 现代科技妙用",
+          "hint": "护林防蝗、小心山林防护，还能启发医用仿生"
+        }
+      ],
+      "items": [
+        {
+          "id": "fly2",
+          "label": "苍蝇",
+          "image": "images/lab/lab-ani16-fly.webp",
+          "bucket": "hygiene"
+        },
+        {
+          "id": "mosquito2",
+          "label": "蚊子",
+          "image": "images/lab/lab-ani16-mosquito.webp",
+          "bucket": "hygiene"
+        },
+        {
+          "id": "cockroach2",
+          "label": "蟑螂",
+          "image": "images/lab/lab-ani16-cockroach.webp",
+          "bucket": "hygiene"
+        },
+        {
+          "id": "ascaris2",
+          "label": "蛔虫",
+          "image": "images/lab/lab-ani16-ascaris.webp",
+          "bucket": "hygiene"
+        },
+        {
+          "id": "leech2",
+          "label": "山蛭",
+          "image": "images/lab/lab-ani16-leech.webp",
+          "bucket": "science"
+        },
+        {
+          "id": "locust2",
+          "label": "蝗虫",
+          "image": "images/lab/lab-ani16-locust.webp",
+          "bucket": "science"
+        },
+        {
+          "id": "cicada2",
+          "label": "蝉",
+          "image": "images/lab/lab-ani16-cicada.webp",
+          "bucket": "science"
+        },
+        {
+          "id": "barnacle2",
+          "label": "藤壶",
+          "image": "images/lab/lab-ani16-barnacle.webp",
+          "bucket": "science"
+        }
+      ]
+    }
+  ]
+}

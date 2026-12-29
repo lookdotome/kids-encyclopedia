@@ -1,0 +1,107 @@
+{
+  "id": "sub-ani-14",
+  "subcategoryId": "sub-ani-14",
+  "title": "第 14 小单元巩固工坊：动物建筑师",
+  "subtitle": "完成 2 个动物建筑大挑战：先分清水下水利大师和树上编织巧匠，再分清自带材料派和自然采集派！",
+  "badgeName": "动物建筑总设计师",
+  "stages": [
+    {
+      "id": "st-water-or-tree",
+      "type": "classify",
+      "title": "第 1 关：水中水利建房派，还是树梢编织筑巢派？",
+      "instruction": "把下面 4 位动物建筑师送进「水中建设与水利派」和「树梢编织与泥炉派」两个档案盒。",
+      "audio": "audio/lab-ani-14-st1.mp3",
+      "buckets": [
+        {
+          "id": "water",
+          "label": "水中建设与水利派",
+          "hint": "珊瑚虫、河狸、三棘刺鱼在海底或河溪里施展工程绝活"
+        },
+        {
+          "id": "tree",
+          "label": "树梢编织与泥炉派",
+          "hint": "织布鸟、红灶鸟等在枝头织吊巢或砌面包烤炉"
+        }
+      ],
+      "items": [
+        {
+          "id": "coral",
+          "label": "珊瑚虫（石灰质造珊瑚礁）",
+          "bucketId": "water",
+          "image": "images/lab/lab-ani14-coral.webp",
+          "fact": "微小珊瑚虫靠分泌石灰质外骨骼积沙成塔，造出壮观的大堡礁与珊瑚岛。"
+        },
+        {
+          "id": "beaver",
+          "label": "河狸（伐木筑拦水大坝）",
+          "bucketId": "water",
+          "image": "images/lab/lab-ani14-beaver.webp",
+          "fact": "河狸能筑起中高侧低的拦水大坝，把上游浅溪变成平静深湖。"
+        },
+        {
+          "id": "weaver",
+          "label": "织布鸟（倒垂防蛇草吊巢）",
+          "bucketId": "tree",
+          "image": "images/lab/lab-ani14-weaver.webp",
+          "fact": "雄织布鸟用草纤维编出带长长防蛇通道的吊巢，一周没求到偶就拆了重织！"
+        },
+        {
+          "id": "ovenbird",
+          "label": "红灶鸟（枝头砌面包烤炉）",
+          "bucketId": "tree",
+          "image": "images/lab/lab-ani14-ovenbird.webp",
+          "fact": "阿根廷国鸟红灶鸟用泥丸、稻草和牛粪拌出“混泥土”，两周砌成两室面包炉巢。"
+        }
+      ]
+    },
+    {
+      "id": "st-secret-tool",
+      "type": "classify",
+      "title": "第 2 关：自带分泌建材派，还是巧用工具装饰派？",
+      "instruction": "分辨下面 4 位建筑大师的独门绝技，送进对应的档案盒！",
+      "audio": "audio/lab-ani-14-st2.mp3",
+      "buckets": [
+        {
+          "id": "secrete",
+          "label": "体内分泌神奇建材",
+          "hint": "蜜蜂用蜂蜡、三棘刺鱼分泌黏液胶结水草建洞房"
+        },
+        {
+          "id": "tool",
+          "label": "巧用工具与艺术布景",
+          "hint": "缝叶蚁拿幼虫当缝针，园丁鸟收满蓝宝装饰求偶亭"
+        }
+      ],
+      "items": [
+        {
+          "id": "bee",
+          "label": "蜜蜂（蜂蜡造六棱柱蜂房）",
+          "bucketId": "secrete",
+          "image": "images/lab/lab-ani14-bee.webp",
+          "fact": "工蜂靠腹部四对蜡腺分泌蜂蜡，造出最省料又容积最大的六棱柱蜂巢。"
+        },
+        {
+          "id": "stickleback",
+          "label": "三棘刺鱼（黏液胶结水下球巢）",
+          "bucketId": "secrete",
+          "image": "images/lab/lab-ani14-stickleback.webp",
+          "fact": "雄三棘刺鱼分泌黏性物质把水草海藻胶结成双口水下隧道洞房，并亲自扇水护卵。"
+        },
+        {
+          "id": "weaverant",
+          "label": "缝叶蚁（衔幼虫吐丝缝树叶）",
+          "bucketId": "tool",
+          "image": "images/lab/lab-ani14-weaverant.webp",
+          "fact": "缝叶蚁排成蚁桥拉拢树叶，再衔着白幼虫当活“织布梭子”来回吐丝缝成足球大叶巢！"
+        },
+        {
+          "id": "bowerbird",
+          "label": "园丁鸟（建林荫亭摆蓝宝物）",
+          "bucketId": "tool",
+          "image": "images/lab/lab-ani14-bowerbird.webp",
+          "fact": "雄性紫园丁鸟用蓝浆果汁刷亭子，并在门前摆满蓝花、羽毛和贝壳求婚。"
+        }
+      ]
+    }
+  ]
+}
