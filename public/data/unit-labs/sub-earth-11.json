@@ -1,0 +1,109 @@
+{
+  "id": "sub-earth-11",
+  "subcategoryId": "sub-earth-11",
+  "title": "第 11 小单元巩固工坊：地球上的水",
+  "subtitle": "完成 2 个小水滴环游挑战，串起小水滴的“海陆大循环”奇幻旅程，并把地球五花八门的水体精准归类！",
+  "badgeName": "水循环小卫士",
+  "stages": [
+    {
+      "id": "st-water-cycle",
+      "type": "sequence",
+      "title": "第 1 关：跟着一滴小水滴，按顺序走完“海陆水分大循环”！",
+      "instruction": "把下面 4 个水循环核心驿站按**从大海出发再重返大海的先后顺序**依次点亮吧！",
+      "audio": "audio/lab-earth-11-st1.mp3",
+      "steps": [
+        {
+          "id": "wc1",
+          "label": "1. 太阳辐射加热蔚蓝海面，海量海水蒸发成水汽升入高空",
+          "image": "images/lab/lab-earth11-evap.webp"
+        },
+        {
+          "id": "wc2",
+          "label": "2. 大气气流化身“运输工具”，把水汽从海洋上空送到陆地上空",
+          "image": "images/lab/lab-earth11-transport.webp"
+        },
+        {
+          "id": "wc3",
+          "label": "3. 水汽在陆地上空遇冷凝结，化作甘霖雨滴和白雪落向大地",
+          "image": "images/lab/lab-earth11-precip.webp"
+        },
+        {
+          "id": "wc4",
+          "label": "4. 约三分之一降水汇入奔腾江河或渗成地下水，源源不断重返大海",
+          "image": "images/lab/lab-earth11-runoff.webp"
+        }
+      ],
+      "successText": "全对啦！太阳蒸发 → 大气输送 → 陆地降水 → 江河地下回流大海，这就是让地球生生不息的水循环！",
+      "successAudio": "audio/lab-earth-11-st1-ok.mp3",
+      "wrongHint": "跟着小水滴走：太阳照海蒸发 → 气流运水汽进陆地 → 遇冷凝结降落雨雪 → 顺着江河地下流回大海！",
+      "wrongAudio": "audio/lab-earth-11-st1-wrong.mp3"
+    },
+    {
+      "id": "st-water-types",
+      "type": "classify",
+      "title": "第 2 关：地球水世界分类！“海洋与冰雪水库” vs “陆地液态水宝藏”",
+      "instruction": "把下面 6 种地球上的水，分别放进「咸水海洋 / 固体冰雪水库」和「陆地江河湖泉 / 地下水」两个档案盒吧！",
+      "audio": "audio/lab-earth-11-st2.mp3",
+      "buckets": [
+        {
+          "id": "marine_ice",
+          "label": "咸水海洋 / 固体冰雪水库",
+          "hint": "大洋、咸水死海、冰川与海上冰山"
+        },
+        {
+          "id": "land_liquid",
+          "label": "陆地江河湖泉 / 地下水",
+          "hint": "奔腾大河、承压自流水与神奇名泉"
+        }
+      ],
+      "items": [
+        {
+          "id": "ocean",
+          "label": "占地球表面 71% 的蓝色宝库——海洋",
+          "bucketId": "marine_ice",
+          "image": "images/lab/lab-earth11-ocean.webp",
+          "fact": "蕴藏 5 亿年吃不完的海盐、80% 地球生物与丰富潮汐能！"
+        },
+        {
+          "id": "glacier",
+          "label": "珠峰绒布冰川与南极格陵兰固体水库",
+          "bucketId": "marine_ice",
+          "image": "images/lab/lab-earth11-glacier.webp",
+          "fact": "高纬高山常年积雪压成的蓝色大冰层，在微薄融水润滑下缓慢滑行！"
+        },
+        {
+          "id": "iceberg",
+          "label": "九成藏在水面之下的海上浮山——冰山",
+          "bucketId": "marine_ice",
+          "image": "images/lab/lab-earth11-iceberg.webp",
+          "fact": "两极大陆冰断裂滑海形成，北极多金字塔形、南极多平顶陡壁！"
+        },
+        {
+          "id": "river",
+          "label": "孕育文明的亚洲第一大河——长江",
+          "bucketId": "land_liquid",
+          "image": "images/lab/lab-earth11-river.webp",
+          "fact": "全长 6300 公里，每年向大海输送约 1 万亿立方米宝贵淡水！"
+        },
+        {
+          "id": "groundwater",
+          "label": "雕出桂林七星岩溶洞的地下海洋——地下水",
+          "bucketId": "land_liquid",
+          "image": "images/lab/lab-earth11-groundwater.webp",
+          "fact": "分上层滞水、潜水和喷涌自流水，占全球液态淡水 95% 以上！"
+        },
+        {
+          "id": "spring",
+          "label": "66 分钟准时喷发的黄石“老实泉”与济南名泉",
+          "bucketId": "land_liquid",
+          "image": "images/lab/lab-earth11-spring.webp",
+          "fact": "地下水经岩层层层过滤涌出地面，清凉甘净，温泉还能发电育秧！"
+        }
+      ],
+      "successText": "太棒了！你已经把地球上天上、陆地、地下、海洋和冰川里的水全部摸透啦！",
+      "successAudio": "audio/lab-earth-11-st2-ok.mp3",
+      "wrongHint": "分一分：海洋、冰川、冰山归入海洋与固体冰雪水库；长江河流、地下水、名泉归入陆地液态水宝藏！",
+      "wrongAudio": "audio/lab-earth-11-st2-wrong.mp3"
+    }
+  ]
+}

@@ -2645,51 +2645,68 @@
               "id": "nature-earth11-01",
               "title": "蓝色的宝库——海洋",
               "page": 174,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 174,
+              "articleFile": "data/articles/nature-earth11-01.json"
             },
             {
               "id": "nature-earth11-02",
               "title": "生命的源泉——河流",
               "page": 175,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 175,
+              "articleFile": "data/articles/nature-earth11-02.json"
             },
             {
               "id": "nature-earth11-03",
               "title": "大地明珠——湖泊",
               "page": 175,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 175,
+              "articleFile": "data/articles/nature-earth11-03.json"
             },
             {
               "id": "nature-earth11-04",
               "title": "固体水库——冰川",
               "page": 176,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 176,
+              "articleFile": "data/articles/nature-earth11-04.json"
             },
             {
               "id": "nature-earth11-05",
               "title": "海上浮山——冰山",
               "page": 177,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 177,
+              "articleFile": "data/articles/nature-earth11-05.json"
             },
             {
               "id": "nature-earth11-06",
               "title": "地下海洋——地下水",
               "page": 177,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 177,
+              "articleFile": "data/articles/nature-earth11-06.json"
             },
             {
               "id": "nature-earth11-07",
               "title": "大地乳汁——泉",
               "page": 178,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 178,
+              "articleFile": "data/articles/nature-earth11-07.json"
             },
             {
               "id": "nature-earth11-08",
               "title": "水的循环",
               "page": 179,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 179,
+              "articleFile": "data/articles/nature-earth11-08.json"
             }
-          ]
+          ],
+          "labId": "sub-earth-11"
         },
         {
           "id": "sub-earth-12",
