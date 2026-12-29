@@ -1,0 +1,115 @@
+{
+  "id": "sub-ani-09",
+  "subcategoryId": "sub-ani-09",
+  "title": "第 9 小单元巩固工坊：育雏奇特的动物",
+  "subtitle": "完成 2 个育儿奇招挑战：先分清超级奶爸与细心妈妈，再分清身体摇篮与借巢封巢！",
+  "badgeName": "动物育儿观察员",
+  "stages": [
+    {
+      "id": "st-dad-or-mom",
+      "type": "classify",
+      "title": "第 1 关：超级奶爸当主力，还是细心妈妈挑大梁？",
+      "instruction": "把下面 4 位动物家长送进「超级奶爸当主力」和「细心妈妈挑大梁」两个档案盒。",
+      "audio": "audio/lab-ani-09-st1.mp3",
+      "buckets": [
+        {
+          "id": "dad",
+          "label": "超级奶爸当主力",
+          "hint": "由爸爸负责背卵带或用育儿袋生宝宝"
+        },
+        {
+          "id": "mom",
+          "label": "细心妈妈挑大梁",
+          "hint": "由妈妈随身护卵囊或怀抱幼仔哺乳"
+        }
+      ],
+      "items": [
+        {
+          "id": "seahorse",
+          "label": "海马（爸爸用孵卵囊怀孕生娃）",
+          "bucketId": "dad",
+          "image": "images/lab/lab-ani9-seahorse.webp",
+          "fact": "雄海马尾巴前下方有孵卵囊，由爸爸替妈妈孕育并生下数百只小海马。"
+        },
+        {
+          "id": "midwifetoad",
+          "label": "产婆蛙（爸爸后腿缠卵带照顾 20 天）",
+          "bucketId": "dad",
+          "image": "images/lab/lab-ani9-midwifetoad.webp",
+          "fact": "雄产婆蛙帮雌蛙接生后把卵带缠在后腿上，白天躲洞、夜晚入水湿润。"
+        },
+        {
+          "id": "wolfspider",
+          "label": "狼蛛（妈妈带卵囊、背着幼蛛巡游）",
+          "bucketId": "mom",
+          "image": "images/lab/lab-ani9-wolfspider.webp",
+          "fact": "雌狼蛛织出防水卵囊随身携带，小狼蛛孵出后更爬在妈妈背上直到二次蜕皮。"
+        },
+        {
+          "id": "dugong",
+          "label": "儒艮（妈妈用胸鳍怀抱幼仔喂奶）",
+          "bucketId": "mom",
+          "image": "images/lab/lab-ani9-dugong.webp",
+          "fact": "雌儒艮哺乳时用一只胸鳍把小儒艮抱在胸前浮出水面，像传说中的美人鱼。"
+        }
+      ],
+      "successText": "分对了！海马和产婆蛙都是出了名的超级奶爸；狼蛛和儒艮则是细心守护宝宝的模范妈妈。",
+      "successAudio": "audio/lab-ani-09-st1-ok.mp3",
+      "wrongHint": "海马和产婆蛙是由爸爸孵卵生娃的；狼蛛背幼蛛、儒艮抱仔喂奶都是由妈妈负责。",
+      "wrongAudio": "audio/lab-ani-09-st1-wrong.mp3"
+    },
+    {
+      "id": "st-body-or-outside",
+      "type": "classify",
+      "title": "第 2 关：用身体当摇篮，还是封巢借巢出奇招？",
+      "instruction": "把下面 4 种动物送进「把身体变成移动摇篮」和「封巢或借巢的巧办法」两个档案盒。",
+      "audio": "audio/lab-ani-09-st2.mp3",
+      "buckets": [
+        {
+          "id": "body",
+          "label": "把身体变成移动摇篮",
+          "hint": "用后背蜂窝小穴或大嘴直接孵化保护宝宝"
+        },
+        {
+          "id": "outside",
+          "label": "封巢或借巢的巧办法",
+          "hint": "用泥土封住树洞，或把蛋产在别种鸟窝里"
+        }
+      ],
+      "items": [
+        {
+          "id": "surinamtoad",
+          "label": "负子蟾（后背长出蜂窝小穴孵宝宝）",
+          "bucketId": "body",
+          "image": "images/lab/lab-ani9-surinamtoad.webp",
+          "fact": "雌负子蟾繁殖期背部肿胀出几十上百个蜂窝小穴，直接背着宝宝孵化。"
+        },
+        {
+          "id": "cichlid",
+          "label": "丽鱼（用大嘴含卵护仔寸步不离）",
+          "bucketId": "body",
+          "image": "images/lab/lab-ani9-cichlid.webp",
+          "fact": "丽鱼把受精卵含在嘴里绝食孵化，小鱼遇险也会立刻钻回妈妈嘴里避难。"
+        },
+        {
+          "id": "hornbill",
+          "label": "双角犀鸟（封死树洞只留窄缝递食）",
+          "bucketId": "outside",
+          "image": "images/lab/lab-ani9-hornbill.webp",
+          "fact": "雌双角犀鸟躲进泥封树洞里孵卵育雏，雄鸟在外隔着窄缝日夜递送野果。"
+        },
+        {
+          "id": "cuckoo",
+          "label": "杜鹃（把蛋产进别种鸟巢让义亲代孵）",
+          "bucketId": "outside",
+          "image": "images/lab/lab-ani9-cuckoo.webp",
+          "fact": "雌杜鹃不筑巢不孵卵，悄悄把花纹酷似的蛋下进黄莺、云雀等鸟窝里。"
+        }
+      ],
+      "successText": "太厉害了！负子蟾和丽鱼把身体变成安全摇篮；双角犀鸟封洞育雏、杜鹃借巢下蛋，各有各的奇招。",
+      "successAudio": "audio/lab-ani-09-st2-ok.mp3",
+      "wrongHint": "负子蟾用背、丽鱼用嘴直接孵育宝宝；双角犀鸟封树洞、杜鹃借别人鸟巢属于外部巢穴奇招。",
+      "wrongAudio": "audio/lab-ani-09-st2-wrong.mp3"
+    }
+  ]
+}

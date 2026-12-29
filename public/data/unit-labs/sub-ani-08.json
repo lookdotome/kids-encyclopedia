@@ -1,0 +1,107 @@
+{
+  "id": "sub-ani-08",
+  "subcategoryId": "sub-ani-08",
+  "title": "第 8 小单元巩固工坊：求偶有方的动物",
+  "subtitle": "完成 2 个动物求偶大挑战：先分清歌舞羽屏展示派和送礼气味派，再分清陆空情缘派和水中奇缘派！",
+  "badgeName": "动物求偶观察家",
+  "stages": [
+    {
+      "id": "st-display-or-signal",
+      "type": "classify",
+      "title": "第 1 关：歌舞羽屏派，还是送礼气味派？",
+      "instruction": "把下面 4 位动物选手送进「歌舞与羽屏展示」和「送礼与气味传情」两个档案盒。",
+      "audio": "audio/lab-ani-08-st1.mp3",
+      "buckets": [
+        {
+          "id": "display",
+          "label": "歌舞与羽屏展示",
+          "hint": "琴鸟、孔雀等靠绚丽尾羽和歌舞吸引伴侣"
+        },
+        {
+          "id": "signal",
+          "label": "送礼与气味传情",
+          "hint": "阿德利企鹅、飞蛾等靠献卵石或释放性外激素求爱"
+        }
+      ],
+      "items": [
+        {
+          "id": "lyrebird",
+          "label": "琴鸟（竖琴尾羽歌舞）",
+          "bucketId": "display",
+          "image": "images/lab/lab-ani8-lyrebird.webp",
+          "fact": "雄琴鸟展开七弦竖琴般的 16 枚尾羽，边唱口技情歌边翩翩起舞。"
+        },
+        {
+          "id": "peacock",
+          "label": "孔雀（开屏金碧圆扇）",
+          "bucketId": "display",
+          "image": "images/lab/lab-ani8-peacock.webp",
+          "fact": "雄孔雀在四五月展开 1.5 米金碧眼斑大圆扇吸引雌孔雀挑选。"
+        },
+        {
+          "id": "penguin",
+          "label": "企鹅（献上卵石聘礼）",
+          "bucketId": "signal",
+          "image": "images/lab/lab-ani8-penguin.webp",
+          "fact": "雄性阿德利企鹅挑来甚至偷来圆润卵石献给雌企鹅，用来共同筑巢。"
+        },
+        {
+          "id": "moth",
+          "label": "飞蛾（释放性外激素）",
+          "bucketId": "signal",
+          "image": "images/lab/lab-ani8-moth.webp",
+          "fact": "雌蛾释放微量性外激素，雄蛾靠羽毛状大触角几公里外就能感知。"
+        }
+      ]
+    },
+    {
+      "id": "st-land-or-water",
+      "type": "classify",
+      "title": "第 2 关：陆地冰滩派，还是深海溪流派？",
+      "instruction": "分辨下面 4 位求偶高手的活跃天地，送进对应档案盒！",
+      "audio": "audio/lab-ani-08-st2.mp3",
+      "buckets": [
+        {
+          "id": "land",
+          "label": "网间与冰滩求偶",
+          "hint": "蜘蛛、海象在蛛网间或北极海滩上求爱争偶"
+        },
+        {
+          "id": "water",
+          "label": "深海与溪流奇缘",
+          "hint": "鮟鱇、斗鱼在水下靠融合寄生或吐泡筑巢传情"
+        }
+      ],
+      "items": [
+        {
+          "id": "spider",
+          "label": "蜘蛛（网前跳舞求爱）",
+          "bucketId": "land",
+          "image": "images/lab/lab-ani8-spider.webp",
+          "fact": "雄蝇虎在雌蛛面前小心跳舞靠近，既浪漫又步步惊心。"
+        },
+        {
+          "id": "walrus",
+          "label": "海象（海滩长牙比武）",
+          "bucketId": "land",
+          "image": "images/lab/lab-ani8-walrus.webp",
+          "fact": "雄海象在海滩上用长牙激烈较量争夺领地，母象护仔长达两年。"
+        },
+        {
+          "id": "anglerfish",
+          "label": "鮟鱇（雄鱼终生附着）",
+          "bucketId": "water",
+          "image": "images/lab/lab-ani8-anglerfish.webp",
+          "fact": "深海雄鮟鱇附着在雌鱼身上逐渐愈合寄生，大幅提高深海受精率。"
+        },
+        {
+          "id": "betta",
+          "label": "斗鱼（水藻下吹泡筑巢）",
+          "bucketId": "water",
+          "image": "images/lab/lab-ani8-betta.webp",
+          "fact": "雄斗鱼吐出粘性泡沫在水藻叶下筑成浮巢，并日夜守护鱼卵和幼鱼。"
+        }
+      ]
+    }
+  ]
+}

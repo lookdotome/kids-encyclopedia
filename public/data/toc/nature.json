@@ -5034,63 +5034,84 @@
               "id": "nature-ani7-01",
               "title": "毒钩逞威的蝎",
               "page": 325,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 325,
+              "articleFile": "data/articles/nature-ani7-01.json"
             },
             {
               "id": "nature-ani7-02",
               "title": "空中布罗网的食鸟蛛",
               "page": 325,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 325,
+              "articleFile": "data/articles/nature-ani7-02.json"
             },
             {
               "id": "nature-ani7-03",
               "title": "专吃大鱼的盲鳗",
               "page": 326,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 326,
+              "articleFile": "data/articles/nature-ani7-03.json"
             },
             {
               "id": "nature-ani7-04",
               "title": "张网巧捕鱼的鹈鹕",
               "page": 326,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 326,
+              "articleFile": "data/articles/nature-ani7-04.json"
             },
             {
               "id": "nature-ani7-05",
               "title": "水下射手——射水鱼",
               "page": 327,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 327,
+              "articleFile": "data/articles/nature-ani7-05.json"
             },
             {
               "id": "nature-ani7-06",
               "title": "高空猎手——游隼",
               "page": 327,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 327,
+              "articleFile": "data/articles/nature-ani7-06.json"
             },
             {
               "id": "nature-ani7-07",
               "title": "善吃白蚁的大食蚁兽",
               "page": 327,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 327,
+              "articleFile": "data/articles/nature-ani7-07.json"
             },
             {
               "id": "nature-ani7-08",
               "title": "抱石砸海贝的海獭",
               "page": 328,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 328,
+              "articleFile": "data/articles/nature-ani7-08.json"
             },
             {
               "id": "nature-ani7-09",
-              "title": "水陆双称霸的白熊",
+              "title": "水陆称霸的白熊",
               "page": 328,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 328,
+              "articleFile": "data/articles/nature-ani7-09.json"
             },
             {
               "id": "nature-ani7-10",
               "title": "海中设屠场的虎鲸",
               "page": 329,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 329,
+              "articleFile": "data/articles/nature-ani7-10.json"
             }
-          ]
+          ],
+          "labId": "sub-ani-07"
         },
         {
           "id": "sub-ani-08",
@@ -5100,61 +5121,61 @@
               "id": "nature-ani8-01",
               "title": "舍命求爱的蜘蛛",
               "page": 330,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-ani8-02",
               "title": "白头偕老的企鹅",
               "page": 330,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-ani8-03",
               "title": "欢歌曼舞的琴鸟",
               "page": 331,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-ani8-04",
               "title": "展屏生情的孔雀",
               "page": 331,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-ani8-05",
               "title": "终生相附的鮟鱇",
               "page": 332,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-ani8-06",
               "title": "并不恩爱的鸳鸯",
               "page": 332,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-ani8-07",
               "title": "捷足先登的海龟",
               "page": 333,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-ani8-08",
               "title": "气味传情的飞蛾",
               "page": 333,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-ani8-09",
               "title": "温情脉脉的斗鱼",
               "page": 334,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-ani8-10",
               "title": "勇武取胜的海象",
               "page": 334,
-              "status": "planned"
+              "status": "ready"
             }
           ]
         },
@@ -5166,81 +5187,108 @@
               "id": "nature-ani9-01",
               "title": "怀抱卵囊的狼蛛",
               "page": 335,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 335,
+              "articleFile": "data/articles/nature-ani9-01.json"
             },
             {
               "id": "nature-ani9-02",
               "title": "降虫备食的金小蜂",
               "page": 335,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 335,
+              "articleFile": "data/articles/nature-ani9-02.json"
             },
             {
               "id": "nature-ani9-03",
               "title": "寄养子女的杜鹃",
               "page": 335,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 335,
+              "articleFile": "data/articles/nature-ani9-03.json"
             },
             {
               "id": "nature-ani9-04",
-              "title": "爱子如命的䴙䴘",
+              "title": "爱子如命的鸸鹋",
               "page": 336,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 336,
+              "articleFile": "data/articles/nature-ani9-04.json"
             },
             {
               "id": "nature-ani9-05",
               "title": "胃中孵卵的胃蛙",
               "page": 336,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 336,
+              "articleFile": "data/articles/nature-ani9-05.json"
             },
             {
               "id": "nature-ani9-06",
               "title": "封巢育雏的双角犀鸟",
               "page": 336,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 336,
+              "articleFile": "data/articles/nature-ani9-06.json"
             },
             {
               "id": "nature-ani9-07",
               "title": "背负摇篮的负子蟾",
               "page": 337,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 337,
+              "articleFile": "data/articles/nature-ani9-07.json"
             },
             {
               "id": "nature-ani9-08",
               "title": "雄性助产的产婆蛙",
               "page": 337,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 337,
+              "articleFile": "data/articles/nature-ani9-08.json"
             },
             {
               "id": "nature-ani9-09",
               "title": "拚死护仔的狮子鱼",
               "page": 338,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 338,
+              "articleFile": "data/articles/nature-ani9-09.json"
             },
             {
               "id": "nature-ani9-10",
               "title": "只生“女儿”的黄鳝",
               "page": 338,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 338,
+              "articleFile": "data/articles/nature-ani9-10.json"
             },
             {
               "id": "nature-ani9-11",
               "title": "用口孵卵的丽鱼",
               "page": 339,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 339,
+              "articleFile": "data/articles/nature-ani9-11.json"
             },
             {
               "id": "nature-ani9-12",
               "title": "雄性怀孕的海马",
               "page": 339,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 339,
+              "articleFile": "data/articles/nature-ani9-12.json"
             },
             {
               "id": "nature-ani9-13",
               "title": "“美人鱼”儒艮",
               "page": 339,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 339,
+              "articleFile": "data/articles/nature-ani9-13.json"
             }
-          ]
+          ],
+          "labId": "sub-ani-09"
         },
         {
           "id": "sub-ani-10",

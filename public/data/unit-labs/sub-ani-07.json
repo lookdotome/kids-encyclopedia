@@ -1,0 +1,115 @@
+{
+  "id": "sub-ani-07",
+  "subcategoryId": "sub-ani-07",
+  "title": "第 7 小单元巩固工坊：擅长取食的动物",
+  "subtitle": "完成 2 个捕食高手挑战：先分清水下与陆空猎手，再分清巧用工具与天生利器！",
+  "badgeName": "捕食绝招小达人",
+  "stages": [
+    {
+      "id": "st-sea-or-land",
+      "type": "classify",
+      "title": "第 1 关：水中捕食高手，还是陆地与空中猎手？",
+      "instruction": "把下面 4 位动物猎手送进「水中捕食高手」和「陆地与空中猎手」两个档案盒。",
+      "audio": "audio/lab-ani-07-st1.mp3",
+      "buckets": [
+        {
+          "id": "water",
+          "label": "水中捕食高手",
+          "hint": "在海洋深处围猎或钻鱼取食的猎手"
+        },
+        {
+          "id": "land-air",
+          "label": "陆地与空中猎手",
+          "hint": "在草原刨蚁窝或在高空俯冲捕猎"
+        }
+      ],
+      "items": [
+        {
+          "id": "hagfish",
+          "label": "盲鳗（专吃大鱼的圆口类）",
+          "bucketId": "water",
+          "image": "images/lab/lab-ani7-hagfish.webp",
+          "fact": "盲鳗生活在海里，靠灵敏嗅觉和口周触须寻到大鱼，从鳃部钻入捕食。"
+        },
+        {
+          "id": "orca",
+          "label": "虎鲸（大洋里的群居猛兽）",
+          "bucketId": "water",
+          "image": "images/lab/lab-ani7-orca.webp",
+          "fact": "虎鲸终生生活在各大海洋里，锋利牙齿和团队围猎让大鲸也要避让。"
+        },
+        {
+          "id": "falcon",
+          "label": "游隼（每秒俯冲近百米）",
+          "bucketId": "land-air",
+          "image": "images/lab/lab-ani7-falcon.webp",
+          "fact": "游隼如空中歼击机般高速俯冲，狠击猎物并在半空稳稳抓走。"
+        },
+        {
+          "id": "anteater",
+          "label": "大食蚁兽（长舌横扫白蚁）",
+          "bucketId": "land-air",
+          "image": "images/lab/lab-ani7-anteater.webp",
+          "fact": "大食蚁兽生活在美洲草原和疏林，用镰刀前爪刨开蚁丘舔食白蚁。"
+        }
+      ],
+      "successText": "分对了！盲鳗和虎鲸是海洋里的捕食高手；游隼和大食蚁兽分别称霸高空和美洲草原。",
+      "successAudio": "audio/lab-ani-07-st1-ok.mp3",
+      "wrongHint": "盲鳗和虎鲸生活在海里；游隼在天空俯冲捕鸟，大食蚁兽在陆地草原吃白蚁。",
+      "wrongAudio": "audio/lab-ani-07-st1-wrong.mp3"
+    },
+    {
+      "id": "st-tool-or-body",
+      "type": "classify",
+      "title": "第 2 关：巧用工具与水柱，还是靠天生捕食利器？",
+      "instruction": "把下面 4 种动物送进「巧用工具与水柱」和「天生捕食利器」两个档案盒。",
+      "audio": "audio/lab-ani-07-st2.mp3",
+      "buckets": [
+        {
+          "id": "clever",
+          "label": "巧用工具与水柱",
+          "hint": "用石块敲开贝壳，或喷射水柱打飞虫"
+        },
+        {
+          "id": "body",
+          "label": "天生捕食利器",
+          "hint": "直接靠大喉囊抄网或大螯毒尾制敌"
+        }
+      ],
+      "items": [
+        {
+          "id": "otter",
+          "label": "海獭（抱石砸海贝）",
+          "bucketId": "clever",
+          "image": "images/lab/lab-ani7-otter.webp",
+          "fact": "海獭从海底捡来石块放在肚皮上当砧板，把坚硬海贝壳敲碎取肉。"
+        },
+        {
+          "id": "archerfish",
+          "label": "射水鱼（喷水打飞蛾）",
+          "bucketId": "clever",
+          "image": "images/lab/lab-ani7-archerfish.webp",
+          "fact": "射水鱼用嘴沿细槽和舌尖组成水枪管，精准喷射水柱击落空中昆虫。"
+        },
+        {
+          "id": "pelican",
+          "label": "鹈鹕（大喉囊当渔网）",
+          "bucketId": "body",
+          "image": "images/lab/lab-ani7-pelican.webp",
+          "fact": "鹈鹕宽大长嘴下挂着能伸长的皮肤喉囊，兜水前进就能网住鱼虾。"
+        },
+        {
+          "id": "scorpion",
+          "label": "蝎（大螯配毒尾刺）",
+          "bucketId": "body",
+          "image": "images/lab/lab-ani7-scorpion.webp",
+          "fact": "蝎先用强有力的大螯钳住猎物，再钩转尾刺注入毒液将猎物制服。"
+        }
+      ],
+      "successText": "太棒了！海獭用石块、射水鱼射水柱，都是巧妙的取食绝活；鹈鹕的大喉囊和蝎的毒尾刺则是天生利器。",
+      "successAudio": "audio/lab-ani-07-st2-ok.mp3",
+      "wrongHint": "海獭拿石头砸贝壳、射水鱼喷水打虫属于巧用工具与水柱；鹈鹕的喉囊和蝎的大螯毒刺属于天生利器。",
+      "wrongAudio": "audio/lab-ani-07-st2-wrong.mp3"
+    }
+  ]
+}
