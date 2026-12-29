@@ -3725,93 +3725,124 @@
               "id": "nature-geo5-01",
               "title": "世界之巅——珠穆朗玛峰",
               "page": 244,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 244,
+              "articleFile": "data/articles/nature-geo5-01.json"
             },
             {
               "id": "nature-geo5-02",
               "title": "高耸入云的山——天山",
               "page": 244,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 244,
+              "articleFile": "data/articles/nature-geo5-02.json"
             },
             {
               "id": "nature-geo5-03",
               "title": "茫茫林海——大兴安岭",
               "page": 245,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 245,
+              "articleFile": "data/articles/nature-geo5-03.json"
             },
             {
               "id": "nature-geo5-04",
               "title": "日本的圣山——富士山",
               "page": 245,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 245,
+              "articleFile": "data/articles/nature-geo5-04.json"
             },
             {
               "id": "nature-geo5-05",
               "title": "最长的山脉——安第斯山脉",
               "page": 246,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 246,
+              "articleFile": "data/articles/nature-geo5-05.json"
             },
             {
               "id": "nature-geo5-06",
               "title": "赤道雪冠——乞力马扎罗山",
               "page": 246,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 246,
+              "articleFile": "data/articles/nature-geo5-06.json"
             },
             {
               "id": "nature-geo5-07",
               "title": "欧亚大陆的界山——乌拉尔山脉",
               "page": 247,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 247,
+              "articleFile": "data/articles/nature-geo5-07.json"
             },
             {
               "id": "nature-geo5-08",
               "title": "欧洲的脊梁——阿尔卑斯山脉",
               "page": 247,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 247,
+              "articleFile": "data/articles/nature-geo5-08.json"
             },
             {
               "id": "nature-geo5-09",
               "title": "瑞士名峰——少女峰",
               "page": 248,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 248,
+              "articleFile": "data/articles/nature-geo5-09.json"
             },
             {
               "id": "nature-geo5-10",
               "title": "四季易名的朝鲜名山——金刚山",
               "page": 248,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 248,
+              "articleFile": "data/articles/nature-geo5-10.json"
             },
             {
               "id": "nature-geo5-11",
               "title": "最南端的火山——埃里伯斯火山",
               "page": 249,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 249,
+              "articleFile": "data/articles/nature-geo5-11.json"
             },
             {
               "id": "nature-geo5-12",
               "title": "《西游记》中的火焰山——赤石山",
               "page": 249,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 249,
+              "articleFile": "data/articles/nature-geo5-12.json"
             },
             {
               "id": "nature-geo5-13",
               "title": "母子火山——塔尔火山",
               "page": 250,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 250,
+              "articleFile": "data/articles/nature-geo5-13.json"
             },
             {
               "id": "nature-geo5-14",
               "title": "地下博物馆的建造者——维苏威火山",
               "page": 250,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 250,
+              "articleFile": "data/articles/nature-geo5-14.json"
             },
             {
               "id": "nature-geo5-15",
               "title": "火焰喷射器——培雷火山",
               "page": 250,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 250,
+              "articleFile": "data/articles/nature-geo5-15.json"
             }
-          ]
+          ],
+          "labId": "sub-geo-05"
         },
         {
           "id": "sub-geo-06",

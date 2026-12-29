@@ -1,0 +1,109 @@
+{
+  "id": "sub-geo-05",
+  "subcategoryId": "sub-geo-05",
+  "title": "第 5 小单元巩固工坊：绵延起伏的山",
+  "subtitle": "完成 2 个登山探险家挑战：先按“海拔从世界之巅到火焰山”排排队，再分清“非火山雄伟大山”和“地球著名活火山/火山”！",
+  "badgeName": "群峰探险大队长",
+  "stages": [
+    {
+      "id": "st-mountain-height-order",
+      "type": "sequence",
+      "title": "第 1 关：世界名峰比个头！（从最高到最矮）",
+      "instruction": "把下面 4 座声名远扬的名山，按照**主峰海拔高度从最高到最矮**的顺序依次点亮吧！",
+      "audio": "audio/lab-geo-05-st1.mp3",
+      "steps": [
+        {
+          "id": "mt1",
+          "label": "1. 珠穆朗玛峰（8848.86 米）：喜马拉雅世界之巅",
+          "image": "images/lab/lab-geo5-everest.webp"
+        },
+        {
+          "id": "mt2",
+          "label": "2. 乞力马扎罗山（5895 米）：赤道雪冠“非洲之巅”",
+          "image": "images/lab/lab-geo5-kilimanjaro.webp"
+        },
+        {
+          "id": "mt3",
+          "label": "3. 富士山（3776 米）：日本本州岛雪冠圣山",
+          "image": "images/lab/lab-geo5-fuji.webp"
+        },
+        {
+          "id": "mt4",
+          "label": "4. 赤石山·火焰山（约 500 米）：吐鲁番炙热红山",
+          "image": "images/lab/lab-geo5-flaming.webp"
+        }
+      ],
+      "successText": "太稳了！珠穆朗玛峰（8848.86 米）→ 乞力马扎罗山（5895 米）→ 富士山（3776 米）→ 火焰山（500 米），身高顺序一眼看穿！",
+      "successAudio": "audio/lab-geo-05-st1-ok.mp3",
+      "wrongHint": "记住海拔高度：珠穆朗玛峰（8848.86 米）→ 乞力马扎罗山（5895 米）→ 富士山（3776 米）→ 赤石山火焰山（约 500 米）！",
+      "wrongAudio": "audio/lab-geo-05-st1-wrong.mp3"
+    },
+    {
+      "id": "st-mountain-vs-volcano",
+      "type": "classify",
+      "title": "第 2 关：绵延雄伟山脉 vs 性格火爆的著名火山！",
+      "instruction": "把下面 6 座地球名山，准确送进「绵延山脉与褶皱名峰」和「大名鼎鼎的著名火山」两个探险档案盒！",
+      "audio": "audio/lab-geo-05-st2.mp3",
+      "buckets": [
+        {
+          "id": "range",
+          "label": "绵延山脉·名峰",
+          "hint": "地壳抬升褶皱或花岗岩雕琢的连绵山脉与雪峰"
+        },
+        {
+          "id": "volcano",
+          "label": "地球怒火·著名火山",
+          "hint": "由滚烫岩浆从地下喷发堆成的活火山或母子火山"
+        }
+      ],
+      "items": [
+        {
+          "id": "alps",
+          "label": "阿尔卑斯山脉（欧洲脊梁，千条现代冰川）",
+          "bucketId": "range",
+          "image": "images/lab/lab-geo5-alps.webp",
+          "fact": "主峰勃朗峰 4810 米，冰川雕出尖锐角峰与幽深槽谷！"
+        },
+        {
+          "id": "ural",
+          "label": "乌拉尔山脉（绵延 2000 公里欧亚大陆界山）",
+          "bucketId": "range",
+          "image": "images/lab/lab-geo5-ural.webp",
+          "fact": "东坡富藏铁铜铂矿，西坡盛产石油天然气与钾盐！"
+        },
+        {
+          "id": "kumgang",
+          "label": "金刚山（四季易名的 1.2 万花岗岩奇峰）",
+          "bucketId": "range",
+          "image": "images/lab/lab-geo5-kumgang.webp",
+          "fact": "春金刚、夏蓬莱、秋枫岳、冬皆骨，山海相连！"
+        },
+        {
+          "id": "erebus",
+          "label": "埃里伯斯火山（南极洲地球最南端活火山）",
+          "bucketId": "volcano",
+          "image": "images/lab/lab-geo5-erebus.webp",
+          "fact": "火山口藏永久熔岩湖，蒸汽在南极严寒中凝成神奇冰塔！"
+        },
+        {
+          "id": "taal",
+          "label": "塔尔火山（菲律宾湖中套湖的“母子火山”）",
+          "bucketId": "volcano",
+          "image": "images/lab/lab-geo5-taal.webp",
+          "fact": "300 平方公里塔尔湖中又冒出小火山岛武耳卡诺！"
+        },
+        {
+          "id": "vesuvius",
+          "label": "维苏威火山（公元 79 年封存古罗马庞贝城）",
+          "bucketId": "volcano",
+          "image": "images/lab/lab-geo5-vesuvius.webp",
+          "fact": "厚厚火山灰把庞贝古城保存成了“古罗马社会博物馆”！"
+        }
+      ],
+      "successText": "满分通关！绵延山脉和著名火山你全都明察秋毫，恭喜荣获“群峰探险大队长”勋章！",
+      "successAudio": "audio/lab-geo-05-st2-ok.mp3",
+      "wrongHint": "分一分：阿尔卑斯山、乌拉尔山和金刚山是连绵山脉/花岗岩名山；埃里伯斯、塔尔和维苏威都是著名火山！",
+      "wrongAudio": "audio/lab-geo-05-st2-wrong.mp3"
+    }
+  ]
+}
