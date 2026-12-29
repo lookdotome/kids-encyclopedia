@@ -1,0 +1,114 @@
+{
+  "id": "sub-uni-05",
+  "subcategoryId": "sub-uni-05",
+  "title": "第 5 小单元巩固工坊：太阳大家庭",
+  "subtitle": "完成 2 个太阳系大挑战，成为行星探险小专家！",
+  "badgeName": "太阳系巡航船长",
+  "stages": [
+    {
+      "id": "st-planet-order",
+      "type": "sequence",
+      "title": "第 1 关：八大行星由近及远排排站",
+      "instruction": "从离太阳最近的行星出发一路飞向太阳系外缘，按顺序点亮下面 4 颗代表行星！",
+      "audio": "audio/lab-uni-05-st1.mp3",
+      "steps": [
+        {
+          "id": "o1",
+          "label": "1. 水星（离太阳最近，一天等于两年）",
+          "image": "images/lab/lab-uni5-mercury.webp"
+        },
+        {
+          "id": "o2",
+          "label": "2. 地球（第三颗行星，蔚蓝生命摇篮）",
+          "image": "images/lab/lab-uni5-earth.webp"
+        },
+        {
+          "id": "o3",
+          "label": "3. 木星（第五颗行星，太阳系最大个）",
+          "image": "images/lab/lab-uni5-jupiter.webp"
+        },
+        {
+          "id": "o4",
+          "label": "4. 海王星（第八颗行星，笔尖下算出来）",
+          "image": "images/lab/lab-uni5-neptune.webp"
+        }
+      ],
+      "successText": "完美起航！记住八大行星顺序：水、金、地、火、木、土、天、海，你已经是太阳系小船长啦！",
+      "successAudio": "audio/lab-uni-05-st1-ok.mp3",
+      "wrongHint": "按离太阳由近到远的顺序点亮哦：水星 → 地球 → 木星 → 海王星！",
+      "wrongAudio": "audio/lab-uni-05-st1-wrong.mp3"
+    },
+    {
+      "id": "st-planet-type",
+      "type": "classify",
+      "title": "第 2 关：岩石行星、巨行星与小天体大分类",
+      "instruction": "把下面 6 位太阳系成员分别送进「岩石行星（类地）」「气态/冰巨行星」和「矮行星与彗星」三个停泊港！",
+      "audio": "audio/lab-uni-05-st2.mp3",
+      "buckets": [
+        {
+          "id": "rocky",
+          "label": "岩石行星",
+          "hint": "固体地表，靠太阳较近"
+        },
+        {
+          "id": "giant",
+          "label": "巨行星",
+          "hint": "气态/冰巨，个头巨大带光环"
+        },
+        {
+          "id": "small",
+          "label": "矮行星与彗星",
+          "hint": "冥王星与拖长尾的彗星"
+        }
+      ],
+      "items": [
+        {
+          "id": "venus",
+          "label": "金星（480℃ 硫酸云）",
+          "bucketId": "rocky",
+          "image": "images/lab/lab-uni5-venus.webp",
+          "fact": "金星是距离地球最近的岩石行星，逆向自转、太阳西升东落！"
+        },
+        {
+          "id": "mars",
+          "label": "火星（火红小地球）",
+          "bucketId": "rocky",
+          "image": "images/lab/lab-uni5-mars.webp",
+          "fact": "火星是拥有沙丘、火山和峡谷的火红色岩石行星。"
+        },
+        {
+          "id": "saturn",
+          "label": "土星（璀璨冰石光环）",
+          "bucketId": "giant",
+          "image": "images/lab/lab-uni5-saturn.webp",
+          "fact": "土星是太阳系第二大巨行星，平均密度比水还小！"
+        },
+        {
+          "id": "uranus",
+          "label": "天王星（躺着自转）",
+          "bucketId": "giant",
+          "image": "images/lab/lab-uni5-uranus.webp",
+          "fact": "天王星是横躺着自转的冰巨星，周围也戴着暗环。"
+        },
+        {
+          "id": "pluto",
+          "label": "冥王星（心形冰川矮行星）",
+          "bucketId": "small",
+          "image": "images/lab/lab-uni5-pluto.webp",
+          "fact": "2006 年起冥王星归类为矮行星，2015 年拍到表面可爱大爱心！"
+        },
+        {
+          "id": "halley",
+          "label": "哈雷彗星（76 年回归）",
+          "bucketId": "small",
+          "image": "images/lab/lab-uni5-halley.webp",
+          "fact": "哈雷彗星由冰和岩石组成，靠近太阳时彗尾永远背向太阳！"
+        }
+      ],
+      "successText": "全对通关！你对太阳大家庭里的每一位明星成员都了如指掌啦！",
+      "successAudio": "audio/lab-uni-05-st2-ok.mp3",
+      "wrongHint": "再想想：金星和火星是岩石行星，土星和天王星是巨行星，冥王星是矮行星、哈雷是彗星！",
+      "wrongAudio": "audio/lab-uni-05-st2-wrong.mp3"
+    }
+  ]
+}

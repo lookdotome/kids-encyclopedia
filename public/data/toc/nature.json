@@ -1315,99 +1315,132 @@
               "id": "nature-uni5-01",
               "title": "太阳的大家庭——太阳系",
               "page": 75,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 75,
+              "articleFile": "data/articles/nature-uni5-01.json"
             },
             {
               "id": "nature-uni5-02",
               "title": "万物的生灵——太阳",
               "page": 76,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 76,
+              "articleFile": "data/articles/nature-uni5-02.json"
             },
             {
               "id": "nature-uni5-03",
               "title": "壮观的太阳活动",
               "page": 77,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 77,
+              "articleFile": "data/articles/nature-uni5-03.json"
             },
             {
               "id": "nature-uni5-04",
               "title": "太阳也会熄灭",
               "page": 78,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 78,
+              "articleFile": "data/articles/nature-uni5-04.json"
             },
             {
               "id": "nature-uni5-05",
               "title": "“一天”等于“两年”的水星",
               "page": 79,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 79,
+              "articleFile": "data/articles/nature-uni5-05.json"
             },
             {
               "id": "nature-uni5-06",
               "title": "“一年”只有“两天”的金星",
               "page": 79,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 79,
+              "articleFile": "data/articles/nature-uni5-06.json"
             },
             {
               "id": "nature-uni5-07",
               "title": "人类的摇篮——地球",
               "page": 80,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 80,
+              "articleFile": "data/articles/nature-uni5-07.json"
             },
             {
               "id": "nature-uni5-08",
               "title": "“小地球”——火星",
               "page": 81,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 81,
+              "articleFile": "data/articles/nature-uni5-08.json"
             },
             {
               "id": "nature-uni5-09",
               "title": "最大个的行星——木星",
               "page": 81,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 81,
+              "articleFile": "data/articles/nature-uni5-09.json"
             },
             {
               "id": "nature-uni5-10",
               "title": "带着“项链”的土星",
               "page": 82,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 82,
+              "articleFile": "data/articles/nature-uni5-10.json"
             },
             {
               "id": "nature-uni5-11",
               "title": "躺着自转的天王星",
               "page": 83,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 83,
+              "articleFile": "data/articles/nature-uni5-11.json"
             },
             {
               "id": "nature-uni5-12",
               "title": "笔尖下发现的海王星",
               "page": 83,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 83,
+              "articleFile": "data/articles/nature-uni5-12.json"
             },
             {
               "id": "nature-uni5-13",
               "title": "最小最冷的冥王星",
               "page": 84,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 84,
+              "articleFile": "data/articles/nature-uni5-13.json"
             },
             {
               "id": "nature-uni5-14",
               "title": "太阳系的“化石”——小行星",
               "page": 84,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 84,
+              "articleFile": "data/articles/nature-uni5-14.json"
             },
             {
               "id": "nature-uni5-15",
               "title": "76 年才露一面的哈雷彗星",
               "page": 85,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 85,
+              "articleFile": "data/articles/nature-uni5-15.json"
             },
             {
               "id": "nature-uni5-16",
               "title": "地球的卫星——月球",
               "page": 86,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 86,
+              "articleFile": "data/articles/nature-uni5-16.json"
             }
-          ]
+          ],
+          "labId": "sub-uni-05"
         },
         {
           "id": "sub-uni-06",
@@ -1417,87 +1450,116 @@
               "id": "nature-uni6-01",
               "title": "太阳的自转和公转",
               "page": 87,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 87,
+              "articleFile": "data/articles/nature-uni6-01.json"
             },
             {
               "id": "nature-uni6-02",
               "title": "太阳的视运动和黄道",
               "page": 88,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 88,
+              "articleFile": "data/articles/nature-uni6-02.json"
             },
             {
               "id": "nature-uni6-03",
               "title": "罕见的行星聚会——九星联珠",
               "page": 88,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 88,
+              "articleFile": "data/articles/nature-uni6-03.json"
             },
             {
               "id": "nature-uni6-04",
               "title": "盈亏圆缺的月相",
               "page": 89,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 89,
+              "articleFile": "data/articles/nature-uni6-04.json"
             },
             {
               "id": "nature-uni6-05",
               "title": "日食和月食",
               "page": 90,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 90,
+              "articleFile": "data/articles/nature-uni6-05.json"
             },
             {
               "id": "nature-uni6-06",
               "title": "跟着月亮变化的潮汐",
               "page": 90,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 90,
+              "articleFile": "data/articles/nature-uni6-06.json"
             },
             {
               "id": "nature-uni6-07",
               "title": "摄动和进动",
               "page": 91,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 91,
+              "articleFile": "data/articles/nature-uni6-07.json"
             },
             {
               "id": "nature-uni6-08",
               "title": "年月日的由来——历法",
               "page": 91,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 91,
+              "articleFile": "data/articles/nature-uni6-08.json"
             },
             {
               "id": "nature-uni6-09",
               "title": "体现季节变化的阳历",
               "page": 92,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 92,
+              "articleFile": "data/articles/nature-uni6-09.json"
             },
             {
               "id": "nature-uni6-10",
               "title": "反映月相变化的阴历",
               "page": 93,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 93,
+              "articleFile": "data/articles/nature-uni6-10.json"
             },
             {
               "id": "nature-uni6-11",
               "title": "阴阳兼顾的阴阳历",
               "page": 94,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 94,
+              "articleFile": "data/articles/nature-uni6-11.json"
             },
             {
               "id": "nature-uni6-12",
               "title": "农历中的阳历成分——二十四节气",
               "page": 94,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 94,
+              "articleFile": "data/articles/nature-uni6-12.json"
             },
             {
               "id": "nature-uni6-13",
               "title": "中国人民的伟大创造——农历",
               "page": 95,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 95,
+              "articleFile": "data/articles/nature-uni6-13.json"
             },
             {
               "id": "nature-uni6-14",
               "title": "串联中国历史年月的线条——干支纪时",
               "page": 96,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 96,
+              "articleFile": "data/articles/nature-uni6-14.json"
             }
-          ]
+          ],
+          "labId": "sub-uni-06"
         },
         {
           "id": "sub-uni-07",
