@@ -1,0 +1,111 @@
+{
+  "id": "sub-uni-02",
+  "subcategoryId": "sub-uni-02",
+  "title": "第 2 小单元巩固工坊：千姿百态的星",
+  "subtitle": "完成 2 个星空挑战，掌握恒星的一生与太阳系天体大分类！",
+  "badgeName": "恒星演化小博士",
+  "stages": [
+    {
+      "id": "st-starlife",
+      "type": "sequence",
+      "title": "第 1 关：太阳的一生排排看",
+      "instruction": "一颗像太阳一样的恒星会经历怎样的生命旅程？按先后顺序依次点亮这 4 个阶段！",
+      "audio": "audio/lab-uni-02-st1.mp3",
+      "steps": [
+        {
+          "id": "sl1",
+          "label": "星云收缩诞生（幼年期）",
+          "image": "images/lab/uni2-birth.webp"
+        },
+        {
+          "id": "sl2",
+          "label": "稳定燃烧 100 亿年（主序星）",
+          "image": "images/lab/uni2-mainseq.webp"
+        },
+        {
+          "id": "sl3",
+          "label": "外壳膨胀成大火球（红巨星）",
+          "image": "images/lab/uni2-redgiant.webp"
+        },
+        {
+          "id": "sl4",
+          "label": "压缩成致密小亮星（白矮星）",
+          "image": "images/lab/uni2-whitedwarf.webp"
+        }
+      ],
+      "successText": "完全正确！幼年期星云收缩 → 壮年主序星 → 晚年红巨星 → 压缩成白矮星，这就是像太阳一样恒星的一生！",
+      "successAudio": "audio/lab-uni-02-st1-ok.mp3",
+      "wrongHint": "记住恒星的成长顺序：星云诞生 → 主序星 → 红巨星 → 白矮星。",
+      "wrongAudio": "audio/lab-uni-02-st1-wrong.mp3"
+    },
+    {
+      "id": "st-glow",
+      "type": "classify",
+      "title": "第 2 关：谁会自己发光？",
+      "instruction": "把下面 6 位太空成员分进「自己会发光的恒星家族」和「自身不发光的天体」两个篮子里！",
+      "audio": "audio/lab-uni-02-st2.mp3",
+      "buckets": [
+        {
+          "id": "self",
+          "label": "自己会发光（恒星家族）",
+          "hint": "内部核聚变或致密恒星"
+        },
+        {
+          "id": "reflect",
+          "label": "自身不发光（反射/摩擦发光）",
+          "hint": "行星、卫星、彗星与陨石"
+        }
+      ],
+      "items": [
+        {
+          "id": "sun",
+          "label": "壮年主序星（太阳）",
+          "bucketId": "self",
+          "image": "images/lab/uni2-mainseq.webp",
+          "fact": "太阳内部 700 万度以上核聚变源源不断自己发光发热。"
+        },
+        {
+          "id": "cepheid",
+          "label": "造父变星",
+          "bucketId": "self",
+          "image": "images/lab/uni2-cepheid.webp",
+          "fact": "规律膨胀收缩、忽明忽暗的脉动恒星，是宇宙量天尺。"
+        },
+        {
+          "id": "pulsar",
+          "label": "中子星（脉冲星）",
+          "bucketId": "self",
+          "image": "images/lab/uni2-pulsar.webp",
+          "fact": "大质量恒星超新星爆发后留下的超密高速自转恒星。"
+        },
+        {
+          "id": "planet",
+          "label": "木星（行星）",
+          "bucketId": "reflect",
+          "image": "images/lab/uni2-planet.webp",
+          "fact": "行星自己不发光，全靠反射太阳光才在夜空闪亮。"
+        },
+        {
+          "id": "moon",
+          "label": "月球（卫星）",
+          "bucketId": "reflect",
+          "image": "images/lab/uni2-moon.webp",
+          "fact": "皎洁的月光是月球反射太阳光的结果。"
+        },
+        {
+          "id": "comet",
+          "label": "拖着尾巴的彗星",
+          "bucketId": "reflect",
+          "image": "images/lab/uni2-comet.webp",
+          "fact": "彗星自己不发光，靠近太阳被照亮并吹出背向太阳的彗尾。"
+        }
+      ],
+      "successText": "太棒了！你一眼就能分清自己发光的恒星家族和借光闪亮的行星、卫星、彗星！",
+      "successAudio": "audio/lab-uni-02-st2-ok.mp3",
+      "wrongHint": "想一想：太阳、变星、中子星是恒星，而行星、卫星和彗星自己都不会发光哦！",
+      "wrongAudio": "audio/lab-uni-02-st2-wrong.mp3"
+    }
+  ],
+  "victoryText": "恭喜通关！你成功拿到恒星演化小博士徽章，彻底读懂了千姿百态的星空世界！",
+  "victoryAudio": "audio/lab-uni-02-victory.mp3"
+}

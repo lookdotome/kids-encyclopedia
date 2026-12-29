@@ -1,0 +1,116 @@
+{
+  "id": "sub-uni-01",
+  "subcategoryId": "sub-uni-01",
+  "title": "第 1 小单元巩固工坊：高远无垠的太空",
+  "subtitle": "完成 3 关星际探险挑战，认清宇宙尺度、星系家族与星云奥秘！",
+  "badgeName": "深空星系领航员",
+  "stages": [
+    {
+      "id": "st-scale",
+      "type": "sequence",
+      "title": "第 1 关：把宇宙家园从小到大排排队",
+      "instruction": "从我们脚下的地球出发，按范围从小到大依次点亮这 5 个宇宙层次！",
+      "audio": "audio/lab-uni-01-st1.mp3",
+      "steps": [
+        {
+          "id": "u1",
+          "label": "地球（我们的蓝色家园）",
+          "image": "images/lab/uni1-earth.webp"
+        },
+        {
+          "id": "u2",
+          "label": "太阳系（太阳与八大行星）",
+          "image": "images/lab/uni1-solar.webp"
+        },
+        {
+          "id": "u3",
+          "label": "银河系（千亿恒星的大铁饼）",
+          "image": "images/lab/uni1-milkyway.webp"
+        },
+        {
+          "id": "u4",
+          "label": "星系团（上百个星系的群岛）",
+          "image": "images/lab/uni1-cluster.webp"
+        },
+        {
+          "id": "u5",
+          "label": "总星系（辽阔无边的宇宙）",
+          "image": "images/lab/uni1-universe.webp"
+        }
+      ],
+      "successText": "太棒了！地球、太阳系、银河系、星系团、总星系，你把宇宙的宏伟阶梯记牢啦！",
+      "successAudio": "audio/lab-uni-01-st1-ok.mp3",
+      "wrongHint": "按从小到大的顺序来点：地球 → 太阳系 → 银河系 → 星系团 → 总星系。",
+      "wrongAudio": "audio/lab-uni-01-st1-wrong.mp3"
+    },
+    {
+      "id": "st-galaxy",
+      "type": "classify",
+      "title": "第 2 关：星系与星云连连分",
+      "instruction": "把下面 6 位太空成员分进「星系家族」或「星团与星云」两个篮子里！",
+      "audio": "audio/lab-uni-01-st2.mp3",
+      "buckets": [
+        {
+          "id": "galaxy",
+          "label": "星系家族（宇宙巨岛）",
+          "hint": "旋涡、椭圆或不规则大星系"
+        },
+        {
+          "id": "nebula",
+          "label": "星团与星云",
+          "hint": "恒星聚集的星团或气体尘埃云"
+        }
+      ],
+      "items": [
+        {
+          "id": "andromeda",
+          "label": "仙女座大星系",
+          "bucketId": "galaxy",
+          "image": "images/lab/uni1-andromeda.webp",
+          "fact": "肉眼可见的著名近邻旋涡星系，距离地球两百多万光年。"
+        },
+        {
+          "id": "virgoa",
+          "label": "室女座 A（老人国）",
+          "bucketId": "galaxy",
+          "image": "images/lab/uni1-elliptical.webp",
+          "fact": "拥有两千亿颗老恒星的巨型椭圆星系。"
+        },
+        {
+          "id": "lmc",
+          "label": "大麦哲伦云（小人国）",
+          "bucketId": "galaxy",
+          "image": "images/lab/uni1-lmc.webp",
+          "fact": "银河系近旁富含气体和年轻恒星的不规则星系。"
+        },
+        {
+          "id": "pleiades",
+          "label": "昴星团（七姐妹星）",
+          "bucketId": "nebula",
+          "image": "images/lab/uni1-pleiades.webp",
+          "fact": "金牛座里由数百颗年轻恒星组成的著名疏散星团。"
+        },
+        {
+          "id": "orion",
+          "label": "猎户座大星云",
+          "bucketId": "nebula",
+          "image": "images/lab/uni1-orion.webp",
+          "fact": "直径约 25 光年、正在孕育新太阳的弥漫亮星云。"
+        },
+        {
+          "id": "crab",
+          "label": "蟹状星云",
+          "bucketId": "nebula",
+          "image": "images/lab/uni1-crab.webp",
+          "fact": "公元 1054 年超新星大爆炸留下的气体遗迹，中央藏着脉冲星。"
+        }
+      ],
+      "successText": "全部分对啦！你已经能一眼分清宇宙巨岛般的星系和璀璨的星团星云了！",
+      "successAudio": "audio/lab-uni-01-st2-ok.mp3",
+      "wrongHint": "想一想：它是拥有上千亿颗星的独立星系，还是银河系内部的星团或气体星云呢？",
+      "wrongAudio": "audio/lab-uni-01-st2-wrong.mp3"
+    }
+  ],
+  "victoryText": "恭喜通关！你成功解锁深空星系领航员徽章，正式启航第二篇《宇宙繁星》！",
+  "victoryAudio": "audio/lab-uni-01-victory.mp3"
+}
