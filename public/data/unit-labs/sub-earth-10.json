@@ -1,0 +1,109 @@
+{
+  "id": "sub-earth-10",
+  "subcategoryId": "sub-earth-10",
+  "title": "第 10 小单元巩固工坊：风云可测",
+  "subtitle": "完成 2 个小小气象预报员挑战，理清天气预报诞生的 4 大步骤，并一眼分清“招云唤雨系统”和“放晴好天系统”！",
+  "badgeName": "小小气象预报员",
+  "stages": [
+    {
+      "id": "st-forecast-pipeline",
+      "type": "sequence",
+      "title": "第 1 关：一条准确的天气预报是怎么“炼”成的？",
+      "instruction": "把下面 4 个气象预报关键步骤按**从观测到发布的先后顺序**依次点亮，当一回专业预报员吧！",
+      "audio": "audio/lab-earth-10-st1.mp3",
+      "steps": [
+        {
+          "id": "fc1",
+          "label": "1. 全球地面站、高空气球、测船与气象卫星在同一时刻同步观测",
+          "image": "images/lab/lab-earth10-observe.webp"
+        },
+        {
+          "id": "fc2",
+          "label": "2. 各国气象数据极速汇聚至世界天气监视网与区域气象中心",
+          "image": "images/lab/lab-earth10-network.webp"
+        },
+        {
+          "id": "fc3",
+          "label": "3. 填绘标准天气符号，分析地面等压线锋面与高空槽脊天气图",
+          "image": "images/lab/lab-earth10-chart.webp"
+        },
+        {
+          "id": "fc4",
+          "label": "4. 结合气象雷达与计算机推演未来风云，向公众发布天气预报",
+          "image": "images/lab/lab-earth10-forecast.webp"
+        }
+      ],
+      "successText": "全对啦！全球同步观测 → 监视网极速汇聚 → 绘制分析天气图 → 雷达计算机推演发布，风云真的可测！",
+      "successAudio": "audio/lab-earth-10-st1-ok.mp3",
+      "wrongHint": "按先后顺序排：全球同步观测 → 监视网汇总传输 → 填图画等压线锋面 → 结合雷达计算发布预报！",
+      "wrongAudio": "audio/lab-earth-10-st1-wrong.mp3"
+    },
+    {
+      "id": "st-rain-vs-clear",
+      "type": "classify",
+      "title": "第 2 关：预报员火眼金睛！谁爱“招云唤雨”？谁爱“阳光放晴”？",
+      "instruction": "把下面 6 个常见天气系统，准确放进「气流上升·多阴雨大风」和「气流下沉·多晴朗少雨」两个预报档案盒吧！",
+      "audio": "audio/lab-earth-10-st2.mp3",
+      "buckets": [
+        {
+          "id": "rainy",
+          "label": "气流上升 · 多阴雨大风",
+          "hint": "气旋、低压槽、锋面交锋"
+        },
+        {
+          "id": "sunny",
+          "label": "气流下沉 · 多晴朗少雨",
+          "hint": "反气旋、高压脊、副热带高压"
+        }
+      ],
+      "items": [
+        {
+          "id": "cyclone",
+          "label": "北半球逆时针旋转、中心辐合上升的气旋",
+          "bucketId": "rainy",
+          "image": "images/lab/lab-earth10-cyclone.webp",
+          "fact": "水汽随上升气流冷却成云致雨，超强热带气旋就是台风！"
+        },
+        {
+          "id": "trough",
+          "label": "高空西风波波谷“低压槽”与槽前西南风",
+          "bucketId": "rainy",
+          "image": "images/lab/lab-earth10-trough.webp",
+          "fact": "槽内气流辐合上升，槽前西南风把印度洋水汽送来降雨！"
+        },
+        {
+          "id": "front",
+          "label": "冷暖气团激烈碰头的冷锋与准静止锋",
+          "bucketId": "rainy",
+          "image": "images/lab/lab-earth10-front.webp",
+          "fact": "暖空气被抬升成厚重雨云，冷锋招雷雹、准静止锋招连绵细雨！"
+        },
+        {
+          "id": "anticyclone",
+          "label": "北半球顺时针旋转、中心辐散下沉的反气旋",
+          "bucketId": "sunny",
+          "image": "images/lab/lab-earth10-anticyclone.webp",
+          "fact": "下沉气流不易成云，通常带来晴朗好天气！"
+        },
+        {
+          "id": "ridge",
+          "label": "高空西风波波峰“高压脊”与槽后西北风",
+          "bucketId": "sunny",
+          "image": "images/lab/lab-earth10-ridge.webp",
+          "fact": "高压脊内盛行下沉气流，槽后脊前天气很快由阴转晴！"
+        },
+        {
+          "id": "subtrop",
+          "label": "南北纬 30°–35° 堆积下沉的副热带高压带",
+          "bucketId": "sunny",
+          "image": "images/lab/lab-earth10-subtrop.webp",
+          "fact": "常年盛行下沉气流、缺云少雨，形成宽阔的无风晴热区！"
+        }
+      ],
+      "successText": "太棒了！你已经彻底掌握了气象台看懂风云阴晴的底层密码！",
+      "successAudio": "audio/lab-earth-10-st2-ok.mp3",
+      "wrongHint": "记口诀：气旋、低压槽、锋面空气上升易成云下雨；反气旋、高压脊、副热带高压空气下沉多晴好！",
+      "wrongAudio": "audio/lab-earth-10-st2-wrong.mp3"
+    }
+  ]
+}

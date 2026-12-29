@@ -2574,51 +2574,68 @@
               "id": "nature-earth10-01",
               "title": "大气运动",
               "page": 170,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 170,
+              "articleFile": "data/articles/nature-earth10-01.json"
             },
             {
               "id": "nature-earth10-02",
               "title": "气旋和反气旋",
               "page": 170,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 170,
+              "articleFile": "data/articles/nature-earth10-02.json"
             },
             {
               "id": "nature-earth10-03",
               "title": "低压槽和高压脊",
               "page": 171,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 171,
+              "articleFile": "data/articles/nature-earth10-03.json"
             },
             {
               "id": "nature-earth10-04",
               "title": "巨大的气团",
               "page": 171,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 171,
+              "articleFile": "data/articles/nature-earth10-04.json"
             },
             {
               "id": "nature-earth10-05",
               "title": "冷暖气团交界的锋面",
               "page": 172,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 172,
+              "articleFile": "data/articles/nature-earth10-05.json"
             },
             {
               "id": "nature-earth10-06",
               "title": "世界天气监视网",
               "page": 173,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 173,
+              "articleFile": "data/articles/nature-earth10-06.json"
             },
             {
               "id": "nature-earth10-07",
               "title": "天气图",
               "page": 173,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 173,
+              "articleFile": "data/articles/nature-earth10-07.json"
             },
             {
               "id": "nature-earth10-08",
               "title": "天气预报",
               "page": 173,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 173,
+              "articleFile": "data/articles/nature-earth10-08.json"
             }
-          ]
+          ],
+          "labId": "sub-earth-10"
         },
         {
           "id": "sub-earth-11",
