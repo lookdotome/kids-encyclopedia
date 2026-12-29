@@ -46,15 +46,15 @@ export interface VolumeToc {
 }
 
 export interface ImageCallout {
-  x: number;      // 0..100 percentage on image
-  y: number;      // 0..100 percentage on image
-  lx: number;     // 0..100 label pill center X
-  ly: number;     // 0..100 label pill center Y
-  label: string;  // Crisp Chinese label rendered by frontend
+  x: number;
+  y: number;
+  lx: number;
+  ly: number;
+  label: string;
 }
 
 export interface ArticleImage {
-  src: string;           // e.g. "images/nature/env-01.webp"
+  src: string;
   alt: string;
   caption?: string;
   callouts?: ImageCallout[];
@@ -96,68 +96,60 @@ export interface ArticleData {
   heroImage?: ArticleImage;
   sections: ArticleSection[];
   scienceUpdates?: ScienceUpdateItem[];
-  didYouKnow?: string[];
+  didYouKnow?: string[] | string;
   quiz?: QuizQuestion[];
   relatedIds?: string[];
 }
 
-export interface LabClassifyStage {
+export interface UnitLabClassifyRound {
   id: string;
   type: 'classify';
   title: string;
   instruction: string;
-  audio?: string;
-  buckets: Array<{ id: string; label: string; hint?: string }>;
+  instructionAudio?: string;
+  buckets: Array<{ id: string; label: string; hint?: string; color?: string }>;
   items: Array<{
     id: string;
     label: string;
     bucketId: string;
-    fact: string;
+    correctText: string;
+    wrongHint: string;
   }>;
   successText: string;
   successAudio?: string;
-  wrongHint: string;
-  wrongAudio?: string;
 }
 
-export interface LabSequenceStage {
+export interface UnitLabOrderRound {
   id: string;
-  type: 'sequence';
+  type: 'order';
   title: string;
   instruction: string;
-  audio?: string;
-  steps: Array<{ id: string; label: string; note?: string }>;
+  instructionAudio?: string;
+  directionLabel?: string;
+  correctOrder: string[];
+  items: Array<{ id: string; label: string }>;
+  wrongText: string;
+  wrongAudio?: string;
   successText: string;
   successAudio?: string;
-  wrongHint: string;
-  wrongAudio?: string;
 }
 
-export interface LabSliderStage {
-  id: string;
-  type: 'slider';
-  title: string;
-  instruction: string;
-  audio?: string;
-  unit: string;
-  min: number;
-  max: number;
-  step: number;
-  defaultValue: number;
-  tiers: Array<{ label: string; ratio: number; color: string }>;
-  conclusion: string;
-  conclusionAudio?: string;
-}
-
-export type UnitLabStage = LabClassifyStage | LabSequenceStage | LabSliderStage;
+export type UnitLabRound = UnitLabClassifyRound | UnitLabOrderRound;
 
 export interface UnitLabData {
   id: string;
-  subcategoryId: string;
+  volumeId: string;
+  categoryId: string;
   title: string;
   subtitle: string;
-  badgeName: string;
-  stages: UnitLabStage[];
-  victoryText: string;
-  victoryAudio?: string;
+  introText?: string;
+  introAudio?: string;
+  badge: {
+    id: string;
+    title: string;
+    icon?: string;
+    congratsText: string;
+    congratsAudio?: string;
+  };
+  rounds: UnitLabRound[];
 }

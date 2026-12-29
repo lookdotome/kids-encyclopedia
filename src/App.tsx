@@ -3,25 +3,25 @@ import { ArticleData, TocEntry, UnitLabData, VolumeMeta, VolumeToc, VolumesManif
 import { HomeView } from './views/HomeView';
 import { VolumeView } from './views/VolumeView';
 import { ArticleView } from './views/ArticleView';
-import { UnitLabView } from './views/UnitLabView';
 import { TocDrawer } from './components/TocDrawer';
+import { UnitLabModal } from './components/UnitLabModal';
 import { loadProgress, markArticleRead, markLabCompleted, markQuizSolved, ProgressState } from './utils/storage';
 import { stopAudio } from './utils/audio';
 
 type Route =
   | { kind: 'home' }
   | { kind: 'volume'; volume: VolumeMeta; categoryId?: string }
-  | { kind: 'article'; volume: VolumeMeta; entry: TocEntry }
-  | { kind: 'lab'; volume: VolumeMeta; subcatId: string };
+  | { kind: 'article'; volume: VolumeMeta; entry: TocEntry };
 
 export const App: React.FC = () => {
   const [volumes, setVolumes] = useState<VolumeMeta[]>([]);
   const [route, setRoute] = useState<Route>({ kind: 'home' });
   const [toc, setToc] = useState<VolumeToc | null>(null);
   const [article, setArticle] = useState<ArticleData | null>(null);
-  const [unitLab, setUnitLab] = useState<UnitLabData | null>(null);
   const [loading, setLoading] = useState(false);
   const [drawerOpen, setDrawerOpen] = useState(false);
+  const [labModalOpen, setLabModalOpen] = useState(false);
+  const [unitLab, setUnitLab] = useState<UnitLabData | null>(null);
   const [largeFont, setLargeFont] = useState(false);
   const [progress, setProgress] = useState<ProgressState>(() => loadProgress());
 
@@ -43,12 +43,12 @@ export const App: React.FC = () => {
   }, []);
 
   const readyEntries = useMemo(() => {
-    if (!toc) return [] as Array<{ catTitle: string; entry: TocEntry }>;
-    const arr: Array<{ catTitle: string; entry: TocEntry }> = [];
+    if (!toc) return [] as Array<{ catTitle: string; subId: string; entry: TocEntry }>;
+    const arr: Array<{ catTitle: string; subId: string; entry: TocEntry }> = [];
     for (const c of toc.categories) {
       for (const s of c.subcategories) {
         for (const e of s.entries) {
-          if (e.status === 'ready') arr.push({ catTitle: c.title, entry: e });
+          if (e.status === 'ready') arr.push({ catTitle: c.title, subId: s.id, entry: e });
         }
       }
     }
@@ -67,7 +67,7 @@ export const App: React.FC = () => {
         setLoading(false);
       }
     }
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo({ top: 0 });
   };
 
   const openEntry = async (vol: VolumeMeta, entry: TocEntry) => {
@@ -82,22 +82,18 @@ export const App: React.FC = () => {
       setProgress(markArticleRead(entry.id));
     } finally {
       setLoading(false);
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      window.scrollTo({ top: 0 });
     }
   };
 
-  const openUnitLab = async (vol: VolumeMeta, subcatId: string) => {
+  const openUnitLabModal = async (subcatId: string) => {
     stopAudio();
-    setLoading(true);
-    setRoute({ kind: 'lab', volume: vol, subcatId });
     try {
       const res = await fetch(`./data/unit-labs/${subcatId}.json`);
       const data: UnitLabData = await res.json();
       setUnitLab(data);
-    } finally {
-      setLoading(false);
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
+      setLabModalOpen(true);
+    } catch {}
   };
 
   const activeNatureVol = volumes.find((v) => v.id === 'nature') || volumes[0];
@@ -105,17 +101,17 @@ export const App: React.FC = () => {
     ? readyEntries.findIndex((x) => x.entry.id === route.entry.id)
     : -1;
   const currentCatTitle = currentIdx >= 0 ? readyEntries[currentIdx].catTitle : '百科词条';
+  const currentSubId = currentIdx >= 0 ? readyEntries[currentIdx].subId : undefined;
   const prevEntry = currentIdx > 0 ? readyEntries[currentIdx - 1].entry : null;
   const nextEntry = currentIdx >= 0 && currentIdx < readyEntries.length - 1 ? readyEntries[currentIdx + 1].entry : null;
 
   return (
-    <div className={`app-shell ${largeFont ? 'font-large' : ''}`}>
-      <header className="topbar">
+    <div className={`app-shell ${largeFont ? 'font-large' : ''} ${route.kind === 'article' ? 'app-locked-article' : ''}`}>
+      <header className="topbar topbar-compact">
         <button className="brand" onClick={() => { stopAudio(); setRoute({ kind: 'home' }); }}>
           <span className="brand-icon">百</span>
           <span className="brand-text">
             <div className="brand-title">中国少年儿童百科全书</div>
-            <div className="brand-sub">四大卷互动博物电子版</div>
           </span>
         </button>
 
@@ -164,7 +160,7 @@ export const App: React.FC = () => {
           readIds={progress.readIds}
           completedLabIds={progress.completedLabIds}
           onOpenEntry={(e) => openEntry(route.volume, e)}
-          onOpenUnitLab={(subId) => openUnitLab(route.volume, subId)}
+          onOpenUnitLab={(subId) => openUnitLabModal(subId)}
           onOpenTocDrawer={() => setDrawerOpen(true)}
         />
       ) : route.kind === 'article' && article ? (
@@ -172,22 +168,17 @@ export const App: React.FC = () => {
           volumeTitle={route.volume.title}
           categoryTitle={currentCatTitle}
           article={article}
+          entryIndex={currentIdx}
+          totalReady={readyEntries.length}
           prevEntry={prevEntry}
           nextEntry={nextEntry}
+          unitLabId={currentSubId === 'sub-env-01' ? 'sub-env-01' : undefined}
+          labCompleted={progress.completedLabIds.includes('sub-env-01')}
           onNavigateEntry={(e) => openEntry(route.volume, e)}
           onBackToVolume={() => openVolume(route.volume)}
           onOpenTocDrawer={() => setDrawerOpen(true)}
-          unitLabId={route.entry.id === 'nature-env-11' ? 'sub-env-01' : undefined}
-          onOpenUnitLab={(subId) => openUnitLab(route.volume, subId)}
+          onOpenUnitLab={(subId) => openUnitLabModal(subId)}
           onQuizSolved={(id) => setProgress(markQuizSolved(id))}
-        />
-      ) : route.kind === 'lab' && unitLab ? (
-        <UnitLabView
-          volumeTitle={route.volume.title}
-          lab={unitLab}
-          alreadyCompleted={progress.completedLabIds.includes(unitLab.id)}
-          onComplete={(id) => setProgress(markLabCompleted(id))}
-          onBackToVolume={() => openVolume(route.volume)}
         />
       ) : null}
 
@@ -199,6 +190,14 @@ export const App: React.FC = () => {
         onClose={() => setDrawerOpen(false)}
         onSelectCategory={(catId) => activeNatureVol && openVolume(activeNatureVol, catId)}
         onSelectEntry={(entry) => activeNatureVol && openEntry(activeNatureVol, entry)}
+      />
+
+      <UnitLabModal
+        open={labModalOpen}
+        lab={unitLab}
+        alreadyCompleted={!!(unitLab && progress.completedLabIds.includes(unitLab.id))}
+        onComplete={(id) => setProgress(markLabCompleted(id))}
+        onClose={() => setLabModalOpen(false)}
       />
     </div>
   );
