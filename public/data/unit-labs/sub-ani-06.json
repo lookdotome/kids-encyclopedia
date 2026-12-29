@@ -1,0 +1,129 @@
+{
+  "id": "sub-ani-06",
+  "subcategoryId": "sub-ani-06",
+  "title": "第 6 小单元巩固工坊：巧妙拒敌的动物",
+  "subtitle": "完成 2 个动物防身大挑战：先分清伪装隐身派和化学武器派，再分清海洋逃生派和陆地盔甲装死派！",
+  "badgeName": "动物防身术大师",
+  "stages": [
+    {
+      "id": "st-camo-or-chem",
+      "type": "classify",
+      "title": "第 1 关：伪装隐身派，还是化学/烟幕反击派？",
+      "instruction": "把下面 6 种动物送进「伪装隐身高手」和「烟幕与化学反击」两个档案盒。",
+      "audio": "audio/lab-ani-06-st1.mp3",
+      "buckets": [
+        {
+          "id": "camo",
+          "label": "伪装隐身高手",
+          "hint": "比目鱼、竹节虫、雷鸟等靠体色拟态隐藏自己"
+        },
+        {
+          "id": "chem",
+          "label": "烟幕与化学反击",
+          "hint": "乌贼、金凤蝶幼虫、臭鼬等靠墨汁或臭液退敌"
+        }
+      ],
+      "items": [
+        {
+          "id": "flounder",
+          "label": "比目鱼（平卧沙底变色）",
+          "bucketId": "camo",
+          "image": "images/lab/lab-ani6-flounder.webp",
+          "fact": "比目鱼平卧泥沙海底并随环境变色，像一堆沙砾难以分辨。"
+        },
+        {
+          "id": "stick",
+          "label": "竹节虫（酷似枯枝拟态）",
+          "bucketId": "camo",
+          "image": "images/lab/lab-ani6-stick.webp",
+          "fact": "竹节虫栖息在树枝间活像一支枯枝，是著名的拟态伪装大师。"
+        },
+        {
+          "id": "ptarmigan",
+          "label": "雷鸟（夏褐冬白换装）",
+          "bucketId": "camo",
+          "image": "images/lab/lab-ani6-ptarmigan.webp",
+          "fact": "雷鸟夏天披栗褐色夏装，冬天换雪白冬装藏身雪地。"
+        },
+        {
+          "id": "cuttlefish",
+          "label": "乌贼（喷射墨汁烟幕）",
+          "bucketId": "chem",
+          "image": "images/lab/lab-ani6-cuttlefish.webp",
+          "fact": "乌贼遇险收缩墨囊喷出滚滚墨汁，借反作用力急速逃走。"
+        },
+        {
+          "id": "swallowtail",
+          "label": "金凤蝶幼虫（臭丫腺警戒）",
+          "bucketId": "chem",
+          "image": "images/lab/lab-ani6-swallowtail.webp",
+          "fact": "金凤蝶幼虫受惊会挺出臭丫腺分泌恶臭，吓退想吃它的鸟儿。"
+        },
+        {
+          "id": "skunk",
+          "label": "臭鼬（肛门腺喷射臭液）",
+          "bucketId": "chem",
+          "image": "images/lab/lab-ani6-skunk.webp",
+          "fact": "臭鼬遇敌调转屁股高竖尾巴，喷出奇臭难闻的臭液击退强敌。"
+        }
+      ],
+      "successText": "太厉害了！比目鱼、竹节虫和雷鸟靠伪装隐身；乌贼、金凤蝶幼虫和臭鼬靠烟幕与化学气味退敌。",
+      "successAudio": "audio/lab-ani-06-st1-ok.mp3",
+      "wrongHint": "想想谁靠长得像环境来藏身（比目鱼、竹节虫、雷鸟），谁靠喷墨或放臭味击退敌人（乌贼、金凤蝶幼虫、臭鼬）。",
+      "wrongAudio": "audio/lab-ani-06-st1-wrong.mp3"
+    },
+    {
+      "id": "st-sea-or-land-def",
+      "type": "classify",
+      "title": "第 2 关：海洋分身滑翔派，还是陆地盔甲铁球派？",
+      "instruction": "把下面 4 种动物送进「海洋奇招逃生」和「陆地缩团护身」两个档案盒。",
+      "audio": "audio/lab-ani-06-st2.mp3",
+      "buckets": [
+        {
+          "id": "sea",
+          "label": "海洋奇招逃生",
+          "hint": "海参、飞鱼等在海里施展绝技逃命"
+        },
+        {
+          "id": "land",
+          "label": "陆地缩团护身",
+          "hint": "穿山甲、刺猬等缩成一团靠鳞甲或钢针防身"
+        }
+      ],
+      "items": [
+        {
+          "id": "seacucumber",
+          "label": "海参（抛肠丢卒保车）",
+          "bucketId": "sea",
+          "image": "images/lab/lab-ani6-seacucumber.webp",
+          "fact": "海参遇敌把内脏抛向敌害趁机逃走，几周后还能重新长出内脏。"
+        },
+        {
+          "id": "flyingfish",
+          "label": "飞鱼（冲出水面滑翔）",
+          "bucketId": "sea",
+          "image": "images/lab/lab-ani6-flyingfish.webp",
+          "fact": "飞鱼遇水下恶鱼会冲出水面，展开长胸鳍在海面滑翔数百米。"
+        },
+        {
+          "id": "pangolin",
+          "label": "穿山甲（硬鳞蜷成铠甲球）",
+          "bucketId": "land",
+          "image": "images/lab/lab-ani6-pangolin.webp",
+          "fact": "穿山甲来不及挖洞时就把身体蜷成一团，用覆瓦状硬鳞铠甲护身。"
+        },
+        {
+          "id": "hedgehog",
+          "label": "刺猬（竖起钢针铁蒺藜）",
+          "bucketId": "land",
+          "image": "images/lab/lab-ani6-hedgehog.webp",
+          "fact": "刺猬遇袭缩成一团，浑身竖起粗短棘刺，像古战场上的铁蒺藜。"
+        }
+      ],
+      "successText": "全对啦！海参抛肠、飞鱼滑翔是海洋逃生绝招；穿山甲硬鳞、刺猬钢针是陆地缩团护身法宝。",
+      "successAudio": "audio/lab-ani-06-st2-ok.mp3",
+      "wrongHint": "海参和飞鱼生活在海洋里；穿山甲和刺猬生活在陆地上，遇险会缩成一团。",
+      "wrongAudio": "audio/lab-ani-06-st2-wrong.mp3"
+    }
+  ]
+}

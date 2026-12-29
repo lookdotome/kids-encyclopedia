@@ -4907,93 +4907,124 @@
               "id": "nature-ani6-01",
               "title": "施放烟幕的乌贼",
               "page": 318,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 318,
+              "articleFile": "data/articles/nature-ani6-01.json"
             },
             {
               "id": "nature-ani6-02",
               "title": "紧闭双门的蚌",
               "page": 319,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 319,
+              "articleFile": "data/articles/nature-ani6-02.json"
             },
             {
               "id": "nature-ani6-03",
               "title": "乔装变色的海兔",
               "page": 319,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 319,
+              "articleFile": "data/articles/nature-ani6-03.json"
             },
             {
               "id": "nature-ani6-04",
               "title": "双目同侧的比目鱼",
               "page": 320,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 320,
+              "articleFile": "data/articles/nature-ani6-04.json"
             },
             {
               "id": "nature-ani6-05",
               "title": "抛肠避敌的海参",
               "page": 320,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 320,
+              "articleFile": "data/articles/nature-ani6-05.json"
             },
             {
               "id": "nature-ani6-06",
               "title": "分身逃命的海星",
               "page": 321,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 321,
+              "articleFile": "data/articles/nature-ani6-06.json"
             },
             {
               "id": "nature-ani6-07",
               "title": "伪装惑敌的蝴蝶鱼",
               "page": 321,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 321,
+              "articleFile": "data/articles/nature-ani6-07.json"
             },
             {
               "id": "nature-ani6-08",
               "title": "滑翔避敌的飞鱼",
               "page": 322,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 322,
+              "articleFile": "data/articles/nature-ani6-08.json"
             },
             {
               "id": "nature-ani6-09",
               "title": "装死求生的负鼠",
               "page": 322,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 322,
+              "articleFile": "data/articles/nature-ani6-09.json"
             },
             {
               "id": "nature-ani6-10",
               "title": "以假乱真的竹节虫",
               "page": 322,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 322,
+              "articleFile": "data/articles/nature-ani6-10.json"
             },
             {
               "id": "nature-ani6-11",
               "title": "警告天敌的金凤蝶",
               "page": 323,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 323,
+              "articleFile": "data/articles/nature-ani6-11.json"
             },
             {
               "id": "nature-ani6-12",
               "title": "臭液退敌的臭鼬",
               "page": 323,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 323,
+              "articleFile": "data/articles/nature-ani6-12.json"
             },
             {
               "id": "nature-ani6-13",
               "title": "冬夏换装的雷鸟",
               "page": 323,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 323,
+              "articleFile": "data/articles/nature-ani6-13.json"
             },
             {
               "id": "nature-ani6-14",
               "title": "铠甲护身的穿山甲",
               "page": 324,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 324,
+              "articleFile": "data/articles/nature-ani6-14.json"
             },
             {
               "id": "nature-ani6-15",
               "title": "钢针倒竖的刺猬",
               "page": 324,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 324,
+              "articleFile": "data/articles/nature-ani6-15.json"
             }
-          ]
+          ],
+          "labId": "sub-ani-06"
         },
         {
           "id": "sub-ani-07",
