@@ -4114,75 +4114,100 @@
               "id": "nature-geo8-01",
               "title": "“野人”出没的地方——神农架",
               "page": 266,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 266,
+              "articleFile": "data/articles/nature-geo8-01.json"
             },
             {
               "id": "nature-geo8-02",
               "title": "皇帝御封的五座大山——五岳",
               "page": 266,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 266,
+              "articleFile": "data/articles/nature-geo8-02.json"
             },
             {
               "id": "nature-geo8-03",
               "title": "四大佛教名山",
               "page": 268,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 268,
+              "articleFile": "data/articles/nature-geo8-03.json"
             },
             {
               "id": "nature-geo8-04",
               "title": "天下第一奇山——黄山",
               "page": 269,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 269,
+              "articleFile": "data/articles/nature-geo8-04.json"
             },
             {
               "id": "nature-geo8-05",
               "title": "奇秀甲天下的名山——庐山",
               "page": 269,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 269,
+              "articleFile": "data/articles/nature-geo8-05.json"
             },
             {
               "id": "nature-geo8-06",
               "title": "雄伟险峻的峡谷——长江三峡",
               "page": 270,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 270,
+              "articleFile": "data/articles/nature-geo8-06.json"
             },
             {
               "id": "nature-geo8-07",
               "title": "中国最大的瀑布——黄果树瀑布",
               "page": 271,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 271,
+              "articleFile": "data/articles/nature-geo8-07.json"
             },
             {
               "id": "nature-geo8-08",
               "title": "童话世界——九寨沟",
               "page": 271,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 271,
+              "articleFile": "data/articles/nature-geo8-08.json"
             },
             {
               "id": "nature-geo8-09",
               "title": "宝岛明珠——日月潭",
               "page": 272,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 272,
+              "articleFile": "data/articles/nature-geo8-09.json"
             },
             {
               "id": "nature-geo8-10",
               "title": "中国第一个国家级公园——张家界",
               "page": 272,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 272,
+              "articleFile": "data/articles/nature-geo8-10.json"
             },
             {
               "id": "nature-geo8-11",
               "title": "阿诗玛的故乡——路南石林",
               "page": 272,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 272,
+              "articleFile": "data/articles/nature-geo8-11.json"
             },
             {
               "id": "nature-geo8-12",
               "title": "桂林山水甲天下",
               "page": 273,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 273,
+              "articleFile": "data/articles/nature-geo8-12.json"
             }
-          ]
+          ],
+          "labId": "sub-geo-08"
         },
         {
           "id": "sub-geo-09",

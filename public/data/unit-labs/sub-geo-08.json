@@ -1,0 +1,129 @@
+{
+  "id": "sub-geo-08",
+  "subcategoryId": "sub-geo-08",
+  "title": "第 8 小单元巩固工坊：中国风光",
+  "subtitle": "完成 2 个风光挑战：先分清名山和江河湖瀑，再分清石头森林和峡谷瀑布！",
+  "badgeName": "中国风光小导游",
+  "stages": [
+    {
+      "id": "st-mountain-or-water",
+      "type": "classify",
+      "title": "第 1 关：名山，还是江河湖瀑？",
+      "instruction": "把下面 6 处风光送进「名山」和「江河湖瀑」两个档案盒。",
+      "audio": "audio/lab-geo-08-st1.mp3",
+      "buckets": [
+        {
+          "id": "mountain",
+          "label": "名山",
+          "hint": "五岳、黄山、庐山这样的名山"
+        },
+        {
+          "id": "water",
+          "label": "江河湖瀑",
+          "hint": "三峡、瀑布和湖泊"
+        }
+      ],
+      "items": [
+        {
+          "id": "wuyue",
+          "label": "五岳（皇帝御封的大山）",
+          "bucketId": "mountain",
+          "image": "images/lab/lab-geo8-wuyue.webp",
+          "fact": "五岳是东岳泰山、西岳华山、南岳衡山、北岳恒山和中岳嵩山。"
+        },
+        {
+          "id": "huangshan",
+          "label": "黄山（天下第一奇山）",
+          "bucketId": "mountain",
+          "image": "images/lab/lab-geo8-huangshan.webp",
+          "fact": "黄山以奇松、怪石、云海、温泉四绝闻名。"
+        },
+        {
+          "id": "lushan",
+          "label": "庐山（奇秀甲天下）",
+          "bucketId": "mountain",
+          "image": "images/lab/lab-geo8-lushan.webp",
+          "fact": "庐山又名匡庐，峙立在鄱阳湖畔。"
+        },
+        {
+          "id": "sanxia",
+          "label": "长江三峡（雄伟峡谷）",
+          "bucketId": "water",
+          "image": "images/lab/lab-geo8-sanxia.webp",
+          "fact": "瞿塘峡、巫峡和西陵峡全长 204 公里。"
+        },
+        {
+          "id": "huangguoshu",
+          "label": "黄果树瀑布（九级飞瀑）",
+          "bucketId": "water",
+          "image": "images/lab/lab-geo8-huangguoshu.webp",
+          "fact": "白水河到了黄果树地段突然跌落，形成九级飞瀑。"
+        },
+        {
+          "id": "riyuetan",
+          "label": "日月潭（宝岛明珠）",
+          "bucketId": "water",
+          "image": "images/lab/lab-geo8-riyuetan.webp",
+          "fact": "湖中小岛把日月潭分成像太阳的日潭和像新月的月潭。"
+        }
+      ],
+      "successText": "分对了！五岳、黄山和庐山是名山；长江三峡、黄果树瀑布和日月潭是江河湖瀑。",
+      "successAudio": "audio/lab-geo-08-st1-ok.mp3",
+      "wrongHint": "名山是五岳、黄山和庐山；长江三峡、黄果树瀑布和日月潭属于江河湖瀑。",
+      "wrongAudio": "audio/lab-geo-08-st1-wrong.mp3"
+    },
+    {
+      "id": "st-stone-or-gorge",
+      "type": "classify",
+      "title": "第 2 关：石头的森林，还是峡谷和瀑布？",
+      "instruction": "把下面 4 处风光送进「喀斯特石林与溶洞」和「峡谷与瀑布」两个档案盒。",
+      "audio": "audio/lab-geo-08-st2.mp3",
+      "buckets": [
+        {
+          "id": "karst",
+          "label": "喀斯特石林与溶洞",
+          "hint": "石灰岩被水溶蚀形成的石林和溶洞"
+        },
+        {
+          "id": "gorge",
+          "label": "峡谷与瀑布",
+          "hint": "江水切开的峡谷，或河水跌落的瀑布"
+        }
+      ],
+      "items": [
+        {
+          "id": "shilin",
+          "label": "路南石林（阿诗玛的故乡）",
+          "bucketId": "karst",
+          "image": "images/lab/lab-geo8-shilin.webp",
+          "fact": "这些石林并无神灵，而是水的杰作。"
+        },
+        {
+          "id": "guilin",
+          "label": "桂林山水（山水甲天下）",
+          "bucketId": "karst",
+          "image": "images/lab/lab-geo8-guilin.webp",
+          "fact": "桂林有奇峰、漓江，还有七星岩和芦笛岩这样的溶洞。"
+        },
+        {
+          "id": "sanxia2",
+          "label": "长江三峡（瞿塘、巫峡、西陵）",
+          "bucketId": "gorge",
+          "image": "images/lab/lab-geo8-sanxia.webp",
+          "fact": "汹涌的江水劈开巫山，形成壮丽的三峡。"
+        },
+        {
+          "id": "falls",
+          "label": "黄果树瀑布（跌入犀牛潭）",
+          "bucketId": "gorge",
+          "image": "images/lab/lab-geo8-huangguoshu.webp",
+          "fact": "瀑布从陡崖跌落到犀牛潭中，水雾里有时会出现彩虹。"
+        }
+      ],
+      "successText": "分对了！路南石林和桂林山水是喀斯特石林与溶洞；长江三峡和黄果树瀑布是峡谷与瀑布。",
+      "successAudio": "audio/lab-geo-08-st2-ok.mp3",
+      "wrongHint": "喀斯特石林与溶洞是路南石林和桂林山水；长江三峡和黄果树瀑布属于峡谷与瀑布。",
+      "wrongAudio": "audio/lab-geo-08-st2-wrong.mp3"
+    }
+  ]
+}
