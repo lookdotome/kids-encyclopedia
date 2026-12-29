@@ -2,7 +2,7 @@
 """Offline edge-tts (zh-CN-XiaoxiaoNeural) audio generator for kids-encyclopedia.
 Generates exact word-for-word MP3s for:
   1) public/data/articles/*.json (sections, scienceUpdates, quiz)
-  2) public/data/unit-labs/*.json (intro, badge congrats, round instructions & feedback)
+  2) public/data/unit-labs/*.json (stages audio, successAudio, wrongAudio, conclusionAudio, victoryAudio)
 """
 import asyncio
 import json
@@ -26,12 +26,16 @@ LAB_DIR = ROOT / "public/data/unit-labs"
 OUT_DIR = ROOT / "public/audio"
 
 
+def clean_tts(text: str) -> str:
+    return text.replace("→", "，")
+
+
 async def synth(text: str, out_file: Path):
     if out_file.exists() and out_file.stat().st_size > 400:
         return
     for attempt in range(3):
         try:
-            comm = edge_tts.Communicate(text, VOICE, rate=RATE)
+            comm = edge_tts.Communicate(clean_tts(text), VOICE, rate=RATE)
             await comm.save(str(out_file))
             return
         except Exception:
@@ -61,18 +65,17 @@ async def main():
     if LAB_DIR.exists():
         for f in sorted(LAB_DIR.glob("*.json")):
             lab = json.loads(f.read_text(encoding="utf-8"))
-            if lab.get("introAudio") and lab.get("introText"):
-                jobs.append((lab["introText"], ROOT / "public" / lab["introAudio"]))
-            badge = lab.get("badge", {})
-            if badge.get("congratsAudio") and badge.get("congratsText"):
-                jobs.append((badge["congratsText"], ROOT / "public" / badge["congratsAudio"]))
-            for r in lab.get("rounds", []):
-                if r.get("instructionAudio") and r.get("instruction"):
-                    jobs.append((r["instruction"], ROOT / "public" / r["instructionAudio"]))
-                if r.get("successAudio") and r.get("successText"):
-                    jobs.append((r["successText"], ROOT / "public" / r["successAudio"]))
-                if r.get("wrongAudio") and r.get("wrongText"):
-                    jobs.append((r["wrongText"], ROOT / "public" / r["wrongAudio"]))
+            if lab.get("victoryAudio") and lab.get("victoryText"):
+                jobs.append((lab["victoryText"], ROOT / "public" / lab["victoryAudio"]))
+            for st in lab.get("stages", []):
+                if st.get("audio") and st.get("instruction"):
+                    jobs.append((f"{st['title']}。{st['instruction']}", ROOT / "public" / st["audio"]))
+                if st.get("successAudio") and st.get("successText"):
+                    jobs.append((st["successText"], ROOT / "public" / st["successAudio"]))
+                if st.get("wrongAudio") and st.get("wrongHint"):
+                    jobs.append((st["wrongHint"], ROOT / "public" / st["wrongAudio"]))
+                if st.get("conclusionAudio") and st.get("conclusion"):
+                    jobs.append((st["conclusion"], ROOT / "public" / st["conclusionAudio"]))
 
     sem = asyncio.Semaphore(5)
     async def worker(t, p):
@@ -80,7 +83,12 @@ async def main():
             await synth(t, p)
 
     await asyncio.gather(*(worker(t, p) for t, p in jobs))
-    print(f"Generated/verified {len(jobs)} offline MP3s in {OUT_DIR}")
+
+    # Verify zero missing and zero empty files
+    missing = [str(p) for _, p in jobs if not p.exists() or p.stat().st_size < 400]
+    if missing:
+        raise SystemExit(f"Missing/empty MP3s: {missing}")
+    print(f"Verified {len(jobs)}/{len(jobs)} non-empty offline MP3s in {OUT_DIR}")
 
 
 if __name__ == "__main__":
