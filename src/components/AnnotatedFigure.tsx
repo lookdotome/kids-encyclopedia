@@ -3,7 +3,15 @@ import { ArticleImage } from '../types/encyclopedia';
 import { RichText } from './RichText';
 
 // 高清重绘无字底图 + 前端清晰中文标注与虚线引线图层
+
+const PROMPT_TAIL_RE = /[，,;；、\s]*(?:纯白底[^，。；,;]*|纯白背景[^，。；,;]*|画面无文字[^，。；,;]*|画面内不带[^，。；,;]*|无文字[^，。；,;]*|#FFFFFF[^，。；,;]*)/g;
+function cleanCaption(raw?: string): string {
+  if (!raw) return '';
+  return raw.replace(PROMPT_TAIL_RE, '').replace(/[，,；;、\s]+$/, '');
+}
+
 export const AnnotatedFigure: React.FC<{ image: ArticleImage }> = ({ image }) => {
+  const captionText = cleanCaption(image.caption);
   return (
     <figure style={{ margin: 0 }}>
       <div style={{ position: 'relative', borderRadius: 18, overflow: 'hidden', background: '#ffffff', border: '1px solid var(--border-line)' }}>
@@ -38,9 +46,9 @@ export const AnnotatedFigure: React.FC<{ image: ArticleImage }> = ({ image }) =>
           </svg>
         )}
       </div>
-      {image.caption && (
+      {captionText && (
         <figcaption style={{ marginTop: 8, fontSize: 13, color: 'var(--text-muted)', textAlign: 'center' }}>
-          <RichText text={image.caption} />
+          <RichText text={captionText} />
         </figcaption>
       )}
     </figure>

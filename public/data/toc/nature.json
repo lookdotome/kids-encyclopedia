@@ -4217,129 +4217,172 @@
               "id": "nature-geo9-01",
               "title": "对称的古都——北京",
               "page": 273,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 273,
+              "articleFile": "data/articles/nature-geo9-01.json"
             },
             {
               "id": "nature-geo9-02",
               "title": "世界佛教之都——曼谷",
               "page": 274,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 274,
+              "articleFile": "data/articles/nature-geo9-02.json"
             },
             {
               "id": "nature-geo9-03",
               "title": "“狮城”——新加坡",
               "page": 275,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 275,
+              "articleFile": "data/articles/nature-geo9-03.json"
             },
             {
               "id": "nature-geo9-04",
               "title": "圣城——耶路撒冷",
               "page": 275,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 275,
+              "articleFile": "data/articles/nature-geo9-04.json"
             },
             {
               "id": "nature-geo9-05",
               "title": "水都——威尼斯",
               "page": 276,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 276,
+              "articleFile": "data/articles/nature-geo9-05.json"
             },
             {
               "id": "nature-geo9-06",
               "title": "花都——巴黎",
               "page": 276,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 276,
+              "articleFile": "data/articles/nature-geo9-06.json"
             },
             {
               "id": "nature-geo9-07",
               "title": "雾都——伦敦",
               "page": 277,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 277,
+              "articleFile": "data/articles/nature-geo9-07.json"
             },
             {
               "id": "nature-geo9-08",
               "title": "立体都市——东京",
               "page": 278,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 278,
+              "articleFile": "data/articles/nature-geo9-08.json"
             },
             {
               "id": "nature-geo9-09",
               "title": "绿色首都——莫斯科",
               "page": 279,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 279,
+              "articleFile": "data/articles/nature-geo9-09.json"
             },
             {
               "id": "nature-geo9-10",
               "title": "沙漠古都——开罗",
               "page": 279,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 279,
+              "articleFile": "data/articles/nature-geo9-10.json"
             },
             {
               "id": "nature-geo9-11",
               "title": "七丘之城——罗马",
               "page": 280,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 280,
+              "articleFile": "data/articles/nature-geo9-11.json"
             },
             {
               "id": "nature-geo9-12",
               "title": "音乐之城——维也纳",
               "page": 281,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 281,
+              "articleFile": "data/articles/nature-geo9-12.json"
             },
             {
               "id": "nature-geo9-13",
               "title": "南美巴黎——布宜诺斯艾利斯",
               "page": 281,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 281,
+              "articleFile": "data/articles/nature-geo9-13.json"
             },
             {
               "id": "nature-geo9-14",
               "title": "机形新都——巴西利亚",
               "page": 282,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 282,
+              "articleFile": "data/articles/nature-geo9-14.json"
             },
             {
               "id": "nature-geo9-15",
               "title": "跨洲连洋的城市——巴拿马城",
               "page": 282,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 282,
+              "articleFile": "data/articles/nature-geo9-15.json"
             },
             {
               "id": "nature-geo9-16",
               "title": "美国最大的城市——纽约",
               "page": 283,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 283,
+              "articleFile": "data/articles/nature-geo9-16.json"
             },
             {
               "id": "nature-geo9-17",
               "title": "不设围墙的都城——堪培拉",
               "page": 283,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 283,
+              "articleFile": "data/articles/nature-geo9-17.json"
             },
             {
               "id": "nature-geo9-18",
               "title": "世界旅游胜地——日内瓦",
               "page": 284,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 284,
+              "articleFile": "data/articles/nature-geo9-18.json"
             },
             {
               "id": "nature-geo9-19",
               "title": "北方威尼斯——斯德哥尔摩",
               "page": 285,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 285,
+              "articleFile": "data/articles/nature-geo9-19.json"
             },
             {
               "id": "nature-geo9-20",
               "title": "博览会之城——莱比锡",
               "page": 285,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 285,
+              "articleFile": "data/articles/nature-geo9-20.json"
             },
             {
               "id": "nature-geo9-21",
               "title": "本初子午线的诞生地——格林威治",
               "page": 286,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 286,
+              "articleFile": "data/articles/nature-geo9-21.json"
             }
-          ]
+          ],
+          "labId": "sub-geo-09"
         }
       ]
     },

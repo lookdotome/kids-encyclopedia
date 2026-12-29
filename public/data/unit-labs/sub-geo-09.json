@@ -1,0 +1,129 @@
+{
+  "id": "sub-geo-09",
+  "subcategoryId": "sub-geo-09",
+  "title": "第 9 小单元巩固工坊：世界名城",
+  "subtitle": "完成 2 个名城挑战：先分清水城运河与布局独特的都城，再分清艺术名城与千年古迹之城！",
+  "badgeName": "世界名城小导游",
+  "stages": [
+    {
+      "id": "st-water-or-plan",
+      "type": "classify",
+      "title": "第 1 关：与水相伴的名城，还是布局独特的都城？",
+      "instruction": "把下面 6 座名城送进「与水相伴的名城」和「布局独特的都城」两个档案盒。",
+      "audio": "audio/lab-geo-09-st1.mp3",
+      "buckets": [
+        {
+          "id": "water",
+          "label": "与水相伴的名城",
+          "hint": "以河道、群岛或运河为城市灵魂"
+        },
+        {
+          "id": "plan",
+          "label": "布局独特的都城",
+          "hint": "有对称中轴、飞机蓝图或不设围墙的花园规划"
+        }
+      ],
+      "items": [
+        {
+          "id": "venice",
+          "label": "威尼斯（以河为街的水都）",
+          "bucketId": "water",
+          "image": "images/lab/lab-geo9-venice.webp",
+          "fact": "威尼斯有 170 多条河道和 400 多座桥，是一座以船代车的水都。"
+        },
+        {
+          "id": "stockholm",
+          "label": "斯德哥尔摩（北方威尼斯）",
+          "bucketId": "water",
+          "image": "images/lab/lab-geo9-stockholm.webp",
+          "fact": "斯德哥尔摩由湖海间的群岛组成，还有穿过海底的地铁。"
+        },
+        {
+          "id": "panama",
+          "label": "巴拿马城（跨洲连洋）",
+          "bucketId": "water",
+          "image": "images/lab/lab-geo9-panama.webp",
+          "fact": "巴拿马运河连通太平洋和大西洋，美洲大桥连接南北美洲。"
+        },
+        {
+          "id": "beijing",
+          "label": "北京（对称的古都）",
+          "bucketId": "plan",
+          "image": "images/lab/lab-geo9-beijing.webp",
+          "fact": "北京以故宫为中心，形成整齐对称的南北中轴线。"
+        },
+        {
+          "id": "brasilia",
+          "label": "巴西利亚（机形新都）",
+          "bucketId": "plan",
+          "image": "images/lab/lab-geo9-brasilia.webp",
+          "fact": "巴西利亚按蓝图建成飞向东方的飞机形状，三权广场在机头。"
+        },
+        {
+          "id": "canberra",
+          "label": "堪培拉（不设围墙的都城）",
+          "bucketId": "plan",
+          "image": "images/lab/lab-geo9-canberra.webp",
+          "fact": "堪培拉绿地占 85%，未经批准任何单位不得修建围墙。"
+        }
+      ],
+      "successText": "分对了！威尼斯、斯德哥尔摩和巴拿马城与水紧密相连；北京、巴西利亚和堪培拉都以独特的城市布局闻名。",
+      "successAudio": "audio/lab-geo-09-st1-ok.mp3",
+      "wrongHint": "威尼斯、斯德哥尔摩和巴拿马城属于与水相伴的名城；北京、巴西利亚和堪培拉属于布局独特的都城。",
+      "wrongAudio": "audio/lab-geo-09-st1-wrong.mp3"
+    },
+    {
+      "id": "st-art-or-ancient",
+      "type": "classify",
+      "title": "第 2 关：艺术文化名城，还是千年古迹之城？",
+      "instruction": "把下面 4 座名城送进「艺术文化名城」和「千年古迹之城」两个档案盒。",
+      "audio": "audio/lab-geo-09-st2.mp3",
+      "buckets": [
+        {
+          "id": "culture",
+          "label": "艺术文化名城",
+          "hint": "以铁塔、美术馆、音乐和歌剧院闻名世界"
+        },
+        {
+          "id": "ancient",
+          "label": "千年古迹之城",
+          "hint": "留有大金字塔、古斗兽场等震撼人心的古老遗迹"
+        }
+      ],
+      "items": [
+        {
+          "id": "paris",
+          "label": "巴黎（花都与卢浮宫）",
+          "bucketId": "culture",
+          "image": "images/lab/lab-geo9-paris.webp",
+          "fact": "巴黎有埃菲尔铁塔、凯旋门和收藏 40 万件珍品的卢浮宫。"
+        },
+        {
+          "id": "vienna",
+          "label": "维也纳（音乐之城）",
+          "bucketId": "culture",
+          "image": "images/lab/lab-geo9-vienna.webp",
+          "fact": "维也纳是欧洲古典音乐中心和华尔兹舞曲的故乡。"
+        },
+        {
+          "id": "cairo",
+          "label": "开罗（沙漠古都）",
+          "bucketId": "ancient",
+          "image": "images/lab/lab-geo9-cairo.webp",
+          "fact": "开罗有千座清真寺，西南郊屹立着大金字塔和狮身人面像。"
+        },
+        {
+          "id": "rome",
+          "label": "罗马（七丘之城）",
+          "bucketId": "ancient",
+          "image": "images/lab/lab-geo9-rome.webp",
+          "fact": "古罗马城留有能容纳 5 万人的科洛塞奥竞技场。"
+        }
+      ],
+      "successText": "分对了！巴黎和维也纳是艺术文化名城；开罗和罗马是千年古迹之城。",
+      "successAudio": "audio/lab-geo-09-st2-ok.mp3",
+      "wrongHint": "巴黎和维也纳属于艺术文化名城；开罗和罗马属于千年古迹之城。",
+      "wrongAudio": "audio/lab-geo-09-st2-wrong.mp3"
+    }
+  ]
+}
