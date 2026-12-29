@@ -257,7 +257,10 @@ export const UnitLabModal: React.FC<Props> = ({ open, lab, alreadyCompleted, onC
                             {b.hint && <div style={{ fontSize: 12, color: 'var(--muted)', margin: '3px 0 8px' }}>{b.hint}</div>}
                             <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, justifyContent: 'center' }}>
                               {inside.map((it) => (
-                                <span key={it.id} className="badge badge-done">{it.label}</span>
+                                <span key={it.id} className="badge badge-done lab-placed-pill">
+                                  {it.image && <img className="lab-mini-thumb" src={`./${it.image}`} alt={it.label} />}
+                                  {it.label}
+                                </span>
                               ))}
                               {inside.length === 0 && (
                                 <span style={{ fontSize: 12, color: 'var(--muted)' }}>点击放入</span>
