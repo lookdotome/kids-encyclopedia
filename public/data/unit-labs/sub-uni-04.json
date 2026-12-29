@@ -1,0 +1,114 @@
+{
+  "id": "sub-uni-04",
+  "subcategoryId": "sub-uni-04",
+  "title": "第 4 小单元巩固工坊：星星的座位",
+  "subtitle": "完成 2 个星座大挑战，玩转四季星空与全天星座之最！",
+  "badgeName": "88星座小向导",
+  "stages": [
+    {
+      "id": "st-constellations",
+      "type": "classify",
+      "title": "第 1 关：四季王牌星座归位赛",
+      "instruction": "把下面 6 个著名星座放进它们最闪耀的季节篮子里（春夏 / 秋 / 冬）！",
+      "audio": "audio/lab-uni-04-st1.mp3",
+      "buckets": [
+        {
+          "id": "sprsum",
+          "label": "春夏星空",
+          "hint": "大熊、狮子、天蝎、天鹅"
+        },
+        {
+          "id": "autumn",
+          "label": "秋季王族",
+          "hint": "W 形仙后、飞马大方框"
+        },
+        {
+          "id": "winter",
+          "label": "冬夜华章",
+          "hint": "猎户腰带、金牛昴星团"
+        }
+      ],
+      "items": [
+        {
+          "id": "leo",
+          "label": "狮子座（大镰刀）",
+          "bucketId": "sprsum",
+          "image": "images/lab/lab-uni4-leo.webp",
+          "fact": "春夜南天最醒目的反写问号“狮子座大镰刀”就是它！"
+        },
+        {
+          "id": "scorpius",
+          "label": "天蝎座（S 形大蝎）",
+          "bucketId": "sprsum",
+          "image": "images/lab/lab-uni4-scorpius.webp",
+          "fact": "鲜红心宿二坐镇心脏的 S 形大蝎子是夏夜南天主角。"
+        },
+        {
+          "id": "cassiopeia",
+          "label": "仙后座（大写 W）",
+          "bucketId": "autumn",
+          "image": "images/lab/lab-uni4-cassiopeia.webp",
+          "fact": "秋夜银河边大大的“W”形仙后座是六个王族星座之一。"
+        },
+        {
+          "id": "pegasus",
+          "label": "飞马座（秋夜大方框）",
+          "bucketId": "autumn",
+          "image": "images/lab/lab-uni4-pegasus.webp",
+          "fact": "飞马-仙女大方框是秋夜寻星的万能指南针！"
+        },
+        {
+          "id": "orion",
+          "label": "猎户座（参宿三星）",
+          "bucketId": "winter",
+          "image": "images/lab/lab-uni4-orion.webp",
+          "fact": "全天最华丽明亮的冬夜星座，中间有三颗笔直的腰带星。"
+        },
+        {
+          "id": "taurus",
+          "label": "金牛座（七姐妹昴星团）",
+          "bucketId": "winter",
+          "image": "images/lab/lab-uni4-taurus.webp",
+          "fact": "冬夜光辉夺目的金牛座藏着毕星团和昴星团两大星团。"
+        }
+      ],
+      "successText": "太厉害了！春夏秋冬的王牌星座全都让你一眼认出、稳稳归位啦！",
+      "successAudio": "audio/lab-uni-04-st1-ok.mp3",
+      "wrongHint": "想想看：狮子与天蝎属于春夏，仙后与飞马属于秋夜王族，猎户与金牛是冬夜大主角！",
+      "wrongAudio": "audio/lab-uni-04-st1-wrong.mp3"
+    },
+    {
+      "id": "st-north-path",
+      "type": "sequence",
+      "title": "第 2 关：跟着北斗找遍春夜大明星",
+      "instruction": "春夜观星大接力！按从北到南的寻星路线，依次点亮这 4 个步骤！",
+      "audio": "audio/lab-uni-04-st2.mp3",
+      "steps": [
+        {
+          "id": "p1",
+          "label": "1. 先找到北天大勺子（大熊座北斗七星）",
+          "image": "images/lab/lab-uni4-step1.webp"
+        },
+        {
+          "id": "p2",
+          "label": "2. 延长天璇→天枢找到小熊座北极星",
+          "image": "images/lab/lab-uni4-step2.webp"
+        },
+        {
+          "id": "p3",
+          "label": "3. 顺着弯曲斗柄先找到牧夫座大角星",
+          "image": "images/lab/lab-uni4-step3.webp"
+        },
+        {
+          "id": "p4",
+          "label": "4. 继续沿春季大曲线找到室女座角宿一",
+          "image": "images/lab/lab-uni4-step4.webp"
+        }
+      ],
+      "successText": "完美通关！用北斗七星一头定正北、一头连出春季大曲线，你已经是认星小专家啦！",
+      "successAudio": "audio/lab-uni-04-st2-ok.mp3",
+      "wrongHint": "按顺序来：先找北斗七星 → 定北极星 → 顺斗柄找大角星 → 再往前找角宿一！",
+      "wrongAudio": "audio/lab-uni-04-st2-wrong.mp3"
+    }
+  ]
+}

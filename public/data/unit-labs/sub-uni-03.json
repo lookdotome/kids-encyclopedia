@@ -1,0 +1,114 @@
+{
+  "id": "sub-uni-03",
+  "subcategoryId": "sub-uni-03",
+  "title": "第 3 小单元巩固工坊：全天最明亮的恒星",
+  "subtitle": "完成 2 个观星挑战，成为认星辨位小达人！",
+  "badgeName": "全天亮星观星家",
+  "stages": [
+    {
+      "id": "st-seasons",
+      "type": "classify",
+      "title": "第 1 关：四季夜空与南天亮星大分类",
+      "instruction": "把下面 6 颗著名亮星分别放进「夏夜明星」「冬夜明星」和「偏居南天」三个星空篮子里！",
+      "audio": "audio/lab-uni-03-st1.mp3",
+      "buckets": [
+        {
+          "id": "summer",
+          "label": "夏夜明星",
+          "hint": "夏季大三角 / 大火"
+        },
+        {
+          "id": "winter",
+          "label": "冬夜明星",
+          "hint": "猎户座 / 冬季大三角"
+        },
+        {
+          "id": "south",
+          "label": "偏居南天",
+          "hint": "我国北方难见"
+        }
+      ],
+      "items": [
+        {
+          "id": "vega",
+          "label": "织女星（夏夜女王）",
+          "bucketId": "summer",
+          "image": "images/lab/lab-uni3-vega.webp",
+          "fact": "织女星是天琴座主星，与牛郎星、天津四组成夏季大三角形。"
+        },
+        {
+          "id": "antares",
+          "label": "心宿二（夏夜大火）",
+          "bucketId": "summer",
+          "image": "images/lab/lab-uni3-antares.webp",
+          "fact": "鲜红的心宿二七八月高挂南天，我国古代叫它“大火”。"
+        },
+        {
+          "id": "sirius",
+          "label": "天狼星（全天第一亮）",
+          "bucketId": "winter",
+          "image": "images/lab/lab-uni3-sirius.webp",
+          "fact": "顺着冬夜猎户座腰带三星向东南延伸就能一眼找到天狼星。"
+        },
+        {
+          "id": "betelgeuse",
+          "label": "参宿四（猎户右肩）",
+          "bucketId": "winter",
+          "image": "images/lab/lab-uni3-betelgeuse.webp",
+          "fact": "猎户座右肩上的红超巨星参宿四是冬季大三角形的顶点之一。"
+        },
+        {
+          "id": "canopus",
+          "label": "老人星（南极寿星）",
+          "bucketId": "south",
+          "image": "images/lab/lab-uni3-canopus.webp",
+          "fact": "全天第二亮的老人星非常偏南，我国北方很难见到它。"
+        },
+        {
+          "id": "acrux",
+          "label": "十字架二（南十字主星）",
+          "bucketId": "south",
+          "image": "images/lab/lab-uni3-acrux.webp",
+          "fact": "南十字座主星十字架二只在北纬 27 度以南才有可能看到。"
+        }
+      ],
+      "successText": "太棒了！你已经把夏夜、冬夜和南天的超级亮星全都稳稳归位啦！",
+      "successAudio": "audio/lab-uni-03-st1-ok.mp3",
+      "wrongHint": "想想看：织女和心宿二在夏天，天狼和参宿四在冬天，老人星和十字架二偏居南天哦！",
+      "wrongAudio": "audio/lab-uni-03-st1-wrong.mp3"
+    },
+    {
+      "id": "st-top4",
+      "type": "sequence",
+      "title": "第 2 关：全天最亮恒星 Top 4 排排座",
+      "instruction": "按肉眼看到的亮度（视星等），从第 1 亮到第 4 亮依次点亮这四颗超级明星！",
+      "audio": "audio/lab-uni-03-st2.mp3",
+      "steps": [
+        {
+          "id": "r1",
+          "label": "第 1 名：天狼星（大犬座 α）",
+          "image": "images/lab/lab-uni3-rank1.webp"
+        },
+        {
+          "id": "r2",
+          "label": "第 2 名：老人星（船底座 α）",
+          "image": "images/lab/lab-uni3-rank2.webp"
+        },
+        {
+          "id": "r3",
+          "label": "第 3 名：南门二（半人马座 α）",
+          "image": "images/lab/lab-uni3-rank3.webp"
+        },
+        {
+          "id": "r4",
+          "label": "第 4 名：大角星（牧夫座 α）",
+          "image": "images/lab/lab-uni3-rank4.webp"
+        }
+      ],
+      "successText": "全对啦！天狼星、老人星、南门二、大角星就是全天 21 颗一等亮星的前四强！",
+      "successAudio": "audio/lab-uni-03-st2-ok.mp3",
+      "wrongHint": "记住全天亮星前四名口诀：一天狼、二老人、三南门二、四大角！",
+      "wrongAudio": "audio/lab-uni-03-st2-wrong.mp3"
+    }
+  ]
+}
