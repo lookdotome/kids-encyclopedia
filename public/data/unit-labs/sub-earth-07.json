@@ -1,0 +1,109 @@
+{
+  "id": "sub-earth-07",
+  "subcategoryId": "sub-earth-07",
+  "title": "第 7 小单元巩固工坊：气象万千",
+  "subtitle": "完成 2 个天气小达人挑战，串联一滴小雨点的神奇诞生、分清温柔光学气象与须防备的灾害天气！",
+  "badgeName": "小小气象预报员",
+  "stages": [
+    {
+      "id": "st-rain-cycle",
+      "type": "sequence",
+      "title": "第 1 关：一滴小雨点的“百万倍成长旅行”",
+      "instruction": "把下面 4 个自然步骤按**先后顺序**依次点亮，看看大海里的水是怎么变成雨滴落回大地的！",
+      "audio": "audio/lab-earth-07-st1.mp3",
+      "steps": [
+        {
+          "id": "rc1",
+          "label": "1. 太阳晒暖海面陆地，水蒸发升上天空",
+          "image": "images/lab/lab-earth7-evaporate.webp"
+        },
+        {
+          "id": "rc2",
+          "label": "2. 水汽高空遇冷，依附尘埃凝成微小云滴成云",
+          "image": "images/lab/lab-earth7-cloud.webp"
+        },
+        {
+          "id": "rc3",
+          "label": "3. 云滴凝结并碰撞合并，体积增大约 100 万倍",
+          "image": "images/lab/lab-earth7-coalesce.webp"
+        },
+        {
+          "id": "rc4",
+          "label": "4. 气流再也托不住胖雨滴，落向大地降下雨水",
+          "image": "images/lab/lab-earth7-rain.webp"
+        }
+      ],
+      "successText": "全对啦！蒸发升空 → 遇冷凝云 → 碰并长大百万倍 → 降落成雨，你已经完全掌握降雨密码！",
+      "successAudio": "audio/lab-earth-07-st1-ok.mp3",
+      "wrongHint": "按先后顺序排：阳光蒸发 → 高空成云 → 云滴碰撞合并长大百万倍 → 气流托不住下雨！",
+      "wrongAudio": "audio/lab-earth-07-st1-wrong.mp3"
+    },
+    {
+      "id": "st-pretty-vs-severe",
+      "type": "classify",
+      "title": "第 2 关：诗意温柔气象 vs 须严防的灾害天气",
+      "instruction": "把下面 6 种天气现象分别放进「温柔诗意的天空奇观」和「需拉响预警的灾害天气」两个气象栏吧！",
+      "audio": "audio/lab-earth-07-st2.mp3",
+      "buckets": [
+        {
+          "id": "pretty",
+          "label": "温柔诗意气象奇观",
+          "hint": "彩虹霓、彩霞、清晨草叶露珠"
+        },
+        {
+          "id": "severe",
+          "label": "需防备的灾害天气",
+          "hint": "冰雹、龙卷风、寒潮与强台风"
+        }
+      ],
+      "items": [
+        {
+          "id": "rainbow",
+          "label": "外红内紫、雨后架桥的彩虹与霓",
+          "bucketId": "pretty",
+          "image": "images/lab/lab-earth7-rainbow.webp",
+          "fact": "雨后小水滴当三棱镜折射阳光，主虹外红内紫、副虹外紫内红！"
+        },
+        {
+          "id": "glow",
+          "label": "“晚霞行千里”的绚丽红橙彩霞",
+          "bucketId": "pretty",
+          "image": "images/lab/lab-earth7-glow.webp",
+          "fact": "日出日落长波红橙光穿透大气染红云朵，还能帮你预报晴雨！"
+        },
+        {
+          "id": "dew",
+          "label": "夏秋清晨凝在草叶上的晶莹露珠",
+          "bucketId": "pretty",
+          "image": "images/lab/lab-earth7-dew.webp",
+          "fact": "夜间水汽遇冷草叶凝结成露珠，帮禾苗在夜里喝饱水！"
+        },
+        {
+          "id": "hail",
+          "label": "盛夏雹云上下翻腾砸下的大冰雹",
+          "bucketId": "severe",
+          "image": "images/lab/lab-earth7-hail.webp",
+          "fact": "大冰雹会砸坏庄稼和车辆，遇到冰雹天要立刻躲进坚固室内！"
+        },
+        {
+          "id": "tornado",
+          "label": "风速超 200 米/秒的旋转龙卷风",
+          "bucketId": "severe",
+          "image": "images/lab/lab-earth7-tornado.webp",
+          "fact": "遇到龙卷风切忌开窗，要立刻躲进地下室或无窗内室护好头颈！"
+        },
+        {
+          "id": "typhoon",
+          "label": "携带狂风暴雨云墙的巨型台风",
+          "bucketId": "severe",
+          "image": "images/lab/lab-earth7-typhoon.webp",
+          "fact": "台风外围云墙狂风暴雨，就算短暂进入晴朗“台风眼”也别急着出门！"
+        }
+      ],
+      "successText": "太棒了！你既能欣赏天空的光学魔法，也牢记了灾害天气的科学防灾常识！",
+      "successAudio": "audio/lab-earth-07-st2-ok.mp3",
+      "wrongHint": "分一分：彩虹、晚霞、露珠是温柔诗意奇观；冰雹、龙卷风和台风是必须做好防护的灾害天气！",
+      "wrongAudio": "audio/lab-earth-07-st2-wrong.mp3"
+    }
+  ]
+}

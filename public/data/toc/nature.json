@@ -2273,93 +2273,124 @@
               "id": "nature-earth7-01",
               "title": "千变万化的云",
               "page": 148,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 148,
+              "articleFile": "data/articles/nature-earth7-01.json"
             },
             {
               "id": "nature-earth7-02",
               "title": "水气凝结的雾",
               "page": 149,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 149,
+              "articleFile": "data/articles/nature-earth7-02.json"
             },
             {
               "id": "nature-earth7-03",
               "title": "云滴形成的雨",
               "page": 150,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 150,
+              "articleFile": "data/articles/nature-earth7-03.json"
             },
             {
               "id": "nature-earth7-04",
               "title": "冰晶连成的雪",
               "page": 151,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 151,
+              "articleFile": "data/articles/nature-earth7-04.json"
             },
             {
               "id": "nature-earth7-05",
               "title": "雹云孕育的冰雹",
               "page": 151,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 151,
+              "articleFile": "data/articles/nature-earth7-05.json"
             },
             {
               "id": "nature-earth7-06",
               "title": "冷凝的雾凇和雨凇",
               "page": 152,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 152,
+              "articleFile": "data/articles/nature-earth7-06.json"
             },
             {
               "id": "nature-earth7-07",
               "title": "地面凝结的露水",
               "page": 153,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 153,
+              "articleFile": "data/articles/nature-earth7-07.json"
             },
             {
               "id": "nature-earth7-08",
               "title": "电荷碰撞生雷电",
               "page": 153,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 153,
+              "articleFile": "data/articles/nature-earth7-08.json"
             },
             {
               "id": "nature-earth7-09",
               "title": "色彩缤纷的虹霓",
               "page": 153,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 153,
+              "articleFile": "data/articles/nature-earth7-09.json"
             },
             {
               "id": "nature-earth7-10",
               "title": "预兆天气的霞",
               "page": 154,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 154,
+              "articleFile": "data/articles/nature-earth7-10.json"
             },
             {
               "id": "nature-earth7-11",
               "title": "空气流动而成风",
               "page": 154,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 154,
+              "articleFile": "data/articles/nature-earth7-11.json"
             },
             {
               "id": "nature-earth7-12",
               "title": "威力无比的龙卷风",
               "page": 155,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 155,
+              "articleFile": "data/articles/nature-earth7-12.json"
             },
             {
               "id": "nature-earth7-13",
               "title": "大举进犯的寒潮",
               "page": 156,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 156,
+              "articleFile": "data/articles/nature-earth7-13.json"
             },
             {
               "id": "nature-earth7-14",
               "title": "连绵不断的梅雨",
               "page": 157,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 157,
+              "articleFile": "data/articles/nature-earth7-14.json"
             },
             {
               "id": "nature-earth7-15",
               "title": "无法阻挡的台风",
               "page": 157,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 157,
+              "articleFile": "data/articles/nature-earth7-15.json"
             }
-          ]
+          ],
+          "labId": "sub-earth-07"
         },
         {
           "id": "sub-earth-08",
@@ -2369,45 +2400,60 @@
               "id": "nature-earth8-01",
               "title": "地震和地震带",
               "page": 158,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 158,
+              "articleFile": "data/articles/nature-earth8-01.json"
             },
             {
               "id": "nature-earth8-02",
               "title": "火山爆发",
               "page": 159,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 159,
+              "articleFile": "data/articles/nature-earth8-02.json"
             },
             {
               "id": "nature-earth8-03",
               "title": "巨浪海啸",
               "page": 160,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 160,
+              "articleFile": "data/articles/nature-earth8-03.json"
             },
             {
               "id": "nature-earth8-04",
               "title": "泥石流",
               "page": 161,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 160,
+              "articleFile": "data/articles/nature-earth8-04.json"
             },
             {
               "id": "nature-earth8-05",
               "title": "炎夏雷暴",
               "page": 161,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 161,
+              "articleFile": "data/articles/nature-earth8-05.json"
             },
             {
               "id": "nature-earth8-06",
               "title": "山崩滑坡",
               "page": 162,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 162,
+              "articleFile": "data/articles/nature-earth8-06.json"
             },
             {
               "id": "nature-earth8-07",
               "title": "高山雪崩",
               "page": 162,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 162,
+              "articleFile": "data/articles/nature-earth8-07.json"
             }
-          ]
+          ],
+          "labId": "sub-earth-08"
         },
         {
           "id": "sub-earth-09",
