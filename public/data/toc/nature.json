@@ -1719,75 +1719,100 @@
               "id": "nature-earth1-01",
               "title": "地球的厚被——大气圈",
               "page": 108,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 108,
+              "articleFile": "data/articles/nature-earth1-01.json"
             },
             {
               "id": "nature-earth1-02",
               "title": "生命的摇篮——水圈",
               "page": 109,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 108,
+              "articleFile": "data/articles/nature-earth1-02.json"
             },
             {
               "id": "nature-earth1-03",
               "title": "生命活动的领地——生物圈",
               "page": 109,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 109,
+              "articleFile": "data/articles/nature-earth1-03.json"
             },
             {
               "id": "nature-earth1-04",
               "title": "地球的外衣——地壳",
               "page": 110,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 110,
+              "articleFile": "data/articles/nature-earth1-04.json"
             },
             {
               "id": "nature-earth1-05",
               "title": "地球的中间层——地幔",
               "page": 111,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 111,
+              "articleFile": "data/articles/nature-earth1-05.json"
             },
             {
               "id": "nature-earth1-06",
               "title": "地球的核心——地核",
               "page": 111,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 111,
+              "articleFile": "data/articles/nature-earth1-06.json"
             },
             {
               "id": "nature-earth1-07",
               "title": "地球的骨架——岩石",
               "page": 112,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 112,
+              "articleFile": "data/articles/nature-earth1-07.json"
             },
             {
               "id": "nature-earth1-08",
               "title": "天然的地质史书——地层",
               "page": 112,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 112,
+              "articleFile": "data/articles/nature-earth1-08.json"
             },
             {
               "id": "nature-earth1-09",
               "title": "特殊的地层文字——化石",
               "page": 113,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 113,
+              "articleFile": "data/articles/nature-earth1-09.json"
             },
             {
               "id": "nature-earth1-10",
               "title": "地球的血液——岩浆",
               "page": 114,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 114,
+              "articleFile": "data/articles/nature-earth1-10.json"
             },
             {
               "id": "nature-earth1-11",
               "title": "地球的皱纹——褶皱",
               "page": 114,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 114,
+              "articleFile": "data/articles/nature-earth1-11.json"
             },
             {
               "id": "nature-earth1-12",
               "title": "岩层中的伤痕——断层",
               "page": 115,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 115,
+              "articleFile": "data/articles/nature-earth1-12.json"
             }
-          ]
+          ],
+          "labId": "sub-earth-01"
         },
         {
           "id": "sub-earth-02",

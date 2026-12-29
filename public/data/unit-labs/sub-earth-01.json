@@ -1,0 +1,109 @@
+{
+  "id": "sub-earth-01",
+  "subcategoryId": "sub-earth-01",
+  "title": "第 1 小单元巩固工坊：地球的结构",
+  "subtitle": "完成 2 个地球探秘小挑战，从大气高空一路钻探到地心铁镍核！",
+  "badgeName": "地球透视小地质家",
+  "stages": [
+    {
+      "id": "st-earth-layers",
+      "type": "sequence",
+      "title": "第 1 关：地心探险号——从外到内剥开地球！",
+      "instruction": "驾驶地心探险号从高空一路往地球最中心钻探，按**由外到内**顺序依次点亮 4 个地球大圈层吧！",
+      "audio": "audio/lab-earth-01-st1.mp3",
+      "steps": [
+        {
+          "id": "l1",
+          "label": "1. 大气圈（最外层的五层空气厚被）",
+          "image": "images/lab/lab-earth1-atmo.webp"
+        },
+        {
+          "id": "l2",
+          "label": "2. 地壳（薄如蛋壳的坚硬岩石外衣）",
+          "image": "images/lab/lab-earth1-crust.webp"
+        },
+        {
+          "id": "l3",
+          "label": "3. 地幔（占体积 83.3%、藏软流层的中间层）",
+          "image": "images/lab/lab-earth1-mantle.webp"
+        },
+        {
+          "id": "l4",
+          "label": "4. 地核（最深处比火星还大的铁镍核心）",
+          "image": "images/lab/lab-earth1-core.webp"
+        }
+      ],
+      "successText": "完美钻探成功！大气圈 → 地壳 → 地幔 → 地核，你已经摸清地球由外到内的全套结构啦！",
+      "successAudio": "audio/lab-earth-01-st1-ok.mp3",
+      "wrongHint": "记住由外往里钻：先穿过高空的大气圈 → 踩上薄薄的地壳 → 钻进厚厚的地幔 → 到达最中心的地核！",
+      "wrongAudio": "audio/lab-earth-01-st1-wrong.mp3"
+    },
+    {
+      "id": "st-surface-vs-deep",
+      "type": "classify",
+      "title": "第 2 关：地球外部圈层 vs 岩石构造与内部奥秘",
+      "instruction": "把下面 6 位地球成员分别送回「外部生命圈层（气/水/生物）」和「岩石与地下构造」两个基地！",
+      "audio": "audio/lab-earth-01-st2.mp3",
+      "buckets": [
+        {
+          "id": "outer",
+          "label": "外部生命圈层",
+          "hint": "大气圈、水圈、生物圈"
+        },
+        {
+          "id": "inner",
+          "label": "岩石与地下构造",
+          "hint": "三大岩石、化石、褶皱与断层"
+        }
+      ],
+      "items": [
+        {
+          "id": "troposphere",
+          "label": "刮风下雨的对流层",
+          "bucketId": "outer",
+          "image": "images/lab/lab-earth1-cloud.webp",
+          "fact": "对流层是大气圈最底层，风霜雨雪都在这里诞生！"
+        },
+        {
+          "id": "watercycle",
+          "label": "太阳驱动的海洋水循环",
+          "bucketId": "outer",
+          "image": "images/lab/lab-earth1-water.webp",
+          "fact": "水圈占地球表面 71%，靠水循环滋养万物！"
+        },
+        {
+          "id": "plants",
+          "label": "制造氧气的森林与海洋生命",
+          "bucketId": "outer",
+          "image": "images/lab/lab-earth1-bio.webp",
+          "fact": "生物圈历经几十亿年，植物光合作用造出了新鲜氧气！"
+        },
+        {
+          "id": "magma",
+          "label": "1300℃ 炽热地下岩浆",
+          "bucketId": "inner",
+          "image": "images/lab/lab-earth1-magma.webp",
+          "fact": "岩浆活跃在上地幔，冷却后造出玄武岩、花岗岩与矿脉！"
+        },
+        {
+          "id": "fossil",
+          "label": "地层里的三叶虫与鱼龙化石",
+          "bucketId": "inner",
+          "image": "images/lab/lab-earth1-fossil.webp",
+          "fact": "化石是地层“石头大书”上的特殊文字，记录沧海桑田！"
+        },
+        {
+          "id": "foldfault",
+          "label": "背斜储油褶皱与东非大裂谷断层",
+          "bucketId": "inner",
+          "image": "images/lab/lab-earth1-fold.webp",
+          "fact": "岩层受压弯成褶皱、撕裂错动成断层，塑造大山大湖！"
+        }
+      ],
+      "successText": "全对通关！你已经成为能一眼看穿地球内外结构的小小地质学家啦！",
+      "successAudio": "audio/lab-earth-01-st2-ok.mp3",
+      "wrongHint": "分一分哦：对流层、水循环、动植物属于外部圈层；岩浆、化石、褶皱断层属于岩石与地下构造！",
+      "wrongAudio": "audio/lab-earth-01-st2-wrong.mp3"
+    }
+  ]
+}
