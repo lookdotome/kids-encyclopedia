@@ -2051,8 +2051,8 @@ button, .pill-btn, .vol-tab, .spread-tab, .lab-chip, .lab-bucket {
 }
 
 .lab-chip-img {
-  width: 56px;
-  height: 56px;
+  width: 64px;
+  height: 64px;
   object-fit: contain;
   border-radius: 10px;
   background: #ffffff;
@@ -2084,4 +2084,19 @@ button, .pill-btn, .vol-tab, .spread-tab, .lab-chip, .lab-bucket {
   object-fit: contain;
   border-radius: 5px;
   background: #ffffff;
+}
+
+.pyramid-tier-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.pyramid-tier-img {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: #ffffff;
+  padding: 2px;
+  flex-shrink: 0;
 }

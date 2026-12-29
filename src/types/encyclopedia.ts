@@ -145,7 +145,7 @@ export interface LabSliderStage {
   max: number;
   step: number;
   defaultValue: number;
-  tiers: Array<{ label: string; ratio: number; color: string }>;
+  tiers: Array<{ label: string; ratio: number; color: string; image?: string }>;
   conclusion: string;
   conclusionAudio?: string;
 }

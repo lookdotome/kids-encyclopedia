@@ -357,7 +357,10 @@ export const UnitLabModal: React.FC<Props> = ({ open, lab, alreadyCompleted, onC
                           className="pyramid-tier"
                           style={{ width: `${widthPct}%`, background: t.color }}
                         >
-                          <span className="pyramid-tier-label">{t.label}</span>
+                          <span className="pyramid-tier-label">
+                            {t.image && <img className="pyramid-tier-img" src={`./${t.image}`} alt={t.label} />}
+                            <span>{t.label}</span>
+                          </span>
                           <strong className="pyramid-tier-val">{val} {stage.unit}</strong>
                         </div>
                       );
