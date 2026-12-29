@@ -1,0 +1,115 @@
+{
+  "id": "sub-plant-03",
+  "subcategoryId": "sub-plant-03",
+  "title": "第 3 小单元巩固工坊：绿色油库",
+  "subtitle": "完成 2 个油料植物大分类：先分清食用油与工业油，再分清田间草本与长寿木本油树！",
+  "badgeName": "绿色油库管家",
+  "stages": [
+    {
+      "id": "st-edible-or-ind",
+      "type": "classify",
+      "title": "第 1 关：香浓食用油料，还是禁止食用的工业油料？",
+      "instruction": "把下面 4 种油料植物送进「美味食用油料」和「工业专用油料（不可食用）」两个档案盒。",
+      "audio": "audio/lab-pl-03-st1.mp3",
+      "buckets": [
+        {
+          "id": "edible",
+          "label": "美味食用油料",
+          "hint": "榨出的植物油营养美味，可以放心端上餐桌"
+        },
+        {
+          "id": "industrial",
+          "label": "工业专用油料（不可食用）",
+          "hint": "有毒不可入口，专用于制漆、肥皂、防水和木材涂装"
+        }
+      ],
+      "items": [
+        {
+          "id": "rapeseed",
+          "label": "油菜（榨出护心保健菜籽油）",
+          "bucketId": "edible",
+          "image": "images/lab/lab-pl3-rapeseed.webp",
+          "fact": "菜籽油富含不饱和脂肪酸，是我国人民消费量最大的食用油之一。"
+        },
+        {
+          "id": "sesame",
+          "label": "芝麻（含油 61% 的小磨香油）",
+          "bucketId": "edible",
+          "image": "images/lab/lab-pl3-sesame.webp",
+          "fact": "芝麻种子含油量高达 61%，榨出的芝麻油香气扑鼻、富含亚油酸。"
+        },
+        {
+          "id": "tallow",
+          "label": "乌桕（种子裹白蜡的工业油树）",
+          "bucketId": "industrial",
+          "image": "images/lab/lab-pl3-tallow.webp",
+          "fact": "乌桕的桕蜡和青油有毒不可食用，用于制肥皂、蜡纸和高级喷漆。"
+        },
+        {
+          "id": "tung",
+          "label": "油桐（不透水防腐蚀的桐油树）",
+          "bucketId": "industrial",
+          "image": "images/lab/lab-pl3-tung.webp",
+          "fact": "桐油有毒不能吃，但干燥后不透水、防腐蚀，是刷木船和油纸伞的名油。"
+        }
+      ],
+      "successText": "分清啦！油菜和芝麻是美味食用油料；乌桕和油桐有毒不能吃，是宝贵的工业油料。",
+      "successAudio": "audio/lab-pl-03-st1-ok.mp3",
+      "wrongHint": "油菜和芝麻榨的油可以吃；乌桕和油桐的油都有毒，只能用来做工业涂装和日化用品。",
+      "wrongAudio": "audio/lab-pl-03-st1-wrong.mp3"
+    },
+    {
+      "id": "st-herb-or-tree",
+      "type": "classify",
+      "title": "第 2 关：田间草本油料，还是长寿木本油料树？",
+      "instruction": "把下面 4 种植物送进「田间草本油料」和「长寿木本油料树」两个档案盒。",
+      "audio": "audio/lab-pl-03-st2.mp3",
+      "buckets": [
+        {
+          "id": "herb",
+          "label": "田间草本油料",
+          "hint": "种在农田里的一年生草本农作物"
+        },
+        {
+          "id": "tree",
+          "label": "长寿木本油料树",
+          "hint": "高大长寿、长年结果的常绿木本树种"
+        }
+      ],
+      "items": [
+        {
+          "id": "soybean",
+          "label": "大豆（根长固氮根瘤菌的豆科草本）",
+          "bucketId": "herb",
+          "image": "images/lab/lab-pl3-soybean.webp",
+          "fact": "大豆是一年生豆科草本作物，蛋白质含量高达 38—40%。"
+        },
+        {
+          "id": "peanut",
+          "label": "花生（地上开花地下结果的落花生）",
+          "bucketId": "herb",
+          "image": "images/lab/lab-pl3-peanut.webp",
+          "fact": "花生是一年生草本油料，子房柄钻入黑暗泥土中结出饱满花生荚。"
+        },
+        {
+          "id": "oilpalm",
+          "label": "油棕（高达 10 米的“世界油王”乔木）",
+          "bucketId": "tree",
+          "image": "images/lab/lab-pl3-oilpalm.webp",
+          "fact": "油棕是热带常绿直立乔木，经济寿命达 20—25 年，单位产油量世界第一。"
+        },
+        {
+          "id": "camellia",
+          "label": "油茶（江南低山开白花的“东方橄榄油”）",
+          "bucketId": "tree",
+          "image": "images/lab/lab-pl3-camellia.webp",
+          "fact": "油茶是我国特有的常绿灌木或小乔木，茶油油酸含量高达 83.3%。"
+        }
+      ],
+      "successText": "满分通关！大豆和花生是田间一年生草本；油棕和油茶都是长年结果的长寿木本油树。",
+      "successAudio": "audio/lab-pl-03-st2-ok.mp3",
+      "wrongHint": "大豆和花生都是农田里的草本作物；油棕和油茶都是能长多年的木本油树。",
+      "wrongAudio": "audio/lab-pl-03-st2-wrong.mp3"
+    }
+  ]
+}

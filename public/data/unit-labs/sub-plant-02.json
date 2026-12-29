@@ -1,0 +1,147 @@
+{
+  "id": "lab-plant-02",
+  "subcategoryId": "sub-plant-02",
+  "title": "人类粮仓大丰收工坊",
+  "subtitle": "走进世界六大主粮的田野，按故乡起源和食用部位把它们准确归仓吧！",
+  "badgeName": "小小粮仓守护官",
+  "stages": [
+    {
+      "id": "st1",
+      "type": "classify",
+      "title": "第一关：寻根问祖——谁是本土起源，谁是远洋来客？",
+      "instruction": "把原产中国或亚非大陆的古老谷物，和从遥远美洲漂洋过海来到中国的主粮分别归仓吧！",
+      "audio": "audio/lab-plant-02-st1.mp3",
+      "buckets": [
+        {
+          "id": "oldworld",
+          "label": "亚非大陆古老谷物",
+          "hint": "原产中国、西亚或非洲的传统五谷与狗尾草"
+        },
+        {
+          "id": "americas",
+          "label": "来自美洲的“新大陆好粮”",
+          "hint": "16—17 世纪从美洲漂洋过海传入中国"
+        }
+      ],
+      "items": [
+        {
+          "id": "rice",
+          "label": "水稻",
+          "image": "images/lab/lab-pl2-rice.webp",
+          "bucket": "oldworld"
+        },
+        {
+          "id": "wheat",
+          "label": "小麦",
+          "image": "images/lab/lab-pl2-wheat.webp",
+          "bucket": "oldworld"
+        },
+        {
+          "id": "sorghum",
+          "label": "高粱",
+          "image": "images/lab/lab-pl2-sorghum.webp",
+          "bucket": "oldworld"
+        },
+        {
+          "id": "millet",
+          "label": "小米",
+          "image": "images/lab/lab-pl2-millet.webp",
+          "bucket": "oldworld"
+        },
+        {
+          "id": "foxtail",
+          "label": "狗尾草",
+          "image": "images/lab/lab-pl2-foxtail.webp",
+          "bucket": "oldworld"
+        },
+        {
+          "id": "corn",
+          "label": "玉米",
+          "image": "images/lab/lab-pl2-corn.webp",
+          "bucket": "americas"
+        },
+        {
+          "id": "sweetcorn",
+          "label": "花斑玉米",
+          "image": "images/lab/lab-pl2-sweetcorn.webp",
+          "bucket": "americas"
+        },
+        {
+          "id": "potato",
+          "label": "马铃薯",
+          "image": "images/lab/lab-pl2-potato.webp",
+          "bucket": "americas"
+        }
+      ]
+    },
+    {
+      "id": "st2",
+      "type": "classify",
+      "title": "第二关：地上稻麦穗 vs 地下块茎与野草亲戚",
+      "instruction": "分辨一下：哪些是我们收割地上金黄谷穗吃籽粒的禾本科主粮，哪些是吃地下块茎或还没驯化的野生亲戚？",
+      "audio": "audio/lab-plant-02-st2.mp3",
+      "buckets": [
+        {
+          "id": "grain",
+          "label": "地上结穗的禾本科谷粮",
+          "hint": "收获地上饱满谷粒或玉米粒作主食"
+        },
+        {
+          "id": "special",
+          "label": "地下块茎或野生祖先",
+          "hint": "吃地下变态茎，或是小米的野生祖先"
+        }
+      ],
+      "items": [
+        {
+          "id": "rice2",
+          "label": "水稻",
+          "image": "images/lab/lab-pl2-rice.webp",
+          "bucket": "grain"
+        },
+        {
+          "id": "wheat2",
+          "label": "小麦",
+          "image": "images/lab/lab-pl2-wheat.webp",
+          "bucket": "grain"
+        },
+        {
+          "id": "corn2",
+          "label": "玉米",
+          "image": "images/lab/lab-pl2-corn.webp",
+          "bucket": "grain"
+        },
+        {
+          "id": "sweetcorn2",
+          "label": "花斑玉米",
+          "image": "images/lab/lab-pl2-sweetcorn.webp",
+          "bucket": "grain"
+        },
+        {
+          "id": "sorghum2",
+          "label": "高粱",
+          "image": "images/lab/lab-pl2-sorghum.webp",
+          "bucket": "grain"
+        },
+        {
+          "id": "millet2",
+          "label": "小米",
+          "image": "images/lab/lab-pl2-millet.webp",
+          "bucket": "grain"
+        },
+        {
+          "id": "potato2",
+          "label": "马铃薯",
+          "image": "images/lab/lab-pl2-potato.webp",
+          "bucket": "special"
+        },
+        {
+          "id": "foxtail2",
+          "label": "狗尾草",
+          "image": "images/lab/lab-pl2-foxtail.webp",
+          "bucket": "special"
+        }
+      ]
+    }
+  ]
+}

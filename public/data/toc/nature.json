@@ -6016,7 +6016,7 @@
               "id": "nature-pl1-01",
               "title": "植物的命脉——根",
               "page": 388,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 388,
               "articleFile": "data/articles/nature-pl1-01.json"
             },
@@ -6024,7 +6024,7 @@
               "id": "nature-pl1-02",
               "title": "养料运输官——茎",
               "page": 389,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 389,
               "articleFile": "data/articles/nature-pl1-02.json"
             },
@@ -6032,7 +6032,7 @@
               "id": "nature-pl1-03",
               "title": "营养加工厂——叶",
               "page": 389,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 389,
               "articleFile": "data/articles/nature-pl1-03.json"
             },
@@ -6040,7 +6040,7 @@
               "id": "nature-pl1-04",
               "title": "成熟的标志——花",
               "page": 390,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 390,
               "articleFile": "data/articles/nature-pl1-04.json"
             },
@@ -6048,7 +6048,7 @@
               "id": "nature-pl1-05",
               "title": "植物的奉献——果实",
               "page": 391,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 391,
               "articleFile": "data/articles/nature-pl1-05.json"
             },
@@ -6056,7 +6056,7 @@
               "id": "nature-pl1-06",
               "title": "孕育的生命——种子",
               "page": 392,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 392,
               "articleFile": "data/articles/nature-pl1-06.json"
             }
@@ -6071,37 +6071,37 @@
               "id": "nature-pl2-01",
               "title": "五谷之首——水稻",
               "page": 393,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-pl2-02",
               "title": "最早的作物——小麦",
               "page": 393,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-pl2-03",
               "title": "印第安种子——玉米",
               "page": 394,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-pl2-04",
               "title": "亚洲红米——高粱",
               "page": 394,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-pl2-05",
               "title": "耐旱之粮——小米",
               "page": 394,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-pl2-06",
               "title": "地下苹果——马铃薯",
               "page": 395,
-              "status": "planned"
+              "status": "ready"
             }
           ]
         },
@@ -6113,7 +6113,7 @@
               "id": "nature-pl3-01",
               "title": "世界油王——油棕",
               "page": 396,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 396,
               "articleFile": "data/articles/nature-pl3-01.json"
             },
@@ -6121,7 +6121,7 @@
               "id": "nature-pl3-02",
               "title": "保健油料——油菜",
               "page": 396,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 396,
               "articleFile": "data/articles/nature-pl3-02.json"
             },
@@ -6129,7 +6129,7 @@
               "id": "nature-pl3-03",
               "title": "营养赛肉的大豆",
               "page": 397,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 397,
               "articleFile": "data/articles/nature-pl3-03.json"
             },
@@ -6137,7 +6137,7 @@
               "id": "nature-pl3-04",
               "title": "黑暗育子的花生",
               "page": 397,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 397,
               "articleFile": "data/articles/nature-pl3-04.json"
             },
@@ -6145,7 +6145,7 @@
               "id": "nature-pl3-05",
               "title": "香浓油润的芝麻",
               "page": 398,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 398,
               "articleFile": "data/articles/nature-pl3-05.json"
             },
@@ -6153,7 +6153,7 @@
               "id": "nature-pl3-06",
               "title": "产油最高的油茶",
               "page": 398,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 398,
               "articleFile": "data/articles/nature-pl3-06.json"
             },
@@ -6161,7 +6161,7 @@
               "id": "nature-pl3-07",
               "title": "浑身是宝的乌桕",
               "page": 398,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 398,
               "articleFile": "data/articles/nature-pl3-07.json"
             },
@@ -6169,7 +6169,7 @@
               "id": "nature-pl3-08",
               "title": "长命百岁的油桐",
               "page": 399,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 399,
               "articleFile": "data/articles/nature-pl3-08.json"
             }
@@ -6184,61 +6184,61 @@
               "id": "nature-pl4-01",
               "title": "菜中之王——菠菜",
               "page": 399,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-pl4-02",
               "title": "世界第一的蔬菜——大白菜",
               "page": 400,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-pl4-03",
               "title": "降压香菜——芹菜",
               "page": 400,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-pl4-04",
               "title": "蔬中水果——番茄",
               "page": 401,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-pl4-05",
               "title": "蔬中良药——大蒜",
               "page": 401,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-pl4-06",
               "title": "营养辣袋——辣椒",
               "page": 401,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-pl4-07",
               "title": "益寿之菜——胡萝卜",
               "page": 402,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-pl4-08",
               "title": "美容之菜——黄瓜",
               "page": 402,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-pl4-09",
               "title": "病菌杰作——茭白",
               "page": 403,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-pl4-10",
               "title": "清明野菜——荠菜",
               "page": 403,
-              "status": "planned"
+              "status": "ready"
             }
           ]
         },
@@ -6250,7 +6250,7 @@
               "id": "nature-pl5-01",
               "title": "保健饮料——茶",
               "page": 404,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 404,
               "articleFile": "data/articles/nature-pl5-01.json"
             },
@@ -6258,7 +6258,7 @@
               "id": "nature-pl5-02",
               "title": "黑色饮料——咖啡",
               "page": 404,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 404,
               "articleFile": "data/articles/nature-pl5-02.json"
             },
@@ -6266,7 +6266,7 @@
               "id": "nature-pl5-03",
               "title": "神仙饮料——可可",
               "page": 405,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 405,
               "articleFile": "data/articles/nature-pl5-03.json"
             },
@@ -6274,7 +6274,7 @@
               "id": "nature-pl5-04",
               "title": "后起之秀——啤酒花",
               "page": 405,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 405,
               "articleFile": "data/articles/nature-pl5-04.json"
             }
@@ -6361,7 +6361,7 @@
               "id": "nature-pl7-01",
               "title": "补气救脱的人参",
               "page": 411,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 411,
               "articleFile": "data/articles/nature-pl7-01.json"
             },
@@ -6369,7 +6369,7 @@
               "id": "nature-pl7-02",
               "title": "升阳固表的黄芪",
               "page": 412,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 412,
               "articleFile": "data/articles/nature-pl7-02.json"
             },
@@ -6377,7 +6377,7 @@
               "id": "nature-pl7-03",
               "title": "健脾利水的白术",
               "page": 412,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 412,
               "articleFile": "data/articles/nature-pl7-03.json"
             },
@@ -6385,7 +6385,7 @@
               "id": "nature-pl7-04",
               "title": "和中解毒的甘草",
               "page": 412,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 412,
               "articleFile": "data/articles/nature-pl7-04.json"
             },
@@ -6393,7 +6393,7 @@
               "id": "nature-pl7-05",
               "title": "养心益血的灵芝",
               "page": 413,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 413,
               "articleFile": "data/articles/nature-pl7-05.json"
             },
@@ -6401,7 +6401,7 @@
               "id": "nature-pl7-06",
               "title": "清热解毒的黄连",
               "page": 413,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 413,
               "articleFile": "data/articles/nature-pl7-06.json"
             },
@@ -6409,7 +6409,7 @@
               "id": "nature-pl7-07",
               "title": "平肝熄风的天麻",
               "page": 414,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 414,
               "articleFile": "data/articles/nature-pl7-07.json"
             },
@@ -6417,7 +6417,7 @@
               "id": "nature-pl7-08",
               "title": "滋肺补肾的冬虫夏草",
               "page": 414,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 414,
               "articleFile": "data/articles/nature-pl7-08.json"
             },
@@ -6425,7 +6425,7 @@
               "id": "nature-pl7-09",
               "title": "补肾安胎的杜仲",
               "page": 415,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 415,
               "articleFile": "data/articles/nature-pl7-09.json"
             },
@@ -6433,7 +6433,7 @@
               "id": "nature-pl7-10",
               "title": "镇痛止泻的罂粟",
               "page": 415,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 415,
               "articleFile": "data/articles/nature-pl7-10.json"
             }
@@ -6478,69 +6478,92 @@
               "id": "nature-pl9-01",
               "title": "万花之王——牡丹",
               "page": 417,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 417,
+              "articleFile": "data/articles/nature-pl9-01.json"
             },
             {
               "id": "nature-pl9-02",
               "title": "花中皇后——月季",
               "page": 417,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 417,
+              "articleFile": "data/articles/nature-pl9-02.json"
             },
             {
               "id": "nature-pl9-03",
               "title": "群花之魁——梅花",
               "page": 418,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 418,
+              "articleFile": "data/articles/nature-pl9-03.json"
             },
             {
               "id": "nature-pl9-04",
               "title": "寒秋之魂——菊花",
               "page": 418,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 418,
+              "articleFile": "data/articles/nature-pl9-04.json"
             },
             {
               "id": "nature-pl9-05",
               "title": "花中西施——杜鹃",
               "page": 418,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 418,
+              "articleFile": "data/articles/nature-pl9-05.json"
             },
             {
               "id": "nature-pl9-06",
               "title": "花中君子——兰花",
               "page": 419,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 419,
+              "articleFile": "data/articles/nature-pl9-06.json"
             },
             {
               "id": "nature-pl9-07",
               "title": "花中珍品——山茶",
               "page": 419,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 419,
+              "articleFile": "data/articles/nature-pl9-07.json"
             },
             {
               "id": "nature-pl9-08",
               "title": "水中芙蓉——荷花",
               "page": 419,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 419,
+              "articleFile": "data/articles/nature-pl9-08.json"
             },
             {
               "id": "nature-pl9-09",
               "title": "金秋娇子——桂花",
               "page": 420,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 420,
+              "articleFile": "data/articles/nature-pl9-09.json"
             },
             {
               "id": "nature-pl9-10",
               "title": "黄金花卉——君子兰",
               "page": 421,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 421,
+              "articleFile": "data/articles/nature-pl9-10.json"
             },
             {
               "id": "nature-pl9-11",
               "title": "寒冬仙女——水仙花",
               "page": 421,
-              "status": "planned"
+              "status": "planned",
+              "originalPage": 421,
+              "articleFile": "data/articles/nature-pl9-11.json"
             }
-          ]
+          ],
+          "labId": "sub-plant-09"
         },
         {
           "id": "sub-plant-10",

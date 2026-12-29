@@ -1,0 +1,147 @@
+{
+  "id": "lab-plant-04",
+  "subcategoryId": "sub-plant-04",
+  "title": "厨房百菜园识菜工坊",
+  "subtitle": "走进每天陪伴餐桌的蔬菜大家庭，按我们吃的是它的哪个植物器官来分类归筐吧！",
+  "badgeName": "小小厨房植物学家",
+  "stages": [
+    {
+      "id": "st1",
+      "type": "classify",
+      "title": "第一关：吃叶吃茎，还是吃果吃根？",
+      "instruction": "想一想这些餐桌常客，我们主要吃的是它的“叶片与叶柄/嫩茎”，还是它的“果实、肉质根或地下鳞茎”？",
+      "audio": "audio/lab-plant-04-st1.mp3",
+      "buckets": [
+        {
+          "id": "leafstem",
+          "label": "鲜嫩叶菜与嫩茎菜",
+          "hint": "吃翠绿叶片、叶球、叶柄或膨大水生嫩茎"
+        },
+        {
+          "id": "fruitroot",
+          "label": "茄果类、肉质根与鳞茎",
+          "hint": "吃饱满鲜果、橙红肉质根或地下蒜瓣鳞茎"
+        }
+      ],
+      "items": [
+        {
+          "id": "spinach",
+          "label": "菠菜",
+          "image": "images/lab/lab-pl4-spinach.webp",
+          "bucket": "leafstem"
+        },
+        {
+          "id": "cabbage",
+          "label": "大白菜",
+          "image": "images/lab/lab-pl4-cabbage.webp",
+          "bucket": "leafstem"
+        },
+        {
+          "id": "celery",
+          "label": "芹菜",
+          "image": "images/lab/lab-pl4-celery.webp",
+          "bucket": "leafstem"
+        },
+        {
+          "id": "zizania",
+          "label": "茭白",
+          "image": "images/lab/lab-pl4-zizania.webp",
+          "bucket": "leafstem"
+        },
+        {
+          "id": "tomato",
+          "label": "番茄",
+          "image": "images/lab/lab-pl4-tomato.webp",
+          "bucket": "fruitroot"
+        },
+        {
+          "id": "pepper",
+          "label": "辣椒",
+          "image": "images/lab/lab-pl4-pepper.webp",
+          "bucket": "fruitroot"
+        },
+        {
+          "id": "carrot",
+          "label": "胡萝卜",
+          "image": "images/lab/lab-pl4-carrot.webp",
+          "bucket": "fruitroot"
+        },
+        {
+          "id": "garlic",
+          "label": "大蒜",
+          "image": "images/lab/lab-pl4-garlic.webp",
+          "bucket": "fruitroot"
+        }
+      ]
+    },
+    {
+      "id": "st2",
+      "type": "classify",
+      "title": "第二关：中国本土名菜 vs 丝路远洋来客",
+      "instruction": "分辨一下：哪些是原产我国的传统当家菜，哪些是从波斯、中亚、地中海或南美洲远道而来的“国际蔬菜”？",
+      "audio": "audio/lab-plant-04-st2.mp3",
+      "buckets": [
+        {
+          "id": "china",
+          "label": "中国本土培育名菜",
+          "hint": "土生土长在中国田野与江南水乡"
+        },
+        {
+          "id": "world",
+          "label": "丝绸之路与大航海来客",
+          "hint": "源自波斯、地中海、中亚或美洲大陆"
+        }
+      ],
+      "items": [
+        {
+          "id": "cabbage2",
+          "label": "大白菜",
+          "image": "images/lab/lab-pl4-cabbage.webp",
+          "bucket": "china"
+        },
+        {
+          "id": "zizania2",
+          "label": "茭白",
+          "image": "images/lab/lab-pl4-zizania.webp",
+          "bucket": "china"
+        },
+        {
+          "id": "spinach2",
+          "label": "菠菜",
+          "image": "images/lab/lab-pl4-spinach.webp",
+          "bucket": "world"
+        },
+        {
+          "id": "celery2",
+          "label": "芹菜",
+          "image": "images/lab/lab-pl4-celery.webp",
+          "bucket": "world"
+        },
+        {
+          "id": "tomato2",
+          "label": "番茄",
+          "image": "images/lab/lab-pl4-tomato.webp",
+          "bucket": "world"
+        },
+        {
+          "id": "garlic2",
+          "label": "大蒜",
+          "image": "images/lab/lab-pl4-garlic.webp",
+          "bucket": "world"
+        },
+        {
+          "id": "pepper2",
+          "label": "辣椒",
+          "image": "images/lab/lab-pl4-pepper.webp",
+          "bucket": "world"
+        },
+        {
+          "id": "carrot2",
+          "label": "胡萝卜",
+          "image": "images/lab/lab-pl4-carrot.webp",
+          "bucket": "world"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "sub-plant-01",
+  "subcategoryId": "sub-plant-01",
+  "title": "第 1 小单元巩固工坊：植物的生命要素",
+  "subtitle": "完成 2 个植物器官大挑战：分清营养器官与繁殖器官，再识破地下“变态茎”的伪装！",
+  "badgeName": "植物小博士",
+  "stages": [
+    {
+      "id": "st-veg-or-repro",
+      "type": "classify",
+      "title": "第 1 关：营养器官，还是繁殖器官？",
+      "instruction": "把下面 4 种植物器官送进「营养器官（吸水造粮）」和「繁殖器官（开花育苗）」两个档案盒。",
+      "audio": "audio/lab-pl-01-st1.mp3",
+      "buckets": [
+        {
+          "id": "veg",
+          "label": "营养器官（吸水造粮）",
+          "hint": "负责吸收水分养料和进行光合作用"
+        },
+        {
+          "id": "repro",
+          "label": "繁殖器官（开花育苗）",
+          "hint": "负责传粉受精和孕育植物下一代"
+        }
+      ],
+      "items": [
+        {
+          "id": "root",
+          "label": "根（微型抽水机吸收水分养料）",
+          "bucketId": "veg",
+          "image": "images/lab/lab-pl1-root.webp",
+          "fact": "根系通过无数根毛从土壤吸收水分和无机盐，是植物的营养器官和命脉。"
+        },
+        {
+          "id": "leaf",
+          "label": "叶（靠阳光造淀粉的绿色工厂）",
+          "bucketId": "veg",
+          "image": "images/lab/lab-pl1-leaf.webp",
+          "fact": "叶片利用叶绿体进行光合作用，制造有机物并放出氧气，是核心营养器官。"
+        },
+        {
+          "id": "flower",
+          "label": "花（招蜂引蝶或借风传粉）",
+          "bucketId": "repro",
+          "image": "images/lab/lab-pl1-flower.webp",
+          "fact": "花是种子植物发育成熟的标志和繁殖器官，传粉后才能结出果实和种子。"
+        },
+        {
+          "id": "seed",
+          "label": "种子（藏着新生命雏形“胚”）",
+          "bucketId": "repro",
+          "image": "images/lab/lab-pl1-seed.webp",
+          "fact": "种子包裹着新植物的雏形“胚”和养料，是植物繁衍后代的繁殖器官。"
+        }
+      ],
+      "successText": "全分对了！根、茎、叶负责吃喝生长是营养器官；花、果实、种子负责传宗接代是繁殖器官。",
+      "successAudio": "audio/lab-pl-01-st1-ok.mp3",
+      "wrongHint": "想想哪两个器官负责吸水、造营养，哪两个器官负责开花传粉、孕育新生命。",
+      "wrongAudio": "audio/lab-pl-01-st1-wrong.mp3"
+    },
+    {
+      "id": "st-stem-or-fruit",
+      "type": "classify",
+      "title": "第 2 关：火眼金睛——地下变态茎，还是真正的果实？",
+      "instruction": "把下面 4 种常见植物部位送进「伪装大师：变态茎」和「植物的奉献：果实」两个档案盒。",
+      "audio": "audio/lab-pl-01-st2.mp3",
+      "buckets": [
+        {
+          "id": "stem",
+          "label": "伪装大师：变态茎",
+          "hint": "长在地下泥土里，其实是由植物的茎变形而来"
+        },
+        {
+          "id": "fruit",
+          "label": "植物的奉献：果实",
+          "hint": "由花朵发育而来，包含果皮和种子"
+        }
+      ],
+      "items": [
+        {
+          "id": "lotusroot",
+          "label": "莲藕（藏在淤泥里的根状茎）",
+          "bucketId": "stem",
+          "image": "images/lab/lab-pl1-lotusroot.webp",
+          "fact": "莲藕一节一节的，其实是荷花长在淤泥里的地下根状茎，而不是根或果实。"
+        },
+        {
+          "id": "onion",
+          "label": "洋葱（一层层肉质鳞片组成的鳞茎）",
+          "bucketId": "stem",
+          "image": "images/lab/lab-pl1-onion.webp",
+          "fact": "洋葱和大蒜一样，都是茎的变态类型——鳞茎。"
+        },
+        {
+          "id": "peach",
+          "label": "桃子（多汁果肉包着坚硬果核）",
+          "bucketId": "fruit",
+          "image": "images/lab/lab-pl1-peach.webp",
+          "fact": "桃子有清晰的外、中、内三层果皮和核仁种子，是典型的核果类果实。"
+        },
+        {
+          "id": "strawberry",
+          "label": "草莓（许多单果聚在一起的聚合果）",
+          "bucketId": "fruit",
+          "image": "images/lab/lab-pl1-strawberry.webp",
+          "fact": "草莓由一朵花里许多分离雌蕊发育而成，是典型的聚合果。"
+        }
+      ],
+      "successText": "火眼金睛！莲藕和洋葱都是变态茎；桃子和草莓才是开花结出的果实。",
+      "successAudio": "audio/lab-pl-01-st2-ok.mp3",
+      "wrongHint": "莲藕和洋葱都是长在地下的变态茎；桃子和草莓则是开花发育成的果实。",
+      "wrongAudio": "audio/lab-pl-01-st2-wrong.mp3"
+    }
+  ]
+}

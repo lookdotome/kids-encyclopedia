@@ -1,0 +1,115 @@
+{
+  "id": "sub-plant-07",
+  "subcategoryId": "sub-plant-07",
+  "title": "第 7 小单元巩固工坊：中药瑰宝",
+  "subtitle": "完成 2 个本草博物分类挑战：分清地下根茎与神奇真菌，再认清入药部位！",
+  "badgeName": "本草小掌柜",
+  "stages": [
+    {
+      "id": "st-root-or-fungi",
+      "type": "classify",
+      "title": "第 1 关：地下根茎植物，还是神奇真菌类药材？",
+      "instruction": "把下面 4 味中药瑰宝送进「地下根茎植物」和「神奇真菌类药材」两个档案盒。",
+      "audio": "audio/lab-pl-07-st1.mp3",
+      "buckets": [
+        {
+          "id": "root-stem",
+          "label": "地下根茎植物",
+          "hint": "用草本植物的肉质主根或地下根茎入药"
+        },
+        {
+          "id": "fungi",
+          "label": "神奇真菌类药材",
+          "hint": "不是绿色植物，而是大型真菌或虫菌结合体"
+        }
+      ],
+      "items": [
+        {
+          "id": "ginseng",
+          "label": "人参（纺锤形肉质主根像胖娃）",
+          "bucketId": "root-stem",
+          "image": "images/lab/lab-pl7-ginseng.webp",
+          "fact": "人参属五加科草本植物，地下纺锤形肉质主根被称为“人参娃娃”。"
+        },
+        {
+          "id": "coptis",
+          "label": "黄连（多节相连的苦味黄色根茎）",
+          "bucketId": "root-stem",
+          "image": "images/lab/lab-pl7-coptis.webp",
+          "fact": "黄连属毛茛科草本植物，黄色多节地下根茎含极苦的黄连素。"
+        },
+        {
+          "id": "lingzhi",
+          "label": "灵芝（长在腐木上带漆光的菌盖）",
+          "bucketId": "fungi",
+          "image": "images/lab/lab-pl7-lingzhi.webp",
+          "fact": "灵芝俗称“仙草”却不是草，而是寄生在栎树腐木上的大型真菌。"
+        },
+        {
+          "id": "cordyceps",
+          "label": "冬虫夏草（真菌与蝙蝠蛾幼虫结合体）",
+          "bucketId": "fungi",
+          "image": "images/lab/lab-pl7-cordyceps.webp",
+          "fact": "冬虫夏草实为“冬虫夏菌”，是高原真菌寄生在蝙蝠蛾幼虫体内的结合体。"
+        }
+      ],
+      "successText": "全分对了！人参和黄连是植物根茎；灵芝和冬虫夏草都不是植物，而是奇妙的真菌类药材。",
+      "successAudio": "audio/lab-pl-07-st1-ok.mp3",
+      "wrongHint": "人参和黄连都是长绿叶的草本植物；灵芝和冬虫夏草都属于真菌家族。",
+      "wrongAudio": "audio/lab-pl-07-st1-wrong.mp3"
+    },
+    {
+      "id": "st-part-used",
+      "type": "classify",
+      "title": "第 2 关：辨识入药部位——用地下根茎，还是用树皮或果壳？",
+      "instruction": "把下面 4 味中药送进「用地下根或块茎入药」和「用树皮或果壳入药」两个档案盒。",
+      "audio": "audio/lab-pl-07-st2.mp3",
+      "buckets": [
+        {
+          "id": "underground",
+          "label": "用地下根或块茎入药",
+          "hint": "采收埋在地下的甘甜主根或肥厚肉质块茎"
+        },
+        {
+          "id": "bark-pod",
+          "label": "用树皮或果壳入药",
+          "hint": "采收拉白丝的树皮，或国家严控药用的果壳"
+        }
+      ],
+      "items": [
+        {
+          "id": "licorice",
+          "label": "甘草（红棕色甘甜主根与根状茎）",
+          "bucketId": "underground",
+          "image": "images/lab/lab-pl7-licorice.webp",
+          "fact": "甘草用粗壮的红棕色主根和根状茎入药，味甜且能调和诸药。"
+        },
+        {
+          "id": "tianma",
+          "label": "天麻（靠蜜环菌长大的黄白块茎）",
+          "bucketId": "underground",
+          "image": "images/lab/lab-pl7-tianma.webp",
+          "fact": "天麻无根无叶，入药部位是地下长圆形、带环纹的肉质块茎。"
+        },
+        {
+          "id": "duzhong",
+          "label": "杜仲（折断能拉出银白胶丝的树皮）",
+          "bucketId": "bark-pod",
+          "image": "images/lab/lab-pl7-duzhong.webp",
+          "fact": "中医以杜仲树皮入药，折断后会拉出富有弹性的白色杜仲胶丝。"
+        },
+        {
+          "id": "poppy",
+          "label": "罂粟（国家严格禁种的球形果壳）",
+          "bucketId": "bark-pod",
+          "image": "images/lab/lab-pl7-poppy.webp",
+          "fact": "罂粟仅在国家严格管控下以果壳药用，个人私种哪怕一株均属违法。"
+        }
+      ],
+      "successText": "太棒了！甘草和天麻用地下根或块茎入药；杜仲用树皮，罂粟果壳则是严格管控的药材。",
+      "successAudio": "audio/lab-pl-07-st2-ok.mp3",
+      "wrongHint": "甘草和天麻入药都在地下；杜仲用能拉白丝的树皮，罂粟用球形蒴果壳。",
+      "wrongAudio": "audio/lab-pl-07-st2-wrong.mp3"
+    }
+  ]
+}

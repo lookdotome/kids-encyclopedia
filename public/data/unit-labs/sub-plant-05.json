@@ -1,0 +1,115 @@
+{
+  "id": "sub-plant-05",
+  "subcategoryId": "sub-plant-05",
+  "title": "第 5 小单元巩固工坊：四大饮料植物",
+  "subtitle": "完成 2 个饮料植物大闯关：先认清它们的故乡，再分清泡出香味靠的是叶花还是种子！",
+  "badgeName": "植物饮品达人",
+  "stages": [
+    {
+      "id": "st-origin",
+      "type": "classify",
+      "title": "第 1 关：找找四大饮料植物的故乡",
+      "instruction": "把下面 4 种饮料植物送进「来自中国与非洲高原」和「来自南美雨林与欧洲酿酒」两个档案盒。",
+      "audio": "audio/lab-pl-05-st1.mp3",
+      "buckets": [
+        {
+          "id": "asia-africa",
+          "label": "来自中国与非洲高原",
+          "hint": "原产中国或非洲埃塞俄比亚"
+        },
+        {
+          "id": "americas-eu",
+          "label": "来自南美雨林与欧洲酿酒",
+          "hint": "起源南美亚马孙雨林，或在现代欧洲酿酒中成名"
+        }
+      ],
+      "items": [
+        {
+          "id": "tea",
+          "label": "茶（中国几千年栽培的国饮）",
+          "bucketId": "asia-africa",
+          "image": "images/lab/lab-pl5-tea.webp",
+          "fact": "中国是世界上最早种茶、制茶、饮茶的国家，陆羽写下第一部《茶经》。"
+        },
+        {
+          "id": "coffee",
+          "label": "咖啡（来自埃塞俄比亚咖法高原）",
+          "bucketId": "asia-africa",
+          "image": "images/lab/lab-pl5-coffee.webp",
+          "fact": "“咖啡”这个名字就来自非洲埃塞俄比亚的“咖法”地名。"
+        },
+        {
+          "id": "cocoa",
+          "label": "可可（南美亚马孙雨林的“神粮树”）",
+          "bucketId": "americas-eu",
+          "image": "images/lab/lab-pl5-cocoa.webp",
+          "fact": "可可的老家在南美洲亚马孙河流域热带雨林，16 世纪前甚至被当货币用。"
+        },
+        {
+          "id": "hops",
+          "label": "啤酒花（现代啤酒酿造的后起之秀）",
+          "bucketId": "americas-eu",
+          "image": "images/lab/lab-pl5-hops.webp",
+          "fact": "蛇麻花加入酿酒工艺后，才酿出了清澈透明、清香微苦的现代啤酒。"
+        }
+      ],
+      "successText": "太棒了！茶来自中国、咖啡来自非洲高原；可可来自南美雨林、啤酒花是酿酒界的后起之秀。",
+      "successAudio": "audio/lab-pl-05-st1-ok.mp3",
+      "wrongHint": "茶起源中国，咖啡起源非洲埃塞俄比亚；可可起源南美亚马孙，啤酒花用于酿造现代啤酒。",
+      "wrongAudio": "audio/lab-pl-05-st1-wrong.mp3"
+    },
+    {
+      "id": "st-part-used",
+      "type": "classify",
+      "title": "第 2 关：用嫩叶和球果花序，还是用果实里的种子？",
+      "instruction": "把下面 4 种植物送进「用嫩叶或球果花序」和「用果实里的种子」两个档案盒。",
+      "audio": "audio/lab-pl-05-st2.mp3",
+      "buckets": [
+        {
+          "id": "leaf-flower",
+          "label": "用嫩叶或球果花序",
+          "hint": "采摘枝头嫩叶或带香脂腺的雌花球果"
+        },
+        {
+          "id": "seed",
+          "label": "用果实里的种子",
+          "hint": "取果实里的种仁发酵、烘焙、研磨"
+        }
+      ],
+      "items": [
+        {
+          "id": "tea2",
+          "label": "茶（采摘带白毫的翠绿嫩芽叶）",
+          "bucketId": "leaf-flower",
+          "image": "images/lab/lab-pl5-tea.webp",
+          "fact": "茶叶用的是茶树枝头带着细腻“白毫”的嫩叶，经杀青发酵等工艺制成。"
+        },
+        {
+          "id": "hops2",
+          "label": "啤酒花（用布满香脂腺的雌花球果）",
+          "bucketId": "leaf-flower",
+          "image": "images/lab/lab-pl5-hops.webp",
+          "fact": "啤酒花酿酒靠的是雌花球果上布满的黄色粉状香脂腺。"
+        },
+        {
+          "id": "coffee2",
+          "label": "咖啡（用红果里的两粒咖啡豆种子）",
+          "bucketId": "seed",
+          "image": "images/lab/lab-pl5-coffee.webp",
+          "fact": "樱桃般的咖啡果里藏着两粒种子，晒干焙炒磨粉后就是咖啡粉。"
+        },
+        {
+          "id": "cocoa2",
+          "label": "可可（用大果里的可可豆种仁）",
+          "bucketId": "seed",
+          "image": "images/lab/lab-pl5-cocoa.webp",
+          "fact": "可可种子发酵烘干后提取可可脂和可可粉，做成各种香浓巧克力。"
+        }
+      ],
+      "successText": "全答对了！茶用嫩叶、啤酒花用雌花球果；咖啡和可可都用的是果实里的种子。",
+      "successAudio": "audio/lab-pl-05-st2-ok.mp3",
+      "wrongHint": "想想哪两种是用叶子或花序，哪两种是用“豆子”（种子）烘焙研磨的。",
+      "wrongAudio": "audio/lab-pl-05-st2-wrong.mp3"
+    }
+  ]
+}
