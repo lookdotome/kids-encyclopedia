@@ -113,3 +113,5 @@
   - `type: "classify"`（点选分类归位）：含 `buckets[{ id, label, hint, color }]`、`items[{ id, label, bucketId, correctText, wrongHint }]`、`successText`、`successAudio`
   - `type: "order"`（链条/层级排序）：含 `directionLabel`、`correctOrder: string[]`、`items[{ id, label }]`、`wrongText`、`wrongAudio`、`successText`、`successAudio`
 - 所有语音统一由 `scripts/gen_audio.py` 用免费 `edge-tts` 生成到 `public/audio/lab-{subId}-*.mp3`。
+
+- **巩固卡片配图规范（全书统一标配）**：`classify` 的 `items[]` 与 `sequence` 的 `steps[]` 均支持并标配 `image` 字段（如 `"images/lab/tree.webp"`），统一使用 `256×256` 纯白底 DK 科普小图，同类生物跨关卡复用同一文件，不用 emoji 凑数。
