@@ -3852,75 +3852,100 @@
               "id": "nature-geo6-01",
               "title": "最大的高原——巴西高原",
               "page": 251,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 251,
+              "articleFile": "data/articles/nature-geo6-01.json"
             },
             {
               "id": "nature-geo6-02",
               "title": "世界屋脊——青藏高原",
               "page": 251,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 251,
+              "articleFile": "data/articles/nature-geo6-02.json"
             },
             {
               "id": "nature-geo6-03",
               "title": "辽阔的天然牧场——内蒙古高原",
               "page": 252,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 252,
+              "articleFile": "data/articles/nature-geo6-03.json"
             },
             {
               "id": "nature-geo6-04",
               "title": "大风吹来的黄地毯——黄土高原",
               "page": 252,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 252,
+              "articleFile": "data/articles/nature-geo6-04.json"
             },
             {
               "id": "nature-geo6-05",
               "title": "世界最大的平原——亚马孙平原",
               "page": 253,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 253,
+              "articleFile": "data/articles/nature-geo6-05.json"
             },
             {
               "id": "nature-geo6-06",
               "title": "东半球最大的平原——东欧平原",
               "page": 253,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 253,
+              "articleFile": "data/articles/nature-geo6-06.json"
             },
             {
               "id": "nature-geo6-07",
               "title": "极端寒冷的平原——西西伯利亚平原",
               "page": 253,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 253,
+              "articleFile": "data/articles/nature-geo6-07.json"
             },
             {
               "id": "nature-geo6-08",
               "title": "水乡泽国——长江中下游平原",
               "page": 254,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 254,
+              "articleFile": "data/articles/nature-geo6-08.json"
             },
             {
               "id": "nature-geo6-09",
               "title": "南美洲的粮仓——潘帕斯草原",
               "page": 254,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 254,
+              "articleFile": "data/articles/nature-geo6-09.json"
             },
             {
               "id": "nature-geo6-10",
               "title": "冰雪世界——南极冰原",
               "page": 254,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 254,
+              "articleFile": "data/articles/nature-geo6-10.json"
             },
             {
               "id": "nature-geo6-11",
               "title": "世界最大的荒漠——撒哈拉沙漠",
               "page": 255,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 255,
+              "articleFile": "data/articles/nature-geo6-11.json"
             },
             {
               "id": "nature-geo6-12",
               "title": "中国最大的沙漠——塔克拉玛干沙漠",
               "page": 255,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 255,
+              "articleFile": "data/articles/nature-geo6-12.json"
             }
-          ]
+          ],
+          "labId": "sub-geo-06"
         },
         {
           "id": "sub-geo-07",

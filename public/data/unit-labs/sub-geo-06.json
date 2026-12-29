@@ -1,0 +1,109 @@
+{
+  "id": "sub-geo-06",
+  "subcategoryId": "sub-geo-06",
+  "title": "第 6 小单元巩固工坊：广阔无垠的原野",
+  "subtitle": "完成 2 个原野探险挑战：先按平均高度给高原排排队，再分清高原、平原和沙漠！",
+  "badgeName": "原野考察小队长",
+  "stages": [
+    {
+      "id": "st-plateau-height-order",
+      "type": "sequence",
+      "title": "第 1 关：高原比高度！（从平均高度最高到较低）",
+      "instruction": "按照原书《世界十大高原》，把下面 4 座高原按**平均高度从高到低**依次点亮吧！",
+      "audio": "audio/lab-geo-06-st1.mp3",
+      "steps": [
+        {
+          "id": "p1",
+          "label": "1. 青藏高原（平均高度 4500 米）",
+          "image": "images/lab/lab-geo6-tibet.webp"
+        },
+        {
+          "id": "p2",
+          "label": "2. 帕米尔高原（平均高度 4000 米）",
+          "image": "images/lab/lab-geo6-pamir.webp"
+        },
+        {
+          "id": "p3",
+          "label": "3. 南极冰雪高原（平均高度 2500 米）",
+          "image": "images/lab/lab-geo6-antarctic.webp"
+        },
+        {
+          "id": "p4",
+          "label": "4. 云贵高原（平均高度 2000 米）",
+          "image": "images/lab/lab-geo6-yungui.webp"
+        }
+      ],
+      "successText": "排对了！青藏高原 4500 米，帕米尔高原 4000 米，南极冰雪高原 2500 米，云贵高原 2000 米。",
+      "successAudio": "audio/lab-geo-06-st1-ok.mp3",
+      "wrongHint": "按原书附表：青藏高原 4500 米，帕米尔高原 4000 米，南极冰雪高原 2500 米，云贵高原 2000 米。",
+      "wrongAudio": "audio/lab-geo-06-st1-wrong.mp3"
+    },
+    {
+      "id": "st-plain-plateau-desert",
+      "type": "classify",
+      "title": "第 2 关：高原和平原，还是沙漠？",
+      "instruction": "把下面 6 片原野送进「高高的高原」和「低平的平原或沙漠」两个档案盒。沙漠和平原都比高原低平，放进第二盒。",
+      "audio": "audio/lab-geo-06-st2.mp3",
+      "buckets": [
+        {
+          "id": "plateau",
+          "label": "高高的高原",
+          "hint": "海拔较高、顶面比较开阔的高原"
+        },
+        {
+          "id": "lowland",
+          "label": "平原或沙漠",
+          "hint": "低平的平原，以及干旱的沙漠"
+        }
+      ],
+      "items": [
+        {
+          "id": "brazil",
+          "label": "巴西高原（桌状高地）",
+          "bucketId": "plateau",
+          "image": "images/lab/lab-geo6-brazil.webp",
+          "fact": "除南极冰雪大高原外，巴西高原是世界上最大的高原。"
+        },
+        {
+          "id": "loess",
+          "label": "黄土高原（大风吹来的黄地毯）",
+          "bucketId": "plateau",
+          "image": "images/lab/lab-geo6-loess.webp",
+          "fact": "黄土一般厚 100 米以上，是西北风带来的礼物。"
+        },
+        {
+          "id": "inner",
+          "label": "内蒙古高原（天然牧场）",
+          "bucketId": "plateau",
+          "image": "images/lab/lab-geo6-inner.webp",
+          "fact": "海拔 1000 到 1500 米，东部是肥美的内蒙古草原。"
+        },
+        {
+          "id": "amazon",
+          "label": "亚马孙平原（世界最大的平原）",
+          "bucketId": "lowland",
+          "image": "images/lab/lab-geo6-amazon.webp",
+          "fact": "面积达 560 万平方公里，大部分海拔 150 米左右。"
+        },
+        {
+          "id": "yangtze",
+          "label": "长江中下游平原（水乡泽国）",
+          "bucketId": "lowland",
+          "image": "images/lab/lab-geo6-yangtze.webp",
+          "fact": "河网纵横，盛产稻米鱼虾，号称鱼米之乡。"
+        },
+        {
+          "id": "sahara",
+          "label": "撒哈拉沙漠（世界最大的荒漠）",
+          "bucketId": "lowland",
+          "image": "images/lab/lab-geo6-sahara.webp",
+          "fact": "面积共达 860 万平方公里，阿拉伯语里是大荒漠的意思。"
+        }
+      ],
+      "successText": "分对了！巴西高原、黄土高原和内蒙古高原是高原；亚马孙平原、长江中下游平原和撒哈拉沙漠放进低平的那一盒。",
+      "successAudio": "audio/lab-geo-06-st2-ok.mp3",
+      "wrongHint": "高原是巴西高原、黄土高原和内蒙古高原；亚马孙平原、长江中下游平原和撒哈拉沙漠不是高原。",
+      "wrongAudio": "audio/lab-geo-06-st2-wrong.mp3"
+    }
+  ]
+}
