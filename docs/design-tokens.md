@@ -134,3 +134,20 @@
 - `.pill-btn.warm`、`hero-gold-btn` 等所有原偏黄按钮统一改为**清爽亮蓝渐变（`linear-gradient(135deg, #0a84ff, #0066d6)` 白字）或浅天蓝胶囊（`#e6f2ff` 底 + `#0066d6` 字）**；
 - `VolumeView.tsx` 内联 `#9c6306` 改为 `#0066d6`；
 - 全站零土黄/米黄/芥末黄残留。
+
+## 10. 精装书本对开视觉与 3D 翻书动效规范（iPad 横屏主体验）
+保持纯白干净纸面（零米黄/屎黄），把词条双栏正式做成「展开的精装 DK 大百科」：
+
+- **书本外框与叠页厚度（`≥ 1024px`）**：
+  - 书封底托：外层 `padding: 6px 8px 8px`，深蓝精装书壳 `background: linear-gradient(135deg, #1E3A8A, #2662DD)`，`border-radius: 22px`，阴影 `0 18px 42px rgba(14, 36, 75, 0.24)`；
+  - 左右叠页边：双页外侧用 2 层极细冷白投影模拟书页厚度（`box-shadow: -4px 0 0 #E6EFFA, -8px 0 0 #D6E4F4` 左侧，右侧镜像）；
+  - **纯白双页（`#FFFFFF`）+ 中缝书脊阴影**：
+    - 左页右侧边缘加向内柔和渐变阴影：`linear-gradient(90deg, transparent 92%, rgba(19, 41, 68, 0.08) 98%, rgba(19, 41, 68, 0.16) 100%)`；
+    - 右页左侧边缘镜像：`linear-gradient(270deg, transparent 92%, rgba(19, 41, 68, 0.07) 98%, rgba(19, 41, 68, 0.14) 100%)`；
+    - 左右页脚外角印极简浅蓝灰页码（如 `P.1`）+ 章节眉标。
+- **翻书动画（点「下一页 / 上一页」触发）**：
+  - 外层开启 `perspective: 2200px`；
+  - 翻向「下一页」：克隆/覆盖一个以**中缝为旋转轴（`transform-origin: left center`）**的翻页层，在 `420ms cubic-bezier(0.32, 0.72, 0.22, 1)` 内执行 `rotateY(0deg) → rotateY(-180deg)`，同时叠加随角度变化的柔和书页反光与阴影（`backface-visibility: hidden`），翻转中点平滑切换新页内容；
+  - 翻向「上一页」：以左页中缝为轴（`transform-origin: right center`），执行 `rotateY(0deg) → rotateY(180deg)`；
+  - 防连点保护：翻页动画进行中（`420ms`）锁住连续点击，结束后立刻恢复；同时遵循 `prefers-reduced-motion` 自动降级为淡入切页。
+- **手机端（`< 768px`）**：单栏阅读不做左右对开书脊，翻页改用轻量 `260ms` 水平滑入动效，保证流畅与空间利用率。
