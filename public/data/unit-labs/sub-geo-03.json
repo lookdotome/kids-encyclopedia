@@ -1,0 +1,109 @@
+{
+  "id": "sub-geo-03",
+  "subcategoryId": "sub-geo-03",
+  "title": "第 3 小单元巩固工坊：星罗棋布的岛",
+  "subtitle": "完成 2 个海岛半岛探险家挑战：先按“面积从最大半岛到迷你蛇岛”排排座，再分清“四面环海的海岛”和“三面环海的半岛”！",
+  "badgeName": "星岛航海大船长",
+  "stages": [
+    {
+      "id": "st-island-area-order",
+      "type": "sequence",
+      "title": "第 1 关：名岛半岛身材排排座！（从最大到最小）",
+      "instruction": "把下面 4 个大名鼎鼎的半岛与海岛，按照**陆地面积从最大到最小**的顺序依次点亮吧！",
+      "audio": "audio/lab-geo-03-st1.mp3",
+      "steps": [
+        {
+          "id": "ar1",
+          "label": "1. 阿拉伯半岛（322 万平方公里）：世界第一大半岛",
+          "image": "images/lab/lab-geo3-arabia.webp"
+        },
+        {
+          "id": "ar2",
+          "label": "2. 格陵兰岛（217.6 万平方公里）：世界第一大岛，比台湾大 60 倍",
+          "image": "images/lab/lab-geo3-greenland.webp"
+        },
+        {
+          "id": "ar3",
+          "label": "3. 台湾岛（3.58 万平方公里）：中国第一大岛，蝴蝶王国",
+          "image": "images/lab/lab-geo3-taiwan.webp"
+        },
+        {
+          "id": "ar4",
+          "label": "4. 蛇岛·礁腊岛（不到 1 平方公里）：住着上万条蛇岛蝮的迷你岛",
+          "image": "images/lab/lab-geo3-snake.webp"
+        }
+      ],
+      "successText": "太稳了！阿拉伯半岛（322 万）→ 格陵兰岛（217.6 万）→ 台湾岛（3.58 万）→ 礁腊蛇岛（不到 1 平方公里），大小悬殊超三百万倍全记牢！",
+      "successAudio": "audio/lab-geo-03-st1-ok.mp3",
+      "wrongHint": "记住面积顺序：阿拉伯半岛（322 万）→ 格陵兰岛（217.6 万）→ 台湾岛（3.58 万）→ 礁腊蛇岛（不到 1 平方公里）！",
+      "wrongAudio": "audio/lab-geo-03-st1-wrong.mp3"
+    },
+    {
+      "id": "st-island-vs-peninsula",
+      "type": "classify",
+      "title": "第 2 关：四面环海的海岛 vs 三面环海的半岛大分类！",
+      "instruction": "把下面 6 个地理明星，准确送进「四面环海·海岛」和「三面环海·半岛」两座探险港口！",
+      "audio": "audio/lab-geo-03-st2.mp3",
+      "buckets": [
+        {
+          "id": "island",
+          "label": "四面环海·海岛",
+          "hint": "四周全部被海水包围、与大陆隔海相望的陆地"
+        },
+        {
+          "id": "peninsula",
+          "label": "三面环海·半岛",
+          "hint": "一面连着大陆、三面伸进大海的陆地"
+        }
+      ],
+      "items": [
+        {
+          "id": "hainan",
+          "label": "海南岛（中国第二大岛，20 万亩椰林热带宝库）",
+          "bucketId": "island",
+          "image": "images/lab/lab-geo3-hainan.webp",
+          "fact": "北隔琼州海峡与雷州半岛相望，四面环海！"
+        },
+        {
+          "id": "iceland",
+          "label": "冰岛（大西洋北部冰与火的世界，200 多眼温泉）",
+          "bucketId": "island",
+          "image": "images/lab/lab-geo3-iceland.webp",
+          "fact": "地热清洁能源丰富，首都雷克雅未克是“无烟城市”！"
+        },
+        {
+          "id": "galapagos",
+          "label": "科隆群岛（赤道巨型象龟与达尔文进化博物馆）",
+          "bucketId": "island",
+          "image": "images/lab/lab-geo3-galapagos.webp",
+          "fact": "距南美大陆 1000 公里的火山群岛，秘鲁寒流带来赤道企鹅！"
+        },
+        {
+          "id": "somali",
+          "label": "索马里半岛（“非洲之角”与“红海的门闩”）",
+          "bucketId": "peninsula",
+          "image": "images/lab/lab-geo3-somali.webp",
+          "fact": "从非洲大陆向东北突出的犀牛角大半岛，盛产乳香没药！"
+        },
+        {
+          "id": "florida",
+          "label": "佛罗里达半岛（美国柑桔王国与“航天城”）",
+          "bucketId": "peninsula",
+          "image": "images/lab/lab-geo3-florida.webp",
+          "fact": "从北美大陆东南伸出的巨掌半岛，东岸卡纳维拉尔角火箭腾飞！"
+        },
+        {
+          "id": "kamchatka",
+          "label": "堪察加半岛（俄罗斯最大半岛，28 座活火山与冰川）",
+          "bucketId": "peninsula",
+          "image": "images/lab/lab-geo3-kamchatka.webp",
+          "fact": "从亚洲东北部伸出的冰火半岛，温泉雪堆旁开着紫罗兰！"
+        }
+      ],
+      "successText": "满分通关！海岛和半岛你一眼就能分得清清楚楚，恭喜荣获“星岛航海大船长”勋章！",
+      "successAudio": "audio/lab-geo-03-st2-ok.mp3",
+      "wrongHint": "看一看它们是不是四面环海：海南岛、冰岛、科隆群岛是海岛；索马里、佛罗里达、堪察加是一面连着大陆的半岛！",
+      "wrongAudio": "audio/lab-geo-03-st2-wrong.mp3"
+    }
+  ]
+}
