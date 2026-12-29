@@ -13,6 +13,8 @@ interface Props {
   onNavigateEntry: (entry: TocEntry) => void;
   onBackToVolume: () => void;
   onOpenTocDrawer: () => void;
+  unitLabId?: string;
+  onOpenUnitLab?: (subcatId: string) => void;
   onQuizSolved: (articleId: string) => void;
 }
 
@@ -24,6 +26,8 @@ export const ArticleView: React.FC<Props> = ({
   nextEntry,
   onNavigateEntry,
   onBackToVolume,
+  unitLabId,
+  onOpenUnitLab,
   onOpenTocDrawer,
   onQuizSolved
 }) => {
@@ -220,6 +224,10 @@ export const ArticleView: React.FC<Props> = ({
             {nextEntry ? (
               <button className="pill-btn primary" onClick={() => onNavigateEntry(nextEntry)}>
                 下一篇：{nextEntry.title} →
+              </button>
+            ) : unitLabId && onOpenUnitLab ? (
+              <button className="pill-btn primary" onClick={() => onOpenUnitLab(unitLabId)}>
+                本单元读完啦 · 进入巩固互动 →
               </button>
             ) : (
               <button className="pill-btn warm" onClick={onBackToVolume}>回到目录选下一章</button>

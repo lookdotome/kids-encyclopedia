@@ -100,3 +100,64 @@ export interface ArticleData {
   quiz?: QuizQuestion[];
   relatedIds?: string[];
 }
+
+export interface LabClassifyStage {
+  id: string;
+  type: 'classify';
+  title: string;
+  instruction: string;
+  audio?: string;
+  buckets: Array<{ id: string; label: string; hint?: string }>;
+  items: Array<{
+    id: string;
+    label: string;
+    bucketId: string;
+    fact: string;
+  }>;
+  successText: string;
+  successAudio?: string;
+  wrongHint: string;
+  wrongAudio?: string;
+}
+
+export interface LabSequenceStage {
+  id: string;
+  type: 'sequence';
+  title: string;
+  instruction: string;
+  audio?: string;
+  steps: Array<{ id: string; label: string; note?: string }>;
+  successText: string;
+  successAudio?: string;
+  wrongHint: string;
+  wrongAudio?: string;
+}
+
+export interface LabSliderStage {
+  id: string;
+  type: 'slider';
+  title: string;
+  instruction: string;
+  audio?: string;
+  unit: string;
+  min: number;
+  max: number;
+  step: number;
+  defaultValue: number;
+  tiers: Array<{ label: string; ratio: number; color: string }>;
+  conclusion: string;
+  conclusionAudio?: string;
+}
+
+export type UnitLabStage = LabClassifyStage | LabSequenceStage | LabSliderStage;
+
+export interface UnitLabData {
+  id: string;
+  subcategoryId: string;
+  title: string;
+  subtitle: string;
+  badgeName: string;
+  stages: UnitLabStage[];
+  victoryText: string;
+  victoryAudio?: string;
+}

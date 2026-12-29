@@ -1,22 +1,25 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { ArticleData, TocEntry, VolumeMeta, VolumeToc, VolumesManifest } from './types/encyclopedia';
+import { ArticleData, TocEntry, UnitLabData, VolumeMeta, VolumeToc, VolumesManifest } from './types/encyclopedia';
 import { HomeView } from './views/HomeView';
 import { VolumeView } from './views/VolumeView';
 import { ArticleView } from './views/ArticleView';
+import { UnitLabView } from './views/UnitLabView';
 import { TocDrawer } from './components/TocDrawer';
-import { loadProgress, markArticleRead, markQuizSolved, ProgressState } from './utils/storage';
+import { loadProgress, markArticleRead, markLabCompleted, markQuizSolved, ProgressState } from './utils/storage';
 import { stopAudio } from './utils/audio';
 
 type Route =
   | { kind: 'home' }
   | { kind: 'volume'; volume: VolumeMeta; categoryId?: string }
-  | { kind: 'article'; volume: VolumeMeta; entry: TocEntry };
+  | { kind: 'article'; volume: VolumeMeta; entry: TocEntry }
+  | { kind: 'lab'; volume: VolumeMeta; subcatId: string };
 
 export const App: React.FC = () => {
   const [volumes, setVolumes] = useState<VolumeMeta[]>([]);
   const [route, setRoute] = useState<Route>({ kind: 'home' });
   const [toc, setToc] = useState<VolumeToc | null>(null);
   const [article, setArticle] = useState<ArticleData | null>(null);
+  const [unitLab, setUnitLab] = useState<UnitLabData | null>(null);
   const [loading, setLoading] = useState(false);
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [largeFont, setLargeFont] = useState(false);
@@ -77,6 +80,20 @@ export const App: React.FC = () => {
       const data: ArticleData = await res.json();
       setArticle(data);
       setProgress(markArticleRead(entry.id));
+    } finally {
+      setLoading(false);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  };
+
+  const openUnitLab = async (vol: VolumeMeta, subcatId: string) => {
+    stopAudio();
+    setLoading(true);
+    setRoute({ kind: 'lab', volume: vol, subcatId });
+    try {
+      const res = await fetch(`./data/unit-labs/${subcatId}.json`);
+      const data: UnitLabData = await res.json();
+      setUnitLab(data);
     } finally {
       setLoading(false);
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -145,7 +162,9 @@ export const App: React.FC = () => {
           toc={toc}
           initialCategoryId={route.categoryId}
           readIds={progress.readIds}
+          completedLabIds={progress.completedLabIds}
           onOpenEntry={(e) => openEntry(route.volume, e)}
+          onOpenUnitLab={(subId) => openUnitLab(route.volume, subId)}
           onOpenTocDrawer={() => setDrawerOpen(true)}
         />
       ) : route.kind === 'article' && article ? (
@@ -158,7 +177,17 @@ export const App: React.FC = () => {
           onNavigateEntry={(e) => openEntry(route.volume, e)}
           onBackToVolume={() => openVolume(route.volume)}
           onOpenTocDrawer={() => setDrawerOpen(true)}
+          unitLabId={route.entry.id === 'nature-env-11' ? 'sub-env-01' : undefined}
+          onOpenUnitLab={(subId) => openUnitLab(route.volume, subId)}
           onQuizSolved={(id) => setProgress(markQuizSolved(id))}
+        />
+      ) : route.kind === 'lab' && unitLab ? (
+        <UnitLabView
+          volumeTitle={route.volume.title}
+          lab={unitLab}
+          alreadyCompleted={progress.completedLabIds.includes(unitLab.id)}
+          onComplete={(id) => setProgress(markLabCompleted(id))}
+          onBackToVolume={() => openVolume(route.volume)}
         />
       ) : null}
 

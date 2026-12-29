@@ -6,6 +6,8 @@ interface Props {
   initialCategoryId?: string;
   readIds: string[];
   onOpenEntry: (entry: TocEntry) => void;
+  completedLabIds: string[];
+  onOpenUnitLab: (subcatId: string) => void;
   onOpenTocDrawer: () => void;
 }
 
@@ -13,7 +15,9 @@ export const VolumeView: React.FC<Props> = ({
   toc,
   initialCategoryId,
   readIds,
+  completedLabIds,
   onOpenEntry,
+  onOpenUnitLab,
   onOpenTocDrawer
 }) => {
   const [selectedCatId, setSelectedCatId] = useState<string>(initialCategoryId || toc.categories[0]?.id || '');
@@ -199,6 +203,24 @@ export const VolumeView: React.FC<Props> = ({
                     <div className="entries-grid">
                       {list.map((entry) => renderEntryCard(entry))}
                     </div>
+                    {sub.id === 'sub-env-01' && (
+                      <button className="unit-lab-banner" onClick={() => onOpenUnitLab(sub.id)}>
+                        <div>
+                          <div style={{ fontSize: 12, fontWeight: 800, color: '#9c6306', marginBottom: 4 }}>
+                            {completedLabIds.includes(sub.id) ? '✓ 已通关 · 获得「生态平衡小卫士」徽章' : '本小单元巩固互动 · 3 关小挑战'}
+                          </div>
+                          <div style={{ fontSize: 17, fontWeight: 900 }}>
+                            进入《生命与自然环境》互动巩固工坊
+                          </div>
+                          <div style={{ fontSize: 13.5, color: 'var(--ink-soft)', marginTop: 2 }}>
+                            生态角色归位 · 拼接草原食物链 · 生物能量金字塔滑块实验
+                          </div>
+                        </div>
+                        <span className="pill-btn primary">
+                          {completedLabIds.includes(sub.id) ? '再玩一次 →' : '开始巩固 →'}
+                        </span>
+                      </button>
+                    )}
                   </section>
                 );
               })}
