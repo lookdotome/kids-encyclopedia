@@ -1,0 +1,115 @@
+{
+  "id": "sub-ani-01",
+  "subcategoryId": "sub-ani-01",
+  "title": "第 1 小单元巩固工坊：动物的身体",
+  "subtitle": "完成 2 个动物身体挑战：先分清恒温动物和变温动物，再分清奇妙感官和特化嘴肢！",
+  "badgeName": "动物身体小侦探",
+  "stages": [
+    {
+      "id": "st-warm-or-cold",
+      "type": "classify",
+      "title": "第 1 关：恒温动物，还是变温动物？",
+      "instruction": "把下面 4 种动物送进「恒温动物」和「变温动物」两个档案盒。",
+      "audio": "audio/lab-ani-01-st1.mp3",
+      "buckets": [
+        {
+          "id": "warm",
+          "label": "恒温动物（温血）",
+          "hint": "鸟类和哺乳动物，体温能保持相对稳定"
+        },
+        {
+          "id": "cold",
+          "label": "变温动物（冷血）",
+          "hint": "体温会随环境变化，常靠晒太阳或冬眠过冬"
+        }
+      ],
+      "items": [
+        {
+          "id": "penguin",
+          "label": "企鹅（厚羽毛和脂肪）",
+          "bucketId": "warm",
+          "image": "images/lab/lab-ani1-penguin.webp",
+          "fact": "企鹅是鸟类，靠浓密羽毛和厚脂肪在严寒南极保持恒定体温。"
+        },
+        {
+          "id": "dog",
+          "label": "狗（夏天伸舌喘气）",
+          "bucketId": "warm",
+          "image": "images/lab/lab-ani1-dog.webp",
+          "fact": "狗是哺乳动物，夏天会伸长舌头喘气帮助散热保持恒温。"
+        },
+        {
+          "id": "snake",
+          "label": "蛇（清晨 25℃、中午 40℃）",
+          "bucketId": "cold",
+          "image": "images/lab/lab-ani1-snake.webp",
+          "fact": "蛇是爬行动物，体温会随着外界气温明显升高或降低。"
+        },
+        {
+          "id": "frog",
+          "label": "青蛙（冬天钻泥冬眠）",
+          "bucketId": "cold",
+          "image": "images/lab/lab-ani1-frog.webp",
+          "fact": "青蛙是两栖动物，到了冬天不吃不喝进行冬眠以躲避严寒。"
+        }
+      ],
+      "successText": "分对了！企鹅和狗是恒温动物；蛇和青蛙是体温随环境变化的变温动物。",
+      "successAudio": "audio/lab-ani-01-st1-ok.mp3",
+      "wrongHint": "记住：鸟类（企鹅）和哺乳动物（狗）是恒温动物；爬行动物（蛇）和两栖动物（青蛙）是变温动物。",
+      "wrongAudio": "audio/lab-ani-01-st1-wrong.mp3"
+    },
+    {
+      "id": "st-sense-or-limb",
+      "type": "classify",
+      "title": "第 2 关：奇妙的感官，还是特化的嘴和爪？",
+      "instruction": "把下面 4 个动物绝活送进「奇妙的感官」和「特化的嘴与爪」两个档案盒。",
+      "audio": "audio/lab-ani-01-st2.mp3",
+      "buckets": [
+        {
+          "id": "sense",
+          "label": "奇妙的感官",
+          "hint": "靠特别构造的眼睛或耳朵来搜寻和探路"
+        },
+        {
+          "id": "limb",
+          "label": "特化的嘴与爪",
+          "hint": "嘴巴或爪子为了吸蜜、挖土而演化出特殊形状"
+        }
+      ],
+      "items": [
+        {
+          "id": "eagle",
+          "label": "鹰（千米高空千里眼）",
+          "bucketId": "sense",
+          "image": "images/lab/lab-ani1-eagle.webp",
+          "fact": "鹰眼同时拥有宽视野搜索区和高分辨率观察区，从千米高空也能看清地面猎物。"
+        },
+        {
+          "id": "bat",
+          "label": "蝙蝠（超声波活雷达）",
+          "bucketId": "sense",
+          "image": "images/lab/lab-ani1-bat.webp",
+          "fact": "蝙蝠在夜晚靠发出超声波并用耳朵接收回声来“看”清昆虫。"
+        },
+        {
+          "id": "butterfly",
+          "label": "蝴蝶（发条状虹吸口器）",
+          "bucketId": "limb",
+          "image": "images/lab/lab-ani1-butterfly.webp",
+          "fact": "蝴蝶的嘴是一根中空的虹吸管，平时盘成发条状，采蜜时展开。"
+        },
+        {
+          "id": "pangolin",
+          "label": "穿山甲（锄头状挖土爪）",
+          "bucketId": "limb",
+          "image": "images/lab/lab-ani1-pangolin.webp",
+          "fact": "穿山甲的爪向后弯曲，像一把结实的锄头，非常善于挖掘。"
+        }
+      ],
+      "successText": "分对了！鹰眼和蝙蝠的超声波听觉属于奇妙感官；蝴蝶的虹吸口器和穿山甲的挖土爪属于特化的嘴与爪。",
+      "successAudio": "audio/lab-ani-01-st2-ok.mp3",
+      "wrongHint": "鹰的视力和蝙蝠的听觉属于奇妙感官；蝴蝶的口器和穿山甲的爪子属于特化的嘴与爪。",
+      "wrongAudio": "audio/lab-ani-01-st2-wrong.mp3"
+    }
+  ]
+}

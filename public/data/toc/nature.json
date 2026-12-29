@@ -4400,57 +4400,76 @@
               "id": "nature-ani1-01",
               "title": "动物的构成",
               "page": 287,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 287,
+              "articleFile": "data/articles/nature-ani1-01.json"
             },
             {
               "id": "nature-ani1-02",
               "title": "动物的体温",
               "page": 288,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 288,
+              "articleFile": "data/articles/nature-ani1-02.json"
             },
             {
               "id": "nature-ani1-03",
               "title": "动物的血液",
               "page": 289,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 289,
+              "articleFile": "data/articles/nature-ani1-03.json"
             },
             {
               "id": "nature-ani1-04",
               "title": "动物的眼睛",
               "page": 289,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 289,
+              "articleFile": "data/articles/nature-ani1-04.json"
             },
             {
               "id": "nature-ani1-05",
               "title": "动物的耳朵",
               "page": 290,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 290,
+              "articleFile": "data/articles/nature-ani1-05.json"
             },
             {
               "id": "nature-ani1-06",
               "title": "动物的鼻子",
               "page": 291,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 291,
+              "articleFile": "data/articles/nature-ani1-06.json"
             },
             {
               "id": "nature-ani1-07",
               "title": "动物的嘴",
               "page": 291,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 291,
+              "articleFile": "data/articles/nature-ani1-07.json"
             },
             {
               "id": "nature-ani1-08",
               "title": "动物的四肢",
               "page": 292,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 292,
+              "articleFile": "data/articles/nature-ani1-08.json"
             },
             {
               "id": "nature-ani1-09",
               "title": "动物的爪",
               "page": 293,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 293,
+              "articleFile": "data/articles/nature-ani1-09.json"
             }
-          ]
+          ],
+          "labId": "sub-ani-01"
         },
         {
           "id": "sub-ani-02",
@@ -4526,75 +4545,100 @@
               "id": "nature-ani3-01",
               "title": "古生代一霸——三叶虫",
               "page": 299,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 299,
+              "articleFile": "data/articles/nature-ani3-01.json"
             },
             {
               "id": "nature-ani3-02",
               "title": "三叶虫近亲——鲎",
               "page": 300,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 300,
+              "articleFile": "data/articles/nature-ani3-02.json"
             },
             {
               "id": "nature-ani3-03",
               "title": "鱼类的祖先——文昌鱼",
               "page": 300,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 300,
+              "articleFile": "data/articles/nature-ani3-03.json"
             },
             {
               "id": "nature-ani3-04",
               "title": "古脊椎动物——甲胄鱼",
               "page": 301,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 301,
+              "articleFile": "data/articles/nature-ani3-04.json"
             },
             {
               "id": "nature-ani3-05",
               "title": "原始活潜艇——鹦鹉螺",
               "page": 301,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 301,
+              "articleFile": "data/articles/nature-ani3-05.json"
             },
             {
               "id": "nature-ani3-06",
               "title": "仅存的古蜥——喙头蜥",
               "page": 302,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 302,
+              "articleFile": "data/articles/nature-ani3-06.json"
             },
             {
               "id": "nature-ani3-07",
               "title": "中生代巨“龙”——恐龙",
               "page": 302,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 302,
+              "articleFile": "data/articles/nature-ani3-07.json"
             },
             {
               "id": "nature-ani3-08",
               "title": "现代总鳍鱼——矛尾鱼",
               "page": 303,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 303,
+              "articleFile": "data/articles/nature-ani3-08.json"
             },
             {
               "id": "nature-ani3-09",
               "title": "鸟类的祖先——始祖鸟",
               "page": 303,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 303,
+              "articleFile": "data/articles/nature-ani3-09.json"
             },
             {
               "id": "nature-ani3-10",
               "title": "古代长毛象——猛犸象",
               "page": 304,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 304,
+              "articleFile": "data/articles/nature-ani3-10.json"
             },
             {
               "id": "nature-ani3-11",
               "title": "卵生的哺乳动物——鸭嘴兽",
               "page": 304,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 304,
+              "articleFile": "data/articles/nature-ani3-11.json"
             },
             {
               "id": "nature-ani3-12",
               "title": "古老的胎生兽——袋鼠",
               "page": 305,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 305,
+              "articleFile": "data/articles/nature-ani3-12.json"
             }
-          ]
+          ],
+          "labId": "sub-ani-03"
         },
         {
           "id": "sub-ani-04",

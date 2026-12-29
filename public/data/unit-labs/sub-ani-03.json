@@ -1,0 +1,129 @@
+{
+  "id": "sub-ani-03",
+  "subcategoryId": "sub-ani-03",
+  "title": "第 3 小单元巩固工坊：原始古老的动物",
+  "subtitle": "完成 2 个远古动物挑战：先分清已经灭绝的化石明星和活到今天的活化石，再分清海洋古生物和陆地奇兽！",
+  "badgeName": "远古动物小侦探",
+  "stages": [
+    {
+      "id": "st-extinct-or-living",
+      "type": "classify",
+      "title": "第 1 关：已灭绝化石明星，还是现存“活化石”？",
+      "instruction": "把下面 6 种古老动物送进「已灭绝的古生物」和「活到今天的活化石」两个档案盒。",
+      "audio": "audio/lab-ani-03-st1.mp3",
+      "buckets": [
+        {
+          "id": "extinct",
+          "label": "已灭绝的古生物",
+          "hint": "三叶虫、恐龙、猛犸象等化石明星"
+        },
+        {
+          "id": "living",
+          "label": "活到今天的活化石",
+          "hint": "鲎、鹦鹉螺、矛尾鱼等现存古老动物"
+        }
+      ],
+      "items": [
+        {
+          "id": "trilobite",
+          "label": "三叶虫（古生代一霸）",
+          "bucketId": "extinct",
+          "image": "images/lab/lab-ani3-trilobite.webp",
+          "fact": "三叶虫称霸古生代海洋，到二叠纪末全部灭绝。"
+        },
+        {
+          "id": "dinosaur",
+          "label": "大型恐龙（中生代巨龙）",
+          "bucketId": "extinct",
+          "image": "images/lab/lab-ani3-dinosaur.webp",
+          "fact": "非鸟恐龙在中生代称霸地球，约 6600 万年前灭绝。"
+        },
+        {
+          "id": "mammoth",
+          "label": "猛犸象（冰川长毛象）",
+          "bucketId": "extinct",
+          "image": "images/lab/lab-ani3-mammoth.webp",
+          "fact": "披毛猛犸象曾生活在欧亚与北美冻原，如今只留下冻土遗骸与化石。"
+        },
+        {
+          "id": "horseshoe",
+          "label": "鲎（蓝血三叶虫近亲）",
+          "bucketId": "living",
+          "image": "images/lab/lab-ani3-horseshoe.webp",
+          "fact": "鲎流着蓝色血液，模样数亿年几乎没变，今天仍生活在浅海。"
+        },
+        {
+          "id": "nautilus",
+          "label": "鹦鹉螺（深海活潜艇）",
+          "bucketId": "living",
+          "image": "images/lab/lab-ani3-nautilus.webp",
+          "fact": "鹦鹉螺靠 30 多个气室在热带深海沉浮，是现存最古老的头足类。"
+        },
+        {
+          "id": "coelacanth",
+          "label": "矛尾鱼（现代总鳍鱼）",
+          "bucketId": "living",
+          "image": "images/lab/lab-ani3-coelacanth.webp",
+          "fact": "人们曾以为矛尾鱼早已灭绝，1938 年在南非海域重新发现了它。"
+        }
+      ],
+      "successText": "分对了！三叶虫、大型恐龙和猛犸象早已灭绝；鲎、鹦鹉螺和矛尾鱼都是活到今天的珍贵“活化石”。",
+      "successAudio": "audio/lab-ani-03-st1-ok.mp3",
+      "wrongHint": "想想哪些只能从化石里见到（三叶虫、大型恐龙、猛犸象），哪些今天还在海里游（鲎、鹦鹉螺、矛尾鱼）。",
+      "wrongAudio": "audio/lab-ani-03-st1-wrong.mp3"
+    },
+    {
+      "id": "st-land-or-sky-water",
+      "type": "classify",
+      "title": "第 2 关：水中原始生物，还是陆空古老奇兽？",
+      "instruction": "把下面 4 种古老动物送进「水中原始生物」和「陆地与天空奇兽」两个档案盒。",
+      "audio": "audio/lab-ani-03-st2.mp3",
+      "buckets": [
+        {
+          "id": "water",
+          "label": "水中原始生物",
+          "hint": "文昌鱼、甲胄鱼这样生活在水里的原始物种"
+        },
+        {
+          "id": "land_air",
+          "label": "陆地与天空奇兽",
+          "hint": "始祖鸟、鸭嘴兽、袋鼠等陆空奇兽"
+        }
+      ],
+      "items": [
+        {
+          "id": "lancelet",
+          "label": "文昌鱼（浅海钻沙小扁担）",
+          "bucketId": "water",
+          "image": "images/lab/lab-ani3-lancelet.webp",
+          "fact": "文昌鱼生活在江河汇合的浅海沙底，半透明似小扁担。"
+        },
+        {
+          "id": "ostracoderm",
+          "label": "甲胄鱼（无颌骨甲古鱼）",
+          "bucketId": "water",
+          "image": "images/lab/lab-ani3-ostracoderm.webp",
+          "fact": "甲胄鱼身披坚硬骨质甲胄，在远古水域底栖吮吸觅食。"
+        },
+        {
+          "id": "archaeopteryx",
+          "label": "始祖鸟（长牙带爪的古鸟）",
+          "bucketId": "land_air",
+          "image": "images/lab/lab-ani3-archaeopteryx.webp",
+          "fact": "始祖鸟长着羽毛和翅膀，嘴里却有牙齿，见证了爬行类向鸟类的演化。"
+        },
+        {
+          "id": "platypus",
+          "label": "鸭嘴兽（下蛋的哺乳动物）",
+          "bucketId": "land_air",
+          "image": "images/lab/lab-ani3-platypus.webp",
+          "fact": "鸭嘴兽既下蛋又哺乳，生活在澳大利亚的河岸洞穴中。"
+        }
+      ],
+      "successText": "太棒了！文昌鱼和甲胄鱼是水中原始生物；始祖鸟和鸭嘴兽是陆空奇特的古老动物代表。",
+      "successAudio": "audio/lab-ani-03-st2-ok.mp3",
+      "wrongHint": "文昌鱼和甲胄鱼生活在水里；始祖鸟和鸭嘴兽属于陆空奇兽。",
+      "wrongAudio": "audio/lab-ani-03-st2-wrong.mp3"
+    }
+  ]
+}
