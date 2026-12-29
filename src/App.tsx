@@ -22,6 +22,7 @@ export const App: React.FC = () => {
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [labModalOpen, setLabModalOpen] = useState(false);
   const [unitLab, setUnitLab] = useState<UnitLabData | null>(null);
+  const [availableLabIds, setAvailableLabIds] = useState<Record<string, boolean>>({ "sub-env-01": true });
   const [largeFont, setLargeFont] = useState(false);
   const [progress, setProgress] = useState<ProgressState>(() => loadProgress());
 
@@ -102,6 +103,13 @@ export const App: React.FC = () => {
     : -1;
   const currentCatTitle = currentIdx >= 0 ? readyEntries[currentIdx].catTitle : '百科词条';
   const currentSubId = currentIdx >= 0 ? readyEntries[currentIdx].subId : undefined;
+
+  useEffect(() => {
+    if (!currentSubId || availableLabIds[currentSubId] !== undefined) return;
+    fetch(`./data/unit-labs/${currentSubId}.json`, { method: 'HEAD' })
+      .then((r) => setAvailableLabIds((prev) => ({ ...prev, [currentSubId]: r.ok })))
+      .catch(() => setAvailableLabIds((prev) => ({ ...prev, [currentSubId]: false })));
+  }, [currentSubId]);
   const prevEntry = currentIdx > 0 ? readyEntries[currentIdx - 1].entry : null;
   const nextEntry = currentIdx >= 0 && currentIdx < readyEntries.length - 1 ? readyEntries[currentIdx + 1].entry : null;
 
@@ -172,8 +180,8 @@ export const App: React.FC = () => {
           totalReady={readyEntries.length}
           prevEntry={prevEntry}
           nextEntry={nextEntry}
-          unitLabId={currentSubId === 'sub-env-01' ? 'sub-env-01' : undefined}
-          labCompleted={progress.completedLabIds.includes('sub-env-01')}
+          unitLabId={currentSubId && availableLabIds[currentSubId] ? currentSubId : undefined}
+          labCompleted={!!(currentSubId && progress.completedLabIds.includes(currentSubId))}
           onNavigateEntry={(e) => openEntry(route.volume, e)}
           onBackToVolume={() => openVolume(route.volume)}
           onOpenTocDrawer={() => setDrawerOpen(true)}

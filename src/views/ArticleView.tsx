@@ -3,6 +3,7 @@ import { ArticleData, TocEntry } from '../types/encyclopedia';
 import { VectorIllustration } from '../components/VectorIllustration';
 import { AnnotatedFigure } from '../components/AnnotatedFigure';
 import { audioPlayer, AudioTrack, stopAudio } from '../utils/audio';
+import { playPageRustle } from '../utils/pageSound';
 
 interface Props {
   volumeTitle: string;
@@ -19,6 +20,13 @@ interface Props {
   onOpenTocDrawer: () => void;
   onOpenUnitLab?: (subcatId: string) => void;
   onQuizSolved: (articleId: string) => void;
+}
+
+interface FlipState {
+  dir: 'next' | 'prev';
+  targetEntry: TocEntry;
+  targetArticle: ArticleData;
+  targetIndex: number;
 }
 
 export const ArticleView: React.FC<Props> = ({
@@ -47,14 +55,28 @@ export const ArticleView: React.FC<Props> = ({
   );
   const [quizOpen, setQuizOpen] = useState(false);
   const [picked, setPicked] = useState<Record<number, number>>({});
-  const [flipDir, setFlipDir] = useState<'next' | 'prev' | null>(null);
+  const [flip, setFlip] = useState<FlipState | null>(null);
+  const [prefetched, setPrefetched] = useState<Record<string, ArticleData>>({});
   const touchStartX = useRef<number | null>(null);
   const flipTimerRef = useRef<number | null>(null);
 
-  const factsList = useMemo(() => {
-    if (!article.didYouKnow) return [];
-    return Array.isArray(article.didYouKnow) ? article.didYouKnow : [article.didYouKnow];
-  }, [article.didYouKnow]);
+  // Pre-fetch adjacent articles so 3D dual-face realistic page flip starts on frame 1 with 0 delay!
+  useEffect(() => {
+    let alive = true;
+    const toFetch = [prevEntry, nextEntry].filter((e): e is TocEntry => !!(e && e.articleFile));
+    toFetch.forEach((e) => {
+      if (prefetched[e.id] || !e.articleFile) return;
+      fetch(`./${e.articleFile}`)
+        .then((r) => r.json())
+        .then((d: ArticleData) => {
+          if (alive) setPrefetched((prev) => ({ ...prev, [e.id]: d }));
+        })
+        .catch(() => {});
+    });
+    return () => {
+      alive = false;
+    };
+  }, [article.id, prevEntry?.id, nextEntry?.id]);
 
   useEffect(() => {
     setPicked({});
@@ -79,16 +101,26 @@ export const ArticleView: React.FC<Props> = ({
     };
   }, [quizOpen]);
 
-  const triggerTurnPage = (dir: 'next' | 'prev', target: TocEntry | null) => {
-    if (!target || flipDir) return;
+  const triggerTurnPage = async (dir: 'next' | 'prev', target: TocEntry | null) => {
+    if (!target || !target.articleFile || flip) return;
     stopAudio();
-    setFlipDir(dir);
-    window.setTimeout(() => {
-      onNavigateEntry(target);
-    }, 210);
+    let targetArt = prefetched[target.id];
+    if (!targetArt) {
+      try {
+        const res = await fetch(`./${target.articleFile}`);
+        targetArt = await res.json();
+      } catch {
+        onNavigateEntry(target);
+        return;
+      }
+    }
+    const targetIdx = dir === 'next' ? entryIndex + 1 : entryIndex - 1;
+    playPageRustle();
+    setFlip({ dir, targetEntry: target, targetArticle: targetArt, targetIndex: targetIdx });
     flipTimerRef.current = window.setTimeout(() => {
-      setFlipDir(null);
-    }, 450);
+      onNavigateEntry(target);
+      setFlip(null);
+    }, 620);
   };
 
   const handleTouchStart = (e: React.TouchEvent) => {
@@ -142,201 +174,268 @@ export const ArticleView: React.FC<Props> = ({
     audioPlayer.playQueue(fullQueue, 0);
   };
 
-  const hasUpdates = !!(article.scienceUpdates && article.scienceUpdates.length > 0);
+  // Reusable Left Page renderer (used for static left page AND realistic 3D flip faces!)
+  const renderLeftPage = (art: ArticleData, idx: number, interactive: boolean) => {
+    const hasUpd = !!(art.scienceUpdates && art.scienceUpdates.length > 0);
+    const fList = !art.didYouKnow ? [] : Array.isArray(art.didYouKnow) ? art.didYouKnow : [art.didYouKnow];
+    const hasQz = !!(art.quiz && art.quiz.length > 0);
+    const activeTab = interactive ? infoTab : (hasUpd ? 'update' : 'facts');
+    const leftPg = idx >= 0 ? idx * 2 + 1 : 1;
+
+    return (
+      <>
+        <div className="spread-figure-card">
+          {art.heroImage ? (
+            <AnnotatedFigure image={art.heroImage} />
+          ) : art.illustration && art.illustration.startsWith('nature-env-') ? (
+            <AnnotatedFigure
+              image={{
+                src: `images/${art.volumeId}/${art.illustration}.webp`,
+                alt: `${art.title} 科普插图`
+              }}
+            />
+          ) : art.illustration ? (
+            <VectorIllustration name={art.illustration} />
+          ) : null}
+        </div>
+
+        {(hasUpd || fList.length > 0) && (
+          <div className="spread-info-card">
+            <div className="spread-tabs">
+              {hasUpd && (
+                <button
+                  className={`spread-tab ${activeTab === 'update' ? 'active' : ''}`}
+                  onClick={() => interactive && setInfoTab('update')}
+                >
+                  科学新发现
+                </button>
+              )}
+              {fList.length > 0 && (
+                <button
+                  className={`spread-tab ${activeTab === 'facts' ? 'active' : ''}`}
+                  onClick={() => interactive && setInfoTab('facts')}
+                >
+                  趣味小档案
+                </button>
+              )}
+            </div>
+
+            <div className="spread-info-body">
+              {activeTab === 'update' && hasUpd ? (
+                art.scienceUpdates!.map((item, uIdx) => {
+                  const uid = `update-${uIdx}`;
+                  const isCurrent = interactive && audioState.activeId === uid;
+                  return (
+                    <div key={uIdx} style={{ marginBottom: uIdx < art.scienceUpdates!.length - 1 ? 10 : 0 }}>
+                      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8, marginBottom: 6 }}>
+                        <strong style={{ fontSize: 13.5, color: '#1a6fd4' }}>
+                          {item.topic}{item.year ? `（${item.year}）` : ''}
+                        </strong>
+                        {item.audio && (
+                          <button
+                            className={`mini-audio-btn ${isCurrent ? 'playing' : ''}`}
+                            onClick={() => interactive && playOne(uid, item.topic, item.audio)}
+                          >
+                            {isCurrent ? (audioState.paused ? '继续' : '暂停') : '朗读'}
+                          </button>
+                        )}
+                      </div>
+                      <div className="compact-compare">
+                        <div><span className="cc-tag old">90年代</span> {item.era90s}</div>
+                        <div><span className="cc-tag now">新共识</span> {item.today}</div>
+                      </div>
+                    </div>
+                  );
+                })
+              ) : (
+                <ul className="compact-facts">
+                  {fList.map((f, i) => <li key={i}>{f}</li>)}
+                </ul>
+              )}
+            </div>
+          </div>
+        )}
+
+        <div className="spread-action-row">
+          {hasQz && (
+            <button className="pill-btn warm" style={{ flex: 1 }} onClick={() => interactive && setQuizOpen(true)}>
+              小百科问答
+            </button>
+          )}
+          {unitLabId && onOpenUnitLab && (
+            <button className="pill-btn primary" style={{ flex: 1 }} onClick={() => interactive && onOpenUnitLab(unitLabId)}>
+              {labCompleted ? '✓ 单元巩固' : '单元巩固互动'}
+            </button>
+          )}
+        </div>
+
+        <footer className="book-mirror-footer book-mirror-left">
+          <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+            <button
+              className="pill-btn"
+              disabled={!prevEntry || !!flip}
+              style={{ opacity: (interactive ? prevEntry : idx > 0) ? 1 : 0.4 }}
+              onClick={() => interactive && triggerTurnPage('prev', prevEntry)}
+            >
+              ← 上一页
+            </button>
+            <span className="book-page-num">P.{leftPg}</span>
+          </div>
+          <button className="pill-btn" onClick={() => interactive && onOpenTocDrawer()}>目录</button>
+        </footer>
+      </>
+    );
+  };
+
+  // Reusable Right Page renderer (used for static right page AND realistic 3D flip faces!)
+  const renderRightPage = (art: ArticleData, idx: number, interactive: boolean) => {
+    const rightPg = idx >= 0 ? idx * 2 + 2 : 2;
+    const hasNext = interactive ? !!nextEntry : idx < totalReady - 1;
+
+    return (
+      <>
+        <div className="spread-right-head">
+          <div style={{ minWidth: 0 }}>
+            <div className="spread-crumb">
+              <span>{volumeTitle} › {categoryTitle}</span>
+              {art.tags && art.tags.slice(0, 3).map((t) => (
+                <span key={t} className="badge badge-done">{t}</span>
+              ))}
+            </div>
+            <h1 className="spread-title">{art.title}</h1>
+          </div>
+          <div style={{ display: 'flex', gap: 6, flexShrink: 0, flexWrap: 'wrap' }}>
+            <button
+              className={`pill-btn ${interactive && audioState.activeId ? 'terra' : 'primary'}`}
+              onClick={() => interactive && handlePlayAll()}
+            >
+              {interactive && audioState.activeId ? (audioState.paused ? '继续' : '暂停') : '整篇连播'}
+            </button>
+            {interactive && audioState.activeId && (
+              <button className="pill-btn" onClick={() => stopAudio()}>停止</button>
+            )}
+          </div>
+        </div>
+
+        <div className="spread-prose">
+          {art.sections.map((sec) => {
+            const isCurrent = interactive && audioState.activeId === sec.id;
+            return (
+              <div key={sec.id} className={`spread-sec ${isCurrent ? 'reading' : ''}`}>
+                <div className="spread-sec-head">
+                  <h2>{sec.heading}</h2>
+                  <button
+                    className={`mini-audio-btn ${isCurrent ? 'playing' : ''}`}
+                    onClick={() => interactive && playOne(sec.id, sec.heading, sec.audio)}
+                  >
+                    {isCurrent ? (audioState.paused ? '继续' : '暂停') : '朗读'}
+                  </button>
+                </div>
+                {sec.paragraphs.map((p, pIdx) => (
+                  <p key={pIdx}>{p}</p>
+                ))}
+              </div>
+            );
+          })}
+        </div>
+
+        <footer className="book-mirror-footer book-mirror-right">
+          <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+            <button className="pill-btn" onClick={() => interactive && onBackToVolume()}>本卷</button>
+            <span className="book-page-num">{idx >= 0 ? `第 ${idx + 1} / ${totalReady} 篇` : ''}</span>
+          </div>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+            <span className="book-page-num">P.{rightPg}</span>
+            {hasNext ? (
+              <button
+                className="pill-btn primary"
+                disabled={!!flip}
+                onClick={() => interactive && triggerTurnPage('next', nextEntry)}
+              >
+                下一页 →
+              </button>
+            ) : unitLabId && onOpenUnitLab ? (
+              <button className="pill-btn primary" onClick={() => interactive && onOpenUnitLab(unitLabId)}>
+                单元巩固 →
+              </button>
+            ) : (
+              <button className="pill-btn warm" onClick={() => interactive && onBackToVolume()}>返回目录</button>
+            )}
+          </div>
+        </footer>
+      </>
+    );
+  };
+
+  // Determine which articles sit on the underlying static left/right pages during a 3D physical flip!
+  const underLeftArt = flip?.dir === 'prev' ? flip.targetArticle : article;
+  const underLeftIdx = flip?.dir === 'prev' ? flip.targetIndex : entryIndex;
+  const underRightArt = flip?.dir === 'next' ? flip.targetArticle : article;
+  const underRightIdx = flip?.dir === 'next' ? flip.targetIndex : entryIndex;
   const hasQuiz = !!(article.quiz && article.quiz.length > 0);
-  const leftPageNum = entryIndex >= 0 ? entryIndex * 2 + 1 : 1;
-  const rightPageNum = entryIndex >= 0 ? entryIndex * 2 + 2 : 2;
 
   return (
     <>
-      {/* 精装对开实体书舞台（纯白净纸 + 书脊柔影 + 叠层书页边 + 3D 翻页动画） */}
       <div
-        className={`book-cover ${flipDir ? `turning-${flipDir}` : ''}`}
+        className={`book-cover ${flip ? `turning-${flip.dir}` : ''}`}
         onTouchStart={handleTouchStart}
         onTouchEnd={handleTouchEnd}
       >
         <div className="book-spread">
-          {/* 左页：纯白底 DK 科普主图 + 科学新发现/趣味小档案 + 互动入口 + 左页码 */}
+          {/* 底层左页 */}
           <aside className="book-page book-page-left">
-            <div className="spread-figure-card">
-              {article.heroImage ? (
-                <AnnotatedFigure image={article.heroImage} />
-              ) : article.illustration && article.illustration.startsWith('nature-env-') ? (
-                <AnnotatedFigure
-                  image={{
-                    src: `images/${article.volumeId}/${article.illustration}.webp`,
-                    alt: `${article.title} 科普插图`
-                  }}
-                />
-              ) : article.illustration ? (
-                <VectorIllustration name={article.illustration} />
-              ) : null}
-            </div>
-
-            {(hasUpdates || factsList.length > 0) && (
-              <div className="spread-info-card">
-                <div className="spread-tabs">
-                  {hasUpdates && (
-                    <button
-                      className={`spread-tab ${infoTab === 'update' ? 'active' : ''}`}
-                      onClick={() => setInfoTab('update')}
-                    >
-                      科学新发现
-                    </button>
-                  )}
-                  {factsList.length > 0 && (
-                    <button
-                      className={`spread-tab ${infoTab === 'facts' ? 'active' : ''}`}
-                      onClick={() => setInfoTab('facts')}
-                    >
-                      趣味小档案
-                    </button>
-                  )}
-                </div>
-
-                <div className="spread-info-body">
-                  {infoTab === 'update' && hasUpdates ? (
-                    article.scienceUpdates!.map((item, idx) => {
-                      const uid = `update-${idx}`;
-                      const isCurrent = audioState.activeId === uid;
-                      return (
-                        <div key={idx} style={{ marginBottom: idx < article.scienceUpdates!.length - 1 ? 10 : 0 }}>
-                          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8, marginBottom: 6 }}>
-                            <strong style={{ fontSize: 13.5, color: '#1a6fd4' }}>
-                              {item.topic}{item.year ? `（${item.year}）` : ''}
-                            </strong>
-                            {item.audio && (
-                              <button
-                                className={`mini-audio-btn ${isCurrent ? 'playing' : ''}`}
-                                onClick={() => playOne(uid, item.topic, item.audio)}
-                              >
-                                {isCurrent ? (audioState.paused ? '继续' : '暂停') : '朗读'}
-                              </button>
-                            )}
-                          </div>
-                          <div className="compact-compare">
-                            <div><span className="cc-tag old">90年代</span> {item.era90s}</div>
-                            <div><span className="cc-tag now">新共识</span> {item.today}</div>
-                          </div>
-                        </div>
-                      );
-                    })
-                  ) : (
-                    <ul className="compact-facts">
-                      {factsList.map((f, i) => <li key={i}>{f}</li>)}
-                    </ul>
-                  )}
-                </div>
-              </div>
+            {renderLeftPage(underLeftArt, underLeftIdx, !flip)}
+            {/* 翻页时投射到左页的写实动态落影 */}
+            {flip && <div className={`book-cast-shadow cast-left-${flip.dir}`} aria-hidden="true" />}
+            {/* 左下可轻点卷曲书角 */}
+            {prevEntry && !flip && (
+              <button
+                className="book-corner-curl corner-left"
+                title="翻到上一页"
+                aria-label="翻到上一页"
+                onClick={() => triggerTurnPage('prev', prevEntry)}
+              />
             )}
-
-            <div className="spread-action-row">
-              {hasQuiz && (
-                <button className="pill-btn warm" style={{ flex: 1 }} onClick={() => setQuizOpen(true)}>
-                  小百科问答
-                </button>
-              )}
-              {unitLabId && onOpenUnitLab && (
-                <button className="pill-btn primary" style={{ flex: 1 }} onClick={() => onOpenUnitLab(unitLabId)}>
-                  {labCompleted ? '✓ 单元巩固' : '单元巩固互动'}
-                </button>
-              )}
-            </div>
-
-            <footer className="book-mirror-footer book-mirror-left">
-              <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-                <button
-                  className="pill-btn"
-                  disabled={!prevEntry || !!flipDir}
-                  style={{ opacity: prevEntry ? 1 : 0.4 }}
-                  onClick={() => triggerTurnPage('prev', prevEntry)}
-                >
-                  ← 上一页
-                </button>
-                <span className="book-page-num">P.{leftPageNum}</span>
-              </div>
-              <button className="pill-btn" onClick={onOpenTocDrawer}>目录</button>
-            </footer>
           </aside>
 
-          {/* 中缝书脊立体阴影 */}
+          {/* 居中书脊立体柔影 */}
           <div className="book-spine" aria-hidden="true" />
 
-          {/* 右页：标题/朗读 + 完整正文 + 底部翻书栏 + 右页码 */}
+          {/* 底层右页 */}
           <section className="book-page book-page-right">
-            <div className="spread-right-head">
-              <div style={{ minWidth: 0 }}>
-                <div className="spread-crumb">
-                  <span>{volumeTitle} › {categoryTitle}</span>
-                  {article.tags && article.tags.slice(0, 3).map((t) => (
-                    <span key={t} className="badge badge-done">{t}</span>
-                  ))}
-                </div>
-                <h1 className="spread-title">{article.title}</h1>
-              </div>
-              <div style={{ display: 'flex', gap: 6, flexShrink: 0, flexWrap: 'wrap' }}>
-                <button className={`pill-btn ${audioState.activeId ? 'terra' : 'primary'}`} onClick={handlePlayAll}>
-                  {audioState.activeId ? (audioState.paused ? '继续' : '暂停') : '整篇连播'}
-                </button>
-                {audioState.activeId && (
-                  <button className="pill-btn" onClick={() => stopAudio()}>停止</button>
-                )}
-              </div>
-            </div>
-
-            <div className="spread-prose">
-              {article.sections.map((sec) => {
-                const isCurrent = audioState.activeId === sec.id;
-                return (
-                  <div key={sec.id} className={`spread-sec ${isCurrent ? 'reading' : ''}`}>
-                    <div className="spread-sec-head">
-                      <h2>{sec.heading}</h2>
-                      <button
-                        className={`mini-audio-btn ${isCurrent ? 'playing' : ''}`}
-                        onClick={() => playOne(sec.id, sec.heading, sec.audio)}
-                      >
-                        {isCurrent ? (audioState.paused ? '继续' : '暂停') : '朗读'}
-                      </button>
-                    </div>
-                    {sec.paragraphs.map((p, idx) => (
-                      <p key={idx}>{p}</p>
-                    ))}
-                  </div>
-                );
-              })}
-            </div>
-
-            <footer className="book-mirror-footer book-mirror-right">
-              <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-                <button className="pill-btn" onClick={onBackToVolume}>本卷</button>
-                <span className="book-page-num">{entryIndex >= 0 ? `第 ${entryIndex + 1} / ${totalReady} 篇` : ''}</span>
-              </div>
-              <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-                <span className="book-page-num">P.{rightPageNum}</span>
-                {nextEntry ? (
-                  <button
-                    className="pill-btn primary"
-                    disabled={!!flipDir}
-                    onClick={() => triggerTurnPage('next', nextEntry)}
-                  >
-                    下一页 →
-                  </button>
-                ) : unitLabId && onOpenUnitLab ? (
-                  <button className="pill-btn primary" onClick={() => onOpenUnitLab(unitLabId)}>
-                    单元巩固 →
-                  </button>
-                ) : (
-                  <button className="pill-btn warm" onClick={onBackToVolume}>返回目录</button>
-                )}
-              </div>
-            </footer>
+            {renderRightPage(underRightArt, underRightIdx, !flip)}
+            {/* 翻页时投射到右页的写实动态落影 */}
+            {flip && <div className={`book-cast-shadow cast-right-${flip.dir}`} aria-hidden="true" />}
+            {/* 右下可轻点卷曲书角 */}
+            {nextEntry && !flip && (
+              <button
+                className="book-corner-curl corner-right"
+                title="翻到下一页"
+                aria-label="翻到下一页"
+                onClick={() => triggerTurnPage('next', nextEntry)}
+              />
+            )}
           </section>
 
-          {/* 3D 翻页动效纸叶层（纯 GPU 加速 rotateY） */}
-          {flipDir && (
-            <div className={`book-flip-leaf flip-${flipDir}`} aria-hidden="true">
-              <div className="book-flip-face book-flip-front" />
-              <div className="book-flip-face book-flip-back" />
+          {/* 写实双面真实内容 3D 翻页纸叶（正面当前页真实排版，背面目标页真实排版 + 纸面弯曲高光折痕） */}
+          {flip && (
+            <div className={`book-flip-leaf flip-${flip.dir}`} aria-hidden="true">
+              <div className="book-flip-face book-flip-front">
+                <div className={`book-page ${flip.dir === 'next' ? 'book-page-right' : 'book-page-left'} flip-inner-page`}>
+                  {flip.dir === 'next'
+                    ? renderRightPage(article, entryIndex, false)
+                    : renderLeftPage(article, entryIndex, false)}
+                </div>
+                <div className="book-paper-sheen sheen-front" />
+              </div>
+              <div className="book-flip-face book-flip-back">
+                <div className={`book-page ${flip.dir === 'next' ? 'book-page-left' : 'book-page-right'} flip-inner-page`}>
+                  {flip.dir === 'next'
+                    ? renderLeftPage(flip.targetArticle, flip.targetIndex, false)
+                    : renderRightPage(flip.targetArticle, flip.targetIndex, false)}
+                </div>
+                <div className="book-paper-sheen sheen-back" />
+              </div>
             </div>
           )}
         </div>

@@ -2100,3 +2100,243 @@ button, .pill-btn, .vol-tab, .spread-tab, .lab-chip, .lab-bucket {
   padding: 2px;
   flex-shrink: 0;
 }
+
+/* ===== 写实物理双面 3D 翻书动效（动态纸面高光折痕 + 落影 + 翘起书角） ===== */
+.book-cover {
+  perspective: 2400px;
+}
+
+.book-flip-leaf.flip-next {
+  left: 50%;
+  width: 50%;
+  transform-origin: left center;
+  animation: realisticTurnNext 0.62s cubic-bezier(0.26, 0.08, 0.22, 1) forwards;
+}
+
+.book-flip-leaf.flip-prev {
+  left: 0;
+  width: 50%;
+  transform-origin: right center;
+  animation: realisticTurnPrev 0.62s cubic-bezier(0.26, 0.08, 0.22, 1) forwards;
+}
+
+.book-flip-face {
+  overflow: hidden;
+  border-radius: 2px;
+  box-shadow: 0 12px 34px rgba(15, 36, 64, 0.22);
+}
+
+.flip-inner-page {
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+/* 纸页弯曲时的动态反光折痕光带 */
+.book-paper-sheen {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 12;
+}
+
+.flip-next .sheen-front {
+  background: linear-gradient(
+    90deg,
+    rgba(16, 36, 64, 0.20) 0%,
+    rgba(255, 255, 255, 0.34) 24%,
+    rgba(255, 255, 255, 0) 56%,
+    rgba(16, 36, 64, 0.14) 100%
+  );
+  animation: sheenSweep 0.62s ease forwards;
+}
+
+.flip-next .sheen-back {
+  background: linear-gradient(
+    270deg,
+    rgba(16, 36, 64, 0.22) 0%,
+    rgba(255, 255, 255, 0.28) 26%,
+    rgba(255, 255, 255, 0) 60%,
+    rgba(16, 36, 64, 0.10) 100%
+  );
+  animation: sheenSweepBack 0.62s ease forwards;
+}
+
+.flip-prev .sheen-front {
+  background: linear-gradient(
+    270deg,
+    rgba(16, 36, 64, 0.20) 0%,
+    rgba(255, 255, 255, 0.34) 24%,
+    rgba(255, 255, 255, 0) 56%,
+    rgba(16, 36, 64, 0.14) 100%
+  );
+  animation: sheenSweep 0.62s ease forwards;
+}
+
+.flip-prev .sheen-back {
+  background: linear-gradient(
+    90deg,
+    rgba(16, 36, 64, 0.22) 0%,
+    rgba(255, 255, 255, 0.28) 26%,
+    rgba(255, 255, 255, 0) 60%,
+    rgba(16, 36, 64, 0.10) 100%
+  );
+  animation: sheenSweepBack 0.62s ease forwards;
+}
+
+/* 翻起纸叶投射到下层书页的动态真实落影 */
+.book-cast-shadow {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 5;
+}
+
+.cast-right-next {
+  background: linear-gradient(90deg, rgba(16, 36, 64, 0.34) 0%, rgba(16, 36, 64, 0.12) 40%, rgba(16, 36, 64, 0) 78%);
+  animation: castFadeOut 0.62s ease forwards;
+}
+
+.cast-left-next {
+  background: linear-gradient(270deg, rgba(16, 36, 64, 0.30) 0%, rgba(16, 36, 64, 0.10) 38%, rgba(16, 36, 64, 0) 75%);
+  animation: castFadeIn 0.62s ease forwards;
+}
+
+.cast-left-prev {
+  background: linear-gradient(270deg, rgba(16, 36, 64, 0.34) 0%, rgba(16, 36, 64, 0.12) 40%, rgba(16, 36, 64, 0) 78%);
+  animation: castFadeOut 0.62s ease forwards;
+}
+
+.cast-right-prev {
+  background: linear-gradient(90deg, rgba(16, 36, 64, 0.30) 0%, rgba(16, 36, 64, 0.10) 38%, rgba(16, 36, 64, 0) 75%);
+  animation: castFadeIn 0.62s ease forwards;
+}
+
+@keyframes realisticTurnNext {
+  0% {
+    transform: rotateY(0deg) skewY(0deg);
+    box-shadow: -4px 0 14px rgba(15, 36, 64, 0.14);
+  }
+  22% {
+    transform: rotateY(-34deg) skewY(-1.2deg);
+    box-shadow: -16px 6px 34px rgba(15, 36, 64, 0.28);
+  }
+  50% {
+    transform: rotateY(-90deg) skewY(-1.8deg);
+    box-shadow: -24px 10px 48px rgba(15, 36, 64, 0.34);
+  }
+  78% {
+    transform: rotateY(-148deg) skewY(1.1deg);
+    box-shadow: 16px 6px 30px rgba(15, 36, 64, 0.22);
+  }
+  100% {
+    transform: rotateY(-180deg) skewY(0deg);
+    box-shadow: 4px 0 12px rgba(15, 36, 64, 0.06);
+  }
+}
+
+@keyframes realisticTurnPrev {
+  0% {
+    transform: rotateY(0deg) skewY(0deg);
+    box-shadow: 4px 0 14px rgba(15, 36, 64, 0.14);
+  }
+  22% {
+    transform: rotateY(34deg) skewY(1.2deg);
+    box-shadow: 16px 6px 34px rgba(15, 36, 64, 0.28);
+  }
+  50% {
+    transform: rotateY(90deg) skewY(1.8deg);
+    box-shadow: 24px 10px 48px rgba(15, 36, 64, 0.34);
+  }
+  78% {
+    transform: rotateY(148deg) skewY(-1.1deg);
+    box-shadow: -16px 6px 30px rgba(15, 36, 64, 0.22);
+  }
+  100% {
+    transform: rotateY(180deg) skewY(0deg);
+    box-shadow: -4px 0 12px rgba(15, 36, 64, 0.06);
+  }
+}
+
+@keyframes sheenSweep {
+  0% { opacity: 0.05; }
+  45% { opacity: 0.95; }
+  100% { opacity: 0.2; }
+}
+
+@keyframes sheenSweepBack {
+  0% { opacity: 0.2; }
+  55% { opacity: 0.92; }
+  100% { opacity: 0.05; }
+}
+
+@keyframes castFadeOut {
+  0% { opacity: 0.95; }
+  55% { opacity: 0.55; }
+  100% { opacity: 0; }
+}
+
+@keyframes castFadeIn {
+  0% { opacity: 0; }
+  45% { opacity: 0.45; }
+  80% { opacity: 0.72; }
+  100% { opacity: 0; }
+}
+
+/* 可轻点翻页的写实外书角微翘卷曲 */
+.book-corner-curl {
+  position: absolute;
+  bottom: 0;
+  width: 28px;
+  height: 28px;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  z-index: 8;
+  transition: width 0.2s ease, height 0.2s ease, box-shadow 0.2s ease;
+}
+
+.corner-right {
+  right: 0;
+  background: linear-gradient(315deg, #dce6f3 0%, #eef4fc 46%, #ffffff 50%, rgba(255, 255, 255, 0) 52%);
+  border-top-left-radius: 8px;
+  box-shadow: -2px -2px 6px rgba(16, 36, 64, 0.12);
+}
+
+.corner-right:hover {
+  width: 40px;
+  height: 40px;
+  box-shadow: -4px -4px 12px rgba(16, 36, 64, 0.22);
+}
+
+.corner-left {
+  left: 0;
+  background: linear-gradient(45deg, #dce6f3 0%, #eef4fc 46%, #ffffff 50%, rgba(255, 255, 255, 0) 52%);
+  border-top-right-radius: 8px;
+  box-shadow: 2px -2px 6px rgba(16, 36, 64, 0.12);
+}
+
+.corner-left:hover {
+  width: 40px;
+  height: 40px;
+  box-shadow: 4px -4px 12px rgba(16, 36, 64, 0.22);
+}
+
+@media (max-width: 1023px) {
+  .book-corner-curl,
+  .book-cast-shadow {
+    display: none;
+  }
+}
+
+.book-flip-face {
+  border-right: 1px solid rgba(255, 255, 255, 0.85);
+}
+.book-cover.turning-next .book-spine,
+.book-cover.turning-prev .book-spine {
+  animation: spineDeepen 0.62s ease forwards;
+}
+@keyframes spineDeepen {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 1.45; }
+}
