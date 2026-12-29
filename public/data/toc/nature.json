@@ -2463,81 +2463,108 @@
               "id": "nature-earth9-01",
               "title": "海洋性气候和大陆性气候",
               "page": 163,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 163,
+              "articleFile": "data/articles/nature-earth9-01.json"
             },
             {
               "id": "nature-earth9-02",
               "title": "热带气候",
               "page": 163,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 163,
+              "articleFile": "data/articles/nature-earth9-02.json"
             },
             {
               "id": "nature-earth9-03",
               "title": "温带气候",
               "page": 164,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 164,
+              "articleFile": "data/articles/nature-earth9-03.json"
             },
             {
               "id": "nature-earth9-04",
               "title": "极地气候",
               "page": 164,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 164,
+              "articleFile": "data/articles/nature-earth9-04.json"
             },
             {
               "id": "nature-earth9-05",
               "title": "草原气候",
               "page": 165,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 165,
+              "articleFile": "data/articles/nature-earth9-05.json"
             },
             {
               "id": "nature-earth9-06",
               "title": "沙漠气候",
               "page": 166,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 166,
+              "articleFile": "data/articles/nature-earth9-06.json"
             },
             {
               "id": "nature-earth9-07",
               "title": "季风气候",
               "page": 166,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 166,
+              "articleFile": "data/articles/nature-earth9-07.json"
             },
             {
               "id": "nature-earth9-08",
               "title": "地中海式气候",
               "page": 167,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 167,
+              "articleFile": "data/articles/nature-earth9-08.json"
             },
             {
               "id": "nature-earth9-09",
               "title": "地方性气候",
               "page": 167,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 167,
+              "articleFile": "data/articles/nature-earth9-09.json"
             },
             {
               "id": "nature-earth9-10",
               "title": "气候变迁",
               "page": 168,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 168,
+              "articleFile": "data/articles/nature-earth9-10.json"
             },
             {
               "id": "nature-earth9-11",
               "title": "定时出现的信风",
               "page": 168,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 168,
+              "articleFile": "data/articles/nature-earth9-11.json"
             },
             {
               "id": "nature-earth9-12",
               "title": "有规律的洋流",
               "page": 169,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 169,
+              "articleFile": "data/articles/nature-earth9-12.json"
             },
             {
               "id": "nature-earth9-13",
               "title": "厄尔尼诺暖流",
               "page": 169,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 169,
+              "articleFile": "data/articles/nature-earth9-13.json"
             }
-          ]
+          ],
+          "labId": "sub-earth-09"
         },
         {
           "id": "sub-earth-10",

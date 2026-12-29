@@ -1,0 +1,109 @@
+{
+  "id": "sub-earth-09",
+  "subcategoryId": "sub-earth-09",
+  "title": "第 9 小单元巩固工坊：形形色色的气候",
+  "subtitle": "完成 2 个环球气候小探险家挑战，亲历“一山有四季”海拔之旅并分清世界各地的特色气候带！",
+  "badgeName": "环球气候小探险家",
+  "stages": [
+    {
+      "id": "st-mountain-seasons",
+      "type": "sequence",
+      "title": "第 1 关：一天历经四季！按海拔从高到低排好“阿坝下山之旅”",
+      "instruction": "把 6 月份从四川阿坝下山到川西平原的 4 个海拔站点按**从高到低（从冬到夏）**依次点亮，感受神奇的山地小气候吧！",
+      "audio": "audio/lab-earth-09-st1.mp3",
+      "steps": [
+        {
+          "id": "mt1",
+          "label": "1. 海拔 3600 米阿坝高山：山沟里还留着白雪（冬）",
+          "image": "images/lab/lab-earth9-snowpeak.webp"
+        },
+        {
+          "id": "mt2",
+          "label": "2. 海拔 2700 米米亚罗：地里小麦刚刚返青（春）",
+          "image": "images/lab/lab-earth9-sprout.webp"
+        },
+        {
+          "id": "mt3",
+          "label": "3. 海拔 1500 米山谷：阳光暖融融，小麦将近黄熟（初夏）",
+          "image": "images/lab/lab-earth9-wheat.webp"
+        },
+        {
+          "id": "mt4",
+          "label": "4. 海拔 780 米川西灌县平原：热浪滚滚，小麦已收割完毕（盛夏）",
+          "image": "images/lab/lab-earth9-harvest.webp"
+        }
+      ],
+      "successText": "全对啦！海拔每降一截温度就升高一截，从 3600 米雪沟走到 780 米平原，真是一天走过春夏秋冬！",
+      "successAudio": "audio/lab-earth-09-st1-ok.mp3",
+      "wrongHint": "按海拔从高到低排：3600 米积雪 → 2700 米小麦返青 → 1500 米小麦将熟 → 780 米平原收割完毕！",
+      "wrongAudio": "audio/lab-earth-09-st1-wrong.mp3"
+    },
+    {
+      "id": "st-climate-traits",
+      "type": "classify",
+      "title": "第 2 关：温暖多雨调节型 vs 干旱/严寒极端型大分类",
+      "instruction": "把下面 6 张全球气候与洋流卡片，准确分进「温暖多雨/海洋调节型」和「干旱/严寒极端型」两个气候档案盒吧！",
+      "audio": "audio/lab-earth-09-st2.mp3",
+      "buckets": [
+        {
+          "id": "wet",
+          "label": "温暖多雨 / 海洋调节型",
+          "hint": "赤道雨林、夏季风稻田、暖流海岸"
+        },
+        {
+          "id": "extreme",
+          "label": "干旱少雨 / 严寒极端型",
+          "hint": "极地冰盖、戈壁沙漠、干燥草原"
+        }
+      ],
+      "items": [
+        {
+          "id": "equator",
+          "label": "每天午后准时雷阵雨的赤道雨林气候",
+          "bucketId": "wet",
+          "image": "images/lab/lab-earth9-rainforest.webp",
+          "fact": "年雨量约 2500 毫米，是地球巨大的绿色制氧工厂！"
+        },
+        {
+          "id": "monsoon",
+          "label": "夏季风送来雨热同期的东亚季风气候",
+          "bucketId": "wet",
+          "image": "images/lab/lab-earth9-monsoon.webp",
+          "fact": "雨热同期造就了中国与东南亚丰饶的水稻大粮仓！"
+        },
+        {
+          "id": "warmcurrent",
+          "label": "冬暖夏凉的海洋性气候与暖流海岸",
+          "bucketId": "wet",
+          "image": "images/lab/lab-earth9-ocean.webp",
+          "fact": "大海像恒温调节器，暖流流经的海岸总是温暖多雨！"
+        },
+        {
+          "id": "polar",
+          "label": "覆盖 2000 米厚冰盖的南极极地气候",
+          "bucketId": "extreme",
+          "image": "images/lab/lab-earth9-polar.webp",
+          "fact": "南极大陆中心年均温低至 -50℃ 到 -60℃，年雨量仅 50 毫米！"
+        },
+        {
+          "id": "desert",
+          "label": "年降雨不足 10 毫米的塔克拉玛干沙漠气候",
+          "bucketId": "extreme",
+          "image": "images/lab/lab-earth9-desert.webp",
+          "fact": "托克逊年雨量仅 5.9 毫米，昼夜温差剧烈如“早穿皮袄午穿纱”！"
+        },
+        {
+          "id": "steppe",
+          "label": "冬春常闹干旱、树木难长的温带草原气候",
+          "bucketId": "extreme",
+          "image": "images/lab/lab-earth9-steppe.webp",
+          "fact": "卡在沙漠与湿润带之间，只够养活肥美牧草，盛夏七八月最美！"
+        }
+      ],
+      "successText": "太棒了！你已经一眼认出地球从赤道到极地、从海洋到沙漠的形形色色气候奥秘啦！",
+      "successAudio": "audio/lab-earth-09-st2-ok.mp3",
+      "wrongHint": "分一分：赤道雨林、东亚季风、海洋/暖流属于温暖多雨调节型；极地冰盖、沙漠、半干旱草原属于干旱/严寒型！",
+      "wrongAudio": "audio/lab-earth-09-st2-wrong.mp3"
+    }
+  ]
+}
