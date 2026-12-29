@@ -1569,57 +1569,76 @@
               "id": "nature-uni7-01",
               "title": "中国的古天文台",
               "page": 97,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 97,
+              "articleFile": "data/articles/nature-uni7-01.json"
             },
             {
               "id": "nature-uni7-02",
               "title": "古老的太阳钟——日晷",
               "page": 98,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 98,
+              "articleFile": "data/articles/nature-uni7-02.json"
             },
             {
               "id": "nature-uni7-03",
               "title": "制定节令的仪器——圭表",
               "page": 98,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 98,
+              "articleFile": "data/articles/nature-uni7-03.json"
             },
             {
               "id": "nature-uni7-04",
               "title": "我国古代的浑仪和简仪",
               "page": 99,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 99,
+              "articleFile": "data/articles/nature-uni7-04.json"
             },
             {
               "id": "nature-uni7-05",
               "title": "今日千里眼——天文望远镜",
               "page": 100,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 100,
+              "articleFile": "data/articles/nature-uni7-05.json"
             },
             {
               "id": "nature-uni7-06",
               "title": "电波千里眼——射电望远镜",
               "page": 100,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 100,
+              "articleFile": "data/articles/nature-uni7-06.json"
             },
             {
               "id": "nature-uni7-07",
               "title": "太空联络图——星图和星表",
               "page": 101,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 101,
+              "articleFile": "data/articles/nature-uni7-07.json"
             },
             {
               "id": "nature-uni7-08",
               "title": "苍天揽胜处——天文台",
               "page": 102,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 102,
+              "articleFile": "data/articles/nature-uni7-08.json"
             },
             {
               "id": "nature-uni7-09",
               "title": "测量宇宙的巨尺——光年",
               "page": 102,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 102,
+              "articleFile": "data/articles/nature-uni7-09.json"
             }
-          ]
+          ],
+          "labId": "sub-uni-07"
         },
         {
           "id": "sub-uni-08",
@@ -1629,45 +1648,60 @@
               "id": "nature-uni8-01",
               "title": "天圆地方的“盖天说”",
               "page": 103,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 103,
+              "articleFile": "data/articles/nature-uni8-01.json"
             },
             {
               "id": "nature-uni8-02",
               "title": "称雄千年的“浑天说”",
               "page": 103,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 103,
+              "articleFile": "data/articles/nature-uni8-02.json"
             },
             {
               "id": "nature-uni8-03",
               "title": "宇宙无限的“宣夜说”",
               "page": 104,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 104,
+              "articleFile": "data/articles/nature-uni8-03.json"
             },
             {
               "id": "nature-uni8-04",
               "title": "统治千年的“地心说”",
               "page": 104,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 104,
+              "articleFile": "data/articles/nature-uni8-04.json"
             },
             {
               "id": "nature-uni8-05",
               "title": "冲破枷锁的“日心说”",
               "page": 105,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 105,
+              "articleFile": "data/articles/nature-uni8-05.json"
             },
             {
               "id": "nature-uni8-06",
               "title": "最有影响的“大爆炸说”",
               "page": 105,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 105,
+              "articleFile": "data/articles/nature-uni8-06.json"
             },
             {
               "id": "nature-uni8-07",
               "title": "重放异彩的“星云说”",
               "page": 106,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 106,
+              "articleFile": "data/articles/nature-uni8-07.json"
             }
-          ]
+          ],
+          "labId": "sub-uni-08"
         }
       ]
     },

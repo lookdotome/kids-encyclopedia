@@ -1,0 +1,109 @@
+{
+  "id": "sub-uni-07",
+  "subcategoryId": "sub-uni-07",
+  "title": "第 7 小单元巩固工坊：探测太空",
+  "subtitle": "完成 2 个观天神器小挑战，从古代圭表玩到现代射电天眼！",
+  "badgeName": "星空观测小专家",
+  "stages": [
+    {
+      "id": "st-cosmic-rulers",
+      "type": "sequence",
+      "title": "第 1 关：给宇宙大尺子排排座",
+      "instruction": "把下面 4 种长度单位从**最小到最大**依次点亮，看看天文学家怎样丈量宇宙！",
+      "audio": "audio/lab-uni-07-st1.mp3",
+      "steps": [
+        {
+          "id": "r1",
+          "label": "1. 公里（日常测地球上城市间的距离）",
+          "image": "images/lab/lab-uni7-km.webp"
+        },
+        {
+          "id": "r2",
+          "label": "2. 天文单位（约 1.5 亿公里，量太阳系）",
+          "image": "images/lab/lab-uni7-au.webp"
+        },
+        {
+          "id": "r3",
+          "label": "3. 光年（约 94600 亿公里，光跑一年）",
+          "image": "images/lab/lab-uni7-ly.webp"
+        },
+        {
+          "id": "r4",
+          "label": "4. 秒差距（约 3.26 光年，星际超级巨尺）",
+          "image": "images/lab/lab-uni7-pc.webp"
+        }
+      ],
+      "successText": "全对啦！公里 → 天文单位 → 光年 → 秒差距，尺子一把比一把宏大！",
+      "successAudio": "audio/lab-uni-07-st1-ok.mp3",
+      "wrongHint": "按从小到大排哦：公里最小 → 太阳系用天文单位 → 恒星间用光年 → 更大的秒差距（3.26 光年）！",
+      "wrongAudio": "audio/lab-uni-07-st1-wrong.mp3"
+    },
+    {
+      "id": "st-ancient-vs-modern",
+      "type": "classify",
+      "title": "第 2 关：古代观天神器 vs 现代探测千里眼",
+      "instruction": "把下面 6 件观星法宝分进「中国古代观天仪器」和「现代天文望远镜与基地」两个博物馆展柜！",
+      "audio": "audio/lab-uni-07-st2.mp3",
+      "buckets": [
+        {
+          "id": "ancient",
+          "label": "中国古代观天法宝",
+          "hint": "靠太阳影子或铜环窥管观天"
+        },
+        {
+          "id": "modern",
+          "label": "现代天文千里眼",
+          "hint": "透镜、反射镜与无线电波大锅"
+        }
+      ],
+      "items": [
+        {
+          "id": "sundial",
+          "label": "日晷（太阳影子报时）",
+          "bucketId": "ancient",
+          "image": "images/lab/lab-uni7-sundial.webp",
+          "fact": "日晷利用太阳东升西落投影计一天内的时辰！"
+        },
+        {
+          "id": "gnomon",
+          "label": "圭表（正午影长定节气）",
+          "bucketId": "ancient",
+          "image": "images/lab/lab-uni7-gnomon.webp",
+          "fact": "夏至影最短、冬至影最长，测出世界领先的回归年！"
+        },
+        {
+          "id": "jianyi",
+          "label": "郭守敬简仪（1/36 度精度）",
+          "bucketId": "ancient",
+          "image": "images/lab/lab-uni7-jianyi.webp",
+          "fact": "元代郭守敬发明，比欧洲第谷造出类似仪器早 300 多年！"
+        },
+        {
+          "id": "newton",
+          "label": "牛顿反射望远镜",
+          "bucketId": "modern",
+          "image": "images/lab/lab-uni7-reflector.webp",
+          "fact": "用凹面镜反射聚光，消除色晕，是现代巨镜主力！"
+        },
+        {
+          "id": "radio",
+          "label": "射电望远镜（大锅天线）",
+          "bucketId": "modern",
+          "image": "images/lab/lab-uni7-radio.webp",
+          "fact": "接收宇宙无线电波，刮风下雨白天黑夜都能观测！"
+        },
+        {
+          "id": "dome",
+          "label": "高山银色旋转圆顶天文台",
+          "bucketId": "modern",
+          "image": "images/lab/lab-uni7-dome.webp",
+          "fact": "远离城市灯光、涂银粉防温差，保护大型望远镜！"
+        }
+      ],
+      "successText": "太棒了！从古代圭表简仪到现代射电天眼，你已经成为小小星空观测专家啦！",
+      "successAudio": "audio/lab-uni-07-st2-ok.mp3",
+      "wrongHint": "想想看：日晷、圭表、简仪是古代智慧结晶；反射望远镜、射电望远镜、高山圆顶是现代装备！",
+      "wrongAudio": "audio/lab-uni-07-st2-wrong.mp3"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "sub-uni-08",
+  "subcategoryId": "sub-uni-08",
+  "title": "第 8 小单元巩固工坊：人类对宇宙的认识",
+  "subtitle": "完成 2 个宇宙观大闯关，通关《宇宙繁星》整篇大冒险！",
+  "badgeName": "宇宙探索大哲学家",
+  "stages": [
+    {
+      "id": "st-cosmo-timeline",
+      "type": "sequence",
+      "title": "第 1 关：人类宇宙观的进化阶梯",
+      "instruction": "按从古到今的科学演进顺序，依次点亮人类对宇宙的 4 次大飞跃吧！",
+      "audio": "audio/lab-uni-08-st1.mp3",
+      "steps": [
+        {
+          "id": "c1",
+          "label": "1. 天圆地方“盖天说”（上古最早宇宙观）",
+          "image": "images/lab/lab-uni8-gaitian.webp"
+        },
+        {
+          "id": "c2",
+          "label": "2. 托勒密“地心说”（地球居中心、本轮均轮）",
+          "image": "images/lab/lab-uni8-geocentric.webp"
+        },
+        {
+          "id": "c3",
+          "label": "3. 1543 哥白尼“日心说”（行星绕太阳公转）",
+          "image": "images/lab/lab-uni8-heliocentric.webp"
+        },
+        {
+          "id": "c4",
+          "label": "4. 1948 现代“大爆炸说”（宇宙膨胀起源）",
+          "image": "images/lab/lab-uni8-bigbang.webp"
+        }
+      ],
+      "successText": "太棒了！从天圆地方到地心说、日心说，再到现代大爆炸说，人类一步步揭开了宇宙真相！",
+      "successAudio": "audio/lab-uni-08-st1-ok.mp3",
+      "wrongHint": "按时间先后排：上古盖天说 → 古代欧洲地心说 → 1543 哥白尼日心说 → 20 世纪大爆炸说！",
+      "wrongAudio": "audio/lab-uni-08-st1-wrong.mp3"
+    },
+    {
+      "id": "st-east-vs-modern",
+      "type": "classify",
+      "title": "第 2 关：中国古代三大宇宙说 vs 近现代宇宙起源学说",
+      "instruction": "把下面 6 个著名宇宙学说分进「中国古代三大宇宙学说」和「近现代天文学重大突破」两个知识殿堂！",
+      "audio": "audio/lab-uni-08-st2.mp3",
+      "buckets": [
+        {
+          "id": "cn_ancient",
+          "label": "中国古代三大宇宙说",
+          "hint": "盖天、浑天、宣夜"
+        },
+        {
+          "id": "modern_astro",
+          "label": "近现代重大突破",
+          "hint": "日心说、星云说、大爆炸说"
+        }
+      ],
+      "items": [
+        {
+          "id": "gaitian",
+          "label": "盖天说（大伞棋盘与七衡六间）",
+          "bucketId": "cn_ancient",
+          "image": "images/lab/lab-uni8-gaitian2.webp",
+          "fact": "我国最早宇宙学说，唐代一行用实测否定了它。"
+        },
+        {
+          "id": "huntian",
+          "label": "浑天说（张衡蛋白包蛋黄）",
+          "bucketId": "cn_ancient",
+          "image": "images/lab/lab-uni8-huntian.webp",
+          "fact": "东汉张衡完善，配浑仪和浑象称雄中国千年！"
+        },
+        {
+          "id": "xuanye",
+          "label": "宣夜说（打破天球、宇宙无限）",
+          "bucketId": "cn_ancient",
+          "image": "images/lab/lab-uni8-xuanye.webp",
+          "fact": "两千年前就超前提出宇宙时空无限、星辰漂浮气中！"
+        },
+        {
+          "id": "copernicus",
+          "label": "哥白尼日心说（《天体运行论》）",
+          "bucketId": "modern_astro",
+          "image": "images/lab/lab-uni8-copernicus.webp",
+          "fact": "1543 年发表，冲破神权枷锁，开启现代天文学！"
+        },
+        {
+          "id": "nebula",
+          "label": "康德—拉普拉斯与现代星云说",
+          "bucketId": "modern_astro",
+          "image": "images/lab/lab-uni8-nebula.webp",
+          "fact": "揭示太阳与行星都从同一团旋转星云盘中凝聚诞生！"
+        },
+        {
+          "id": "cmb",
+          "label": "宇宙大爆炸说（1965 背景辐射证实）",
+          "bucketId": "modern_astro",
+          "image": "images/lab/lab-uni8-cmb.webp",
+          "fact": "现代测得宇宙诞生于 138 亿年前的极高温原始火球！"
+        }
+      ],
+      "successText": "恭喜通关！你已经读完并征服了整整第二篇《宇宙繁星》全部 8 个单元！",
+      "successAudio": "audio/lab-uni-08-st2-ok.mp3",
+      "wrongHint": "记住中国古代三大宇宙学说是盖天、浑天、宣夜；日心说、星云说、大爆炸说是近现代天文学突破！",
+      "wrongAudio": "audio/lab-uni-08-st2-wrong.mp3"
+    }
+  ]
+}
