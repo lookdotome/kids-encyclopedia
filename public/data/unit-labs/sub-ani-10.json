@@ -1,0 +1,107 @@
+{
+  "id": "sub-ani-10",
+  "subcategoryId": "sub-ani-10",
+  "title": "第 10 小单元巩固工坊：长途迁徙的动物",
+  "subtitle": "完成 2 个动物大迁徙挑战：先分清水中洄游派和空中陆地远征派，再分清海生河长还是河生海长！",
+  "badgeName": "动物大迁徙领航员",
+  "stages": [
+    {
+      "id": "st-water-or-airland",
+      "type": "classify",
+      "title": "第 1 关：水中洄游健将，还是空中与雪原远征队？",
+      "instruction": "把下面 4 位迁徙选手送进「水中洄游健将」和「空中与雪原远征队」两个档案盒。",
+      "audio": "audio/lab-ani-10-st1.mp3",
+      "buckets": [
+        {
+          "id": "water",
+          "label": "水中洄游健将",
+          "hint": "对虾、鳗鲡等在海洋与江河之间定期长途洄游"
+        },
+        {
+          "id": "airland",
+          "label": "空中与雪原远征队",
+          "hint": "蝴蝶、驯鹿等在蓝天或北极冻土带上千里跋涉"
+        }
+      ],
+      "items": [
+        {
+          "id": "shrimp",
+          "label": "对虾（黄渤海避寒产卵）",
+          "bucketId": "water",
+          "image": "images/lab/lab-ani10-shrimp.webp",
+          "fact": "对虾冬天南下黄海南部避寒，春天行程近千里北上渤海产卵。"
+        },
+        {
+          "id": "eel",
+          "label": "鳗鲡（披银装降河归海）",
+          "bucketId": "water",
+          "image": "images/lab/lab-ani10-eel.webp",
+          "fact": "鳗鲡在海里出生、江河长大，成熟后披上银白婚装远游归海产卵。"
+        },
+        {
+          "id": "butterfly",
+          "label": "彩蝶王（美洲漫天迁飞）",
+          "bucketId": "airland",
+          "image": "images/lab/lab-ani10-butterfly.webp",
+          "fact": "彩蝶王春秋往返于中美洲与加拿大之间，11 月底在墨西哥山林集会。"
+        },
+        {
+          "id": "reindeer",
+          "label": "驯鹿（北极雪原大迁移）",
+          "bucketId": "airland",
+          "image": "images/lab/lab-ani10-reindeer.webp",
+          "fact": "成千上万头驯鹿冬季南下森林冻土带边缘，春天由母鹿领路返回北极。"
+        }
+      ]
+    },
+    {
+      "id": "st-flock-or-solo",
+      "type": "classify",
+      "title": "第 2 关：人字雁阵大鸟，还是灵巧报春与逆流勇士？",
+      "instruction": "把下面 4 位远行大师按迁徙本领送进对应档案盒！",
+      "audio": "audio/lab-ani-10-st2.mp3",
+      "buckets": [
+        {
+          "id": "vformation",
+          "label": "列队高飞的大型水禽",
+          "hint": "天鹅、鸿雁排成“人”字或“一”字队列省力远飞"
+        },
+        {
+          "id": "homing",
+          "label": "认家本领超强的返乡高手",
+          "hint": "家燕年年回旧屋檐筑巢，大麻哈鱼绝食几千里回出生支流"
+        }
+      ],
+      "items": [
+        {
+          "id": "swan",
+          "label": "天鹅（巴音布鲁克南迁）",
+          "bucketId": "vformation",
+          "image": "images/lab/lab-ani10-swan.webp",
+          "fact": "天鹅排成“一”字或“人”字队列远征，停歇时还有哨兵伸颈放哨。"
+        },
+        {
+          "id": "goose",
+          "label": "鸿雁（借上升气流滑翔）",
+          "bucketId": "vformation",
+          "image": "images/lab/lab-ani10-goose.webp",
+          "fact": "鸿雁排人字雁阵借上升气流省力滑翔，时速可达 60 到 90 公里。"
+        },
+        {
+          "id": "swallow",
+          "label": "家燕（春分返乡修旧巢）",
+          "bucketId": "homing",
+          "image": "images/lab/lab-ani10-swallow.webp",
+          "fact": "家燕记忆力惊人，无论飞多远每年都能认准路线回到故居屋檐下。"
+        },
+        {
+          "id": "salmon",
+          "label": "大麻哈鱼（逆流回黑龙江）",
+          "bucketId": "homing",
+          "image": "images/lab/lab-ani10-salmon.webp",
+          "fact": "大麻哈鱼在海里生活四年后绝食溯河几千里，精准回到出生地产卵。"
+        }
+      ]
+    }
+  ]
+}

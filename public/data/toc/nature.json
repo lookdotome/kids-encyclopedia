@@ -5298,55 +5298,55 @@
               "id": "nature-ani10-01",
               "title": "迁飞似霞的蝴蝶",
               "page": 340,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-ani10-02",
               "title": "求生洄游的对虾",
               "page": 340,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-ani10-03",
               "title": "集体远征的天鹅",
               "page": 341,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-ani10-04",
               "title": "终程归海的鳗鲡",
               "page": 342,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-ani10-05",
               "title": "不忘故乡的大麻哈鱼",
               "page": 342,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-ani10-06",
               "title": "返乡报春的家燕",
               "page": 343,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-ani10-07",
               "title": "结伴远航的绿头鸭",
               "page": 343,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-ani10-08",
               "title": "列队迁飞的鸿雁",
               "page": 343,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-ani10-09",
               "title": "千里踏雪的驯鹿",
               "page": 344,
-              "status": "planned"
+              "status": "ready"
             }
           ]
         },
@@ -5358,63 +5358,84 @@
               "id": "nature-ani11-01",
               "title": "冬夏长眠的蜗牛",
               "page": 345,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 345,
+              "articleFile": "data/articles/nature-ani11-01.json"
             },
             {
               "id": "nature-ani11-02",
               "title": "忍饥度冬的蟾蜍",
               "page": 345,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 345,
+              "articleFile": "data/articles/nature-ani11-02.json"
             },
             {
               "id": "nature-ani11-03",
               "title": "集体冬眠的蛇",
               "page": 346,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 346,
+              "articleFile": "data/articles/nature-ani11-03.json"
             },
             {
               "id": "nature-ani11-04",
               "title": "休眠节能的夜莺",
               "page": 346,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 346,
+              "articleFile": "data/articles/nature-ani11-04.json"
             },
             {
               "id": "nature-ani11-05",
               "title": "倒挂入睡的蝙蝠",
               "page": 347,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 347,
+              "articleFile": "data/articles/nature-ani11-05.json"
             },
             {
               "id": "nature-ani11-06",
               "title": "冬眠产仔的黑熊",
               "page": 347,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 347,
+              "articleFile": "data/articles/nature-ani11-06.json"
             },
             {
               "id": "nature-ani11-07",
               "title": "闭目塞听的睡鼠",
               "page": 348,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 348,
+              "articleFile": "data/articles/nature-ani11-07.json"
             },
             {
               "id": "nature-ani11-08",
               "title": "长吊树枝的树懒",
               "page": 348,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 348,
+              "articleFile": "data/articles/nature-ani11-08.json"
             },
             {
               "id": "nature-ani11-09",
               "title": "白昼酣睡的懒猴",
               "page": 349,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 349,
+              "articleFile": "data/articles/nature-ani11-09.json"
             },
             {
               "id": "nature-ani11-10",
               "title": "耐寒抗旱的泥鳅",
               "page": 349,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 349,
+              "articleFile": "data/articles/nature-ani11-10.json"
             }
-          ]
+          ],
+          "labId": "sub-ani-11"
         },
         {
           "id": "sub-ani-12",
