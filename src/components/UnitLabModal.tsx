@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { LabClassifyStage, LabSequenceStage, LabSliderStage, UnitLabData } from '../types/encyclopedia';
 import { audioPlayer, stopAudio } from '../utils/audio';
+import { RichText } from './RichText';
 
 interface Props {
   open: boolean;
@@ -219,7 +220,7 @@ export const UnitLabModal: React.FC<Props> = ({ open, lab, alreadyCompleted, onC
                 )}
               </div>
               <p style={{ margin: '0 0 14px', fontSize: 14.5, lineHeight: 1.6, color: 'var(--ink-soft)' }}>
-                {stage.instruction}
+                <RichText text={stage.instruction} />
               </p>
 
               {/* 第 1 关：归类 */}

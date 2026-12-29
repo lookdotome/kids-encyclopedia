@@ -1,5 +1,6 @@
 import React from 'react';
 import { ArticleImage } from '../types/encyclopedia';
+import { RichText } from './RichText';
 
 // 高清重绘无字底图 + 前端清晰中文标注与虚线引线图层
 export const AnnotatedFigure: React.FC<{ image: ArticleImage }> = ({ image }) => {
@@ -39,7 +40,7 @@ export const AnnotatedFigure: React.FC<{ image: ArticleImage }> = ({ image }) =>
       </div>
       {image.caption && (
         <figcaption style={{ marginTop: 8, fontSize: 13, color: 'var(--text-muted)', textAlign: 'center' }}>
-          {image.caption}
+          <RichText text={image.caption} />
         </figcaption>
       )}
     </figure>

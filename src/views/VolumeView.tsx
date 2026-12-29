@@ -1,5 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { TocEntry, VolumeToc } from '../types/encyclopedia';
+import { RichText } from '../components/RichText';
 
 interface Props {
   toc: VolumeToc;
@@ -74,7 +75,7 @@ export const VolumeView: React.FC<Props> = ({
           {entry.bookPage && <span className="badge badge-planned">原书 P.{entry.bookPage}</span>}
         </div>
         <h4 className="entry-title">{entry.title}</h4>
-        <p className="entry-summary">{entry.summary}</p>
+        <p className="entry-summary"><RichText text={entry.summary} /></p>
       </button>
     );
   };

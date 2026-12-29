@@ -4,6 +4,7 @@ import { VectorIllustration } from '../components/VectorIllustration';
 import { AnnotatedFigure } from '../components/AnnotatedFigure';
 import { audioPlayer, AudioTrack, stopAudio } from '../utils/audio';
 import { playPageRustle } from '../utils/pageSound';
+import { RichText } from '../components/RichText';
 
 interface Props {
   volumeTitle: string;
@@ -239,7 +240,7 @@ export const ArticleView: React.FC<Props> = ({
                     <div key={uIdx} style={{ marginBottom: uIdx < art.scienceUpdates!.length - 1 ? 10 : 0 }}>
                       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8, marginBottom: 6 }}>
                         <strong style={{ fontSize: 13.5, color: '#1a6fd4' }}>
-                          {item.topic}{item.year ? `（${item.year}）` : ''}
+                          <RichText text={item.topic} />{item.year ? `（${item.year}）` : ''}
                         </strong>
                         {item.audio && (
                           <button
@@ -251,15 +252,15 @@ export const ArticleView: React.FC<Props> = ({
                         )}
                       </div>
                       <div className="compact-compare">
-                        <div><span className="cc-tag old">90年代</span> {item.era90s}</div>
-                        <div><span className="cc-tag now">新共识</span> {item.today}</div>
+                        <div><span className="cc-tag old">90年代</span> <RichText text={item.era90s} /></div>
+                        <div><span className="cc-tag now">新共识</span> <RichText text={item.today} /></div>
                       </div>
                     </div>
                   );
                 })
               ) : (
                 <ul className="compact-facts">
-                  {fList.map((f, i) => <li key={i}>{f}</li>)}
+                  {fList.map((f, i) => <li key={i}><RichText text={f} /></li>)}
                 </ul>
               )}
             </div>
@@ -342,7 +343,7 @@ export const ArticleView: React.FC<Props> = ({
                   </button>
                 </div>
                 {sec.paragraphs.map((p, pIdx) => (
-                  <p key={pIdx}>{p}</p>
+                  <p key={pIdx}><RichText text={p} /></p>
                 ))}
               </div>
             );

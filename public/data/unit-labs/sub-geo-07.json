@@ -1,0 +1,129 @@
+{
+  "id": "sub-geo-07",
+  "subcategoryId": "sub-geo-07",
+  "title": "第 7 小单元巩固工坊：自然奇观",
+  "subtitle": "完成 2 个奇观挑战：先分清天上的光和地上的奇观，再分清火熔成的洞和流水溶蚀的奇观！",
+  "badgeName": "奇观观察小队长",
+  "stages": [
+    {
+      "id": "st-sky-or-land",
+      "type": "classify",
+      "title": "第 1 关：天上的光，还是地上的奇观？",
+      "instruction": "把下面 6 个奇观送进「天空中的光」和「大地上的奇观」两个档案盒。",
+      "audio": "audio/lab-geo-07-st1.mp3",
+      "buckets": [
+        {
+          "id": "sky",
+          "label": "天空中的光",
+          "hint": "极光、蜃景和佛光这类光学奇观"
+        },
+        {
+          "id": "land",
+          "label": "大地上的奇观",
+          "hint": "峡谷、化石林和裂谷这类地面奇观"
+        }
+      ],
+      "items": [
+        {
+          "id": "aurora",
+          "label": "极光（悬空彩带）",
+          "bucketId": "sky",
+          "image": "images/lab/lab-geo7-aurora.webp",
+          "fact": "极光出现在 80 到 1200 公里的高空，是太阳风轰击高层大气发出的光。"
+        },
+        {
+          "id": "mirage",
+          "label": "海市蜃楼（缥缈幻景）",
+          "bucketId": "sky",
+          "image": "images/lab/lab-geo7-mirage.webp",
+          "fact": "光线在密度不同的空气中折射和全反射，就会出现海市蜃楼。"
+        },
+        {
+          "id": "foguang",
+          "label": "峨眉佛光（云海光环）",
+          "bucketId": "sky",
+          "image": "images/lab/lab-geo7-foguang.webp",
+          "fact": "背对阳光面向云海，彩色光环里会映出自己的影子。"
+        },
+        {
+          "id": "canyon",
+          "label": "大峡谷（奇异的河）",
+          "bucketId": "land",
+          "image": "images/lab/lab-geo7-canyon.webp",
+          "fact": "大峡谷由科罗拉多河深深切割而成，深达 1830 米。"
+        },
+        {
+          "id": "petrified",
+          "label": "化石林（绚丽石树）",
+          "bucketId": "land",
+          "image": "images/lab/lab-geo7-petrified.webp",
+          "fact": "石化树干倒卧在地面上，年轮清晰，色彩像碧玉和玛瑙。"
+        },
+        {
+          "id": "rift",
+          "label": "东非大裂谷（大地的伤疤）",
+          "bucketId": "land",
+          "image": "images/lab/lab-geo7-rift.webp",
+          "fact": "东非大裂谷全长约 6400 公里，从空中看像一道伤疤。"
+        }
+      ],
+      "successText": "分对了！极光、海市蜃楼和峨眉佛光是天空中的光；大峡谷、化石林和东非大裂谷是大地上的奇观。",
+      "successAudio": "audio/lab-geo-07-st1-ok.mp3",
+      "wrongHint": "天空中的光是极光、海市蜃楼和峨眉佛光；大峡谷、化石林和东非大裂谷在大地上。",
+      "wrongAudio": "audio/lab-geo-07-st1-wrong.mp3"
+    },
+    {
+      "id": "st-fire-or-water",
+      "type": "classify",
+      "title": "第 2 关：火熔成的，还是流水做成的？",
+      "instruction": "把下面 4 个奇观送进「火山与熔岩」和「流水切割或溶蚀」两个档案盒。",
+      "audio": "audio/lab-geo-07-st2.mp3",
+      "buckets": [
+        {
+          "id": "fire",
+          "label": "火山与熔岩",
+          "hint": "火山喷发，或熔岩留下的隧道"
+        },
+        {
+          "id": "water",
+          "label": "流水切割或溶蚀",
+          "hint": "河流切割峡谷，或溶蚀出洞穴和天然桥"
+        }
+      ],
+      "items": [
+        {
+          "id": "stromboli",
+          "label": "斯特龙博利火山（天然灯塔）",
+          "bucketId": "fire",
+          "image": "images/lab/lab-geo7-stromboli.webp",
+          "fact": "它每隔二三分钟喷发一次，夜里像地中海的天然灯塔。"
+        },
+        {
+          "id": "lava",
+          "label": "霹雷摩芝窟（迷路窟）",
+          "bucketId": "fire",
+          "image": "images/lab/lab-geo7-lava.webp",
+          "fact": "这个洞不是水溶成的，而是火熔成的，支洞共有 59 个。"
+        },
+        {
+          "id": "mammoth",
+          "label": "猛犸洞穴（神奇古洞）",
+          "bucketId": "water",
+          "image": "images/lab/lab-geo7-mammoth.webp",
+          "fact": "猛犸洞穴由 255 座溶洞组成，是石灰岩被水溶蚀形成的。"
+        },
+        {
+          "id": "bridge",
+          "label": "虹桥（天然拱门）",
+          "bucketId": "water",
+          "image": "images/lab/lab-geo7-bridge.webp",
+          "fact": "流水把底部岩层掏空，留下上面较硬的岩层，形成天然桥。"
+        }
+      ],
+      "successText": "分对了！斯特龙博利火山和霹雷摩芝窟与火山熔岩有关；猛犸洞穴和虹桥是流水溶蚀或掏空形成的。",
+      "successAudio": "audio/lab-geo-07-st2-ok.mp3",
+      "wrongHint": "火山与熔岩是斯特龙博利火山和霹雷摩芝窟；猛犸洞穴和虹桥属于流水切割或溶蚀。",
+      "wrongAudio": "audio/lab-geo-07-st2-wrong.mp3"
+    }
+  ]
+}

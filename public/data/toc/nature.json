@@ -3955,117 +3955,156 @@
               "id": "nature-geo7-01",
               "title": "悬空彩带——极光",
               "page": 256,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 256,
+              "articleFile": "data/articles/nature-geo7-01.json"
             },
             {
               "id": "nature-geo7-02",
               "title": "缥缈幻景——海市蜃楼",
               "page": 257,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 257,
+              "articleFile": "data/articles/nature-geo7-02.json"
             },
             {
               "id": "nature-geo7-03",
               "title": "空中火球——球形闪电",
               "page": 257,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 257,
+              "articleFile": "data/articles/nature-geo7-03.json"
             },
             {
               "id": "nature-geo7-04",
               "title": "天下奇观——钱塘江涌潮",
               "page": 258,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 258,
+              "articleFile": "data/articles/nature-geo7-04.json"
             },
             {
               "id": "nature-geo7-05",
               "title": "海上“幽灵”——浮沉岛",
               "page": 259,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 259,
+              "articleFile": "data/articles/nature-geo7-05.json"
             },
             {
               "id": "nature-geo7-06",
               "title": "云海光环——峨眉“佛光”",
               "page": 259,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 259,
+              "articleFile": "data/articles/nature-geo7-06.json"
             },
             {
               "id": "nature-geo7-07",
               "title": "三日同辉——假日",
               "page": 259,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 259,
+              "articleFile": "data/articles/nature-geo7-07.json"
             },
             {
               "id": "nature-geo7-08",
               "title": "天然灯塔——斯特龙博利火山",
               "page": 260,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 260,
+              "articleFile": "data/articles/nature-geo7-08.json"
             },
             {
               "id": "nature-geo7-09",
               "title": "神奇古洞——猛犸洞穴",
               "page": 260,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 260,
+              "articleFile": "data/articles/nature-geo7-09.json"
             },
             {
               "id": "nature-geo7-10",
               "title": "天然拱门——虹桥",
               "page": 261,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 261,
+              "articleFile": "data/articles/nature-geo7-10.json"
             },
             {
               "id": "nature-geo7-11",
               "title": "绚丽石树——化石林",
               "page": 261,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 261,
+              "articleFile": "data/articles/nature-geo7-11.json"
             },
             {
               "id": "nature-geo7-12",
               "title": "彩色沙漠——沙漠公园",
               "page": 262,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 262,
+              "articleFile": "data/articles/nature-geo7-12.json"
             },
             {
               "id": "nature-geo7-13",
               "title": "风暴之角——好望角",
               "page": 262,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 262,
+              "articleFile": "data/articles/nature-geo7-13.json"
             },
             {
               "id": "nature-geo7-14",
               "title": "奇异的河——大峡谷",
               "page": 263,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 263,
+              "articleFile": "data/articles/nature-geo7-14.json"
             },
             {
               "id": "nature-geo7-15",
               "title": "别有洞天——霹雷摩芝窟",
               "page": 263,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 263,
+              "articleFile": "data/articles/nature-geo7-15.json"
             },
             {
               "id": "nature-geo7-16",
               "title": "怪声岛——考爱岛",
               "page": 263,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 263,
+              "articleFile": "data/articles/nature-geo7-16.json"
             },
             {
               "id": "nature-geo7-17",
               "title": "世界第一个国家公园——黄石公园",
               "page": 264,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 264,
+              "articleFile": "data/articles/nature-geo7-17.json"
             },
             {
               "id": "nature-geo7-18",
               "title": "大地的伤疤——东非大裂谷",
               "page": 265,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 265,
+              "articleFile": "data/articles/nature-geo7-18.json"
             },
             {
               "id": "nature-geo7-19",
               "title": "企鹅的乐园——多斯巴亚斯角",
               "page": 265,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 265,
+              "articleFile": "data/articles/nature-geo7-19.json"
             }
-          ]
+          ],
+          "labId": "sub-geo-07"
         },
         {
           "id": "sub-geo-08",
