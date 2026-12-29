@@ -99,3 +99,17 @@
 ## 4. 离线语音规范
 - 统一使用免费 `edge-tts`（`zh-CN-XiaoxiaoNeural`）生成 MP3，存放于 `public/audio/{entryId}-{sectionId}.mp3`。
 - **硬性规范**：每个 `section.audio` 的朗读文本必须与该节页面可见的 `heading + paragraphs` 逐字一致，保证小朋友看字听音完全同步。
+
+---
+
+## 5. 小单元巩固互动数据：`public/data/unit-labs/{subId}.json`
+
+每个小单元（对应 `toc/{volumeId}.json` 中的 `subcategories[].id`，如 `sub-env-01`）可配一份巩固互动 JSON：
+
+- `id`: 与 `subcategory.id` 一致（如 `"sub-env-01"`）
+- `title`, `subtitle`, `introText`, `introAudio`
+- `badge`: `{ id, title, icon, congratsText, congratsAudio }`
+- `rounds[]`: 通用互动关卡数组，按 `type` 区分模板：
+  - `type: "classify"`（点选分类归位）：含 `buckets[{ id, label, hint, color }]`、`items[{ id, label, bucketId, correctText, wrongHint }]`、`successText`、`successAudio`
+  - `type: "order"`（链条/层级排序）：含 `directionLabel`、`correctOrder: string[]`、`items[{ id, label }]`、`wrongText`、`wrongAudio`、`successText`、`successAudio`
+- 所有语音统一由 `scripts/gen_audio.py` 用免费 `edge-tts` 生成到 `public/audio/lab-{subId}-*.mp3`。

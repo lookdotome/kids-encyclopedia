@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Offline edge-tts (zh-CN-XiaoxiaoNeural) audio generator for kids-encyclopedia.
-Generates exact word-for-word MP3s for every section, scienceUpdate, and quiz
-across all public/data/articles/*.json into public/audio/.
+Generates exact word-for-word MP3s for:
+  1) public/data/articles/*.json (sections, scienceUpdates, quiz)
+  2) public/data/unit-labs/*.json (intro, badge congrats, round instructions & feedback)
 """
 import asyncio
 import json
@@ -21,6 +22,7 @@ VOICE = "zh-CN-XiaoxiaoNeural"
 RATE = "-6%"
 ROOT = Path(__file__).resolve().parent.parent
 ART_DIR = ROOT / "public/data/articles"
+LAB_DIR = ROOT / "public/data/unit-labs"
 OUT_DIR = ROOT / "public/audio"
 
 
@@ -55,6 +57,22 @@ async def main():
             if q.get("audio"):
                 spoken = f"趣味问答：{q['question']}。解析：{q['explanation']}"
                 jobs.append((spoken, ROOT / "public" / q["audio"]))
+
+    if LAB_DIR.exists():
+        for f in sorted(LAB_DIR.glob("*.json")):
+            lab = json.loads(f.read_text(encoding="utf-8"))
+            if lab.get("introAudio") and lab.get("introText"):
+                jobs.append((lab["introText"], ROOT / "public" / lab["introAudio"]))
+            badge = lab.get("badge", {})
+            if badge.get("congratsAudio") and badge.get("congratsText"):
+                jobs.append((badge["congratsText"], ROOT / "public" / badge["congratsAudio"]))
+            for r in lab.get("rounds", []):
+                if r.get("instructionAudio") and r.get("instruction"):
+                    jobs.append((r["instruction"], ROOT / "public" / r["instructionAudio"]))
+                if r.get("successAudio") and r.get("successText"):
+                    jobs.append((r["successText"], ROOT / "public" / r["successAudio"]))
+                if r.get("wrongAudio") and r.get("wrongText"):
+                    jobs.append((r["wrongText"], ROOT / "public" / r["wrongAudio"]))
 
     sem = asyncio.Semaphore(5)
     async def worker(t, p):

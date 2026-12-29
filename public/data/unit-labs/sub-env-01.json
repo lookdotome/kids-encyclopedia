@@ -1,0 +1,115 @@
+{
+  "id": "sub-env-01",
+  "volumeId": "nature",
+  "categoryId": "cat-human-env",
+  "title": "第 1 单元巩固工坊 · 生命与自然环境",
+  "subtitle": "完成 3 个小挑战，点亮「生态小管家」徽章",
+  "introText": "欢迎来到生命与自然环境巩固工坊！完成下面三关小挑战，就能点亮本单元的生态小管家徽章。",
+  "introAudio": "audio/lab-sub-env-01-intro.mp3",
+  "badge": {
+    "id": "badge-sub-env-01",
+    "title": "生态小管家",
+    "icon": "🌿",
+    "congratsText": "太棒了！你已经掌握了生态系统、食物链和能量金字塔的秘密，获得生态小管家徽章！",
+    "congratsAudio": "audio/lab-sub-env-01-win.mp3"
+  },
+  "rounds": [
+    {
+      "id": "r1",
+      "type": "classify",
+      "title": "第 1 关：生态角色大归位",
+      "instruction": "想一想原书第 3 页的内容，把下面的自然成员分别点选放进生产者、消费者或分解者里。",
+      "instructionAudio": "audio/lab-sub-env-01-r1-inst.mp3",
+      "buckets": [
+        { "id": "producer", "label": "生产者", "hint": "靠光合作用制造有机物", "color": "#34C759" },
+        { "id": "consumer", "label": "消费者", "hint": "直接或间接吃其他生物", "color": "#FF9500" },
+        { "id": "decomposer", "label": "分解者", "hint": "分解残体归还无机物", "color": "#007AFF" }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "绿色大树",
+          "bucketId": "producer",
+          "correctText": "答对了！绿色大树靠叶绿素进行光合作用，是生态系统的生产者。",
+          "wrongHint": "再想想：大树能自己利用阳光制造养分，它属于哪一类？"
+        },
+        {
+          "id": "i2",
+          "label": "池塘水草",
+          "bucketId": "producer",
+          "correctText": "答对了！水草和藻类都能进行光合作用，为池塘提供食物和能量。",
+          "wrongHint": "提示：池塘里的水草是靠太阳能自己制造有机物的。"
+        },
+        {
+          "id": "i3",
+          "label": "蚱蜢",
+          "bucketId": "consumer",
+          "correctText": "答对了！蚱蜢直接吃绿色植物，是一级消费者。",
+          "wrongHint": "提示：蚱蜢自己不能制造食物，只能吃草生活。"
+        },
+        {
+          "id": "i4",
+          "label": "青蛙",
+          "bucketId": "consumer",
+          "correctText": "答对了！青蛙捕食草食昆虫，是二级消费者。",
+          "wrongHint": "提示：青蛙靠吃害虫和其他小动物为生，属于消费者。"
+        },
+        {
+          "id": "i5",
+          "label": "土壤细菌",
+          "bucketId": "decomposer",
+          "correctText": "答对了！土壤细菌是大自然的清洁工，能把动植物残体分解成无机物。",
+          "wrongHint": "提示：一万平方米农田土壤里有八公斤细菌，专门负责分解残体。"
+        },
+        {
+          "id": "i6",
+          "label": "蚯蚓与真菌",
+          "bucketId": "decomposer",
+          "correctText": "答对了！它们能把枯叶和残体分解归还给土壤，属于分解者。",
+          "wrongHint": "提示：枯枝落叶堆在土里不会越积越高，全靠这些清洁工分解。"
+        }
+      ],
+      "successText": "第一关过关！生产者、消费者和分解者分工协作，生态系统才能不停运转。",
+      "successAudio": "audio/lab-sub-env-01-r1-ok.mp3"
+    },
+    {
+      "id": "r2",
+      "type": "order",
+      "title": "第 2 关：拼出捕食食物链",
+      "instruction": "按吃与被吃的顺序，从最基础的植物开始，依次点选拼出原书第 3 页的捕食性食物链。",
+      "instructionAudio": "audio/lab-sub-env-01-r2-inst.mp3",
+      "directionLabel": "从起点（植物）到终点（顶级捕食者）",
+      "correctOrder": ["o1", "o2", "o3", "o4", "o5"],
+      "items": [
+        { "id": "o1", "label": "青草" },
+        { "id": "o2", "label": "蝗虫" },
+        { "id": "o3", "label": "青蛙" },
+        { "id": "o4", "label": "蛇" },
+        { "id": "o5", "label": "老鹰" }
+      ],
+      "wrongText": "顺序还差一点哦！想想看：谁吃青草？谁又会捕食蝗虫和青蛙？",
+      "wrongAudio": "audio/lab-sub-env-01-r2-err.mp3",
+      "successText": "太准了！青草、蝗虫、青蛙、蛇、老鹰，正好五个营养级，能量沿食物链逐级减少。",
+      "successAudio": "audio/lab-sub-env-01-r2-ok.mp3"
+    },
+    {
+      "id": "r3",
+      "type": "order",
+      "title": "第 3 关：搭出生物能量金字塔",
+      "instruction": "按原书第 6 页的百分之十能量传递规律，从最底层（重量最大）到最顶层，依次排好池塘能量金字塔。",
+      "instructionAudio": "audio/lab-sub-env-01-r3-inst.mp3",
+      "directionLabel": "从金字塔底层（500 公斤）到顶层（0.5 公斤）",
+      "correctOrder": ["p1", "p2", "p3", "p4"],
+      "items": [
+        { "id": "p1", "label": "500 公斤浮游植物" },
+        { "id": "p2", "label": "50 公斤浮游动物" },
+        { "id": "p3", "label": "5 公斤鱼" },
+        { "id": "p4", "label": "增加 0.5 公斤体重" }
+      ],
+      "wrongText": "再检查一下重量哦！能量每往上一级大约只剩十分之一，越底层越重。",
+      "wrongAudio": "audio/lab-sub-env-01-r3-err.mp3",
+      "successText": "完美通关！每往上一级只传递约百分之十的能量，这也是古人说一山不容二虎的科学道理。",
+      "successAudio": "audio/lab-sub-env-01-r3-ok.mp3"
+    }
+  ]
+}
