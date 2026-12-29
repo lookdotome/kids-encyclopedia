@@ -111,6 +111,7 @@ export interface LabClassifyStage {
   items: Array<{
     id: string;
     label: string;
+    image?: string;
     bucketId: string;
     fact: string;
   }>;
@@ -126,7 +127,7 @@ export interface LabSequenceStage {
   title: string;
   instruction: string;
   audio?: string;
-  steps: Array<{ id: string; label: string; note?: string }>;
+  steps: Array<{ id: string; label: string; image?: string; note?: string }>;
   successText: string;
   successAudio?: string;
   wrongHint: string;

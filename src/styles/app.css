@@ -2037,3 +2037,38 @@ button, .pill-btn, .vol-tab, .spread-tab, .lab-chip, .lab-bucket {
   border-top: 1px solid var(--line);
   flex-shrink: 0;
 }
+
+
+/* 巩固工坊图文卡片样式（纯白底 DK 缩略图 + 标签） */
+.lab-chip.has-img {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-width: 96px;
+  padding: 8px 10px;
+}
+
+.lab-chip-img {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  border-radius: 10px;
+  background: #ffffff;
+  padding: 3px;
+  border: 1px solid #e4ecf6;
+}
+
+.lab-chip.selected .lab-chip-img {
+  border-color: rgba(255, 255, 255, 0.7);
+}
+
+.lab-slot-img {
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: #ffffff;
+  padding: 2px;
+}

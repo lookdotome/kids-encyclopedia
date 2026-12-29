@@ -232,10 +232,11 @@ export const UnitLabModal: React.FC<Props> = ({ open, lab, alreadyCompleted, onC
                       {remaining.map((it) => (
                         <button
                           key={it.id}
-                          className={`lab-chip ${activeId === it.id ? 'selected' : ''}`}
+                          className={`lab-chip ${it.image ? 'has-img' : ''} ${activeId === it.id ? 'selected' : ''}`}
                           onClick={() => setSelectedItemId(it.id)}
                         >
-                          {it.label}
+                          {it.image && <img className="lab-chip-img" src={`./${it.image}`} alt={it.label} />}
+                          <span>{it.label}</span>
                         </button>
                       ))}
                       {remaining.length === 0 && (
@@ -284,6 +285,7 @@ export const UnitLabModal: React.FC<Props> = ({ open, lab, alreadyCompleted, onC
                       return (
                         <div key={idx} className={`lab-slot ${step ? 'filled' : ''}`}>
                           <span className="lab-slot-num">{idx + 1}</span>
+                          {step?.image && <img className="lab-slot-img" src={`./${step.image}`} alt={step.label} />}
                           <span>{step ? step.label : '待选择'}</span>
                         </div>
                       );
@@ -294,12 +296,13 @@ export const UnitLabModal: React.FC<Props> = ({ open, lab, alreadyCompleted, onC
                     {shuffledSteps.map((s) => (
                       <button
                         key={s.id}
-                        className="lab-chip"
+                        className={`lab-chip ${s.image ? 'has-img' : ''}`}
                         disabled={pickedIds.includes(s.id) || !!doneStages[stageIdx]}
                         style={{ opacity: pickedIds.includes(s.id) ? 0.35 : 1 }}
                         onClick={() => handlePickStep(stage, s.id)}
                       >
-                        {s.label}
+                        {s.image && <img className="lab-chip-img" src={`./${s.image}`} alt={s.label} />}
+                        <span>{s.label}</span>
                       </button>
                     ))}
                   </div>
