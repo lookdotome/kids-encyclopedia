@@ -206,7 +206,7 @@ export const VolumeView: React.FC<Props> = ({
                     {sub.id === 'sub-env-01' && (
                       <button className="unit-lab-banner" onClick={() => onOpenUnitLab(sub.id)}>
                         <div>
-                          <div style={{ fontSize: 12, fontWeight: 800, color: '#9c6306', marginBottom: 4 }}>
+                          <div style={{ fontSize: 12, fontWeight: 800, color: '#1a6fd4', marginBottom: 4 }}>
                             {completedLabIds.includes(sub.id) ? '✓ 已通关 · 获得「生态平衡小卫士」徽章' : '本小单元巩固互动 · 3 关小挑战'}
                           </div>
                           <div style={{ fontSize: 17, fontWeight: 900 }}>

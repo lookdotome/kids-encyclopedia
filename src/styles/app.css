@@ -1675,3 +1675,225 @@ button, .pill-btn, .vol-tab, .spread-tab, .lab-chip, .lab-bucket {
   color: #162433;
   white-space: nowrap;
 }
+
+/* ===== 精装对开实体书外观 + GPU 加速 3D 翻书动画 ===== */
+.book-cover {
+  flex: 1;
+  min-height: 0;
+  padding: 6px 10px 8px;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #1b3f6b 0%, #24558d 50%, #1b3f6b 100%);
+  box-shadow:
+    0 16px 38px rgba(17, 42, 74, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  display: flex;
+  perspective: 2200px;
+}
+
+.book-spread {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 46% 1fr;
+  background: #ffffff;
+  border-radius: 15px;
+  /* 左右外侧叠层书页厚度感 */
+  box-shadow:
+    -3px 0 0 #f4f7fc,
+    -5px 0 0 #d5e1ef,
+    -7px 0 0 #f8fbff,
+    3px 0 0 #f4f7fc,
+    5px 0 0 #d5e1ef,
+    7px 0 0 #f8fbff,
+    0 3px 10px rgba(20, 42, 70, 0.14);
+  overflow: hidden;
+  transform-style: preserve-3d;
+}
+
+.book-page {
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  position: relative;
+}
+
+.book-page-left {
+  padding: 12px 22px 10px 16px;
+  gap: 8px;
+  background: linear-gradient(90deg, #ffffff 91%, #eef3fa 97%, #dde6f2 100%);
+}
+
+.book-page-right {
+  padding: 12px 18px 10px 24px;
+  background: linear-gradient(270deg, #ffffff 92%, #f1f5fb 98%, #e2eaf5 100%);
+  overflow: hidden;
+}
+
+.book-spine {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 46%;
+  width: 24px;
+  transform: translateX(-50%);
+  pointer-events: none;
+  z-index: 6;
+  background: linear-gradient(
+    90deg,
+    rgba(22, 46, 78, 0) 0%,
+    rgba(22, 46, 78, 0.1) 44%,
+    rgba(22, 46, 78, 0.22) 50%,
+    rgba(22, 46, 78, 0.08) 57%,
+    rgba(22, 46, 78, 0) 100%
+  );
+}
+
+.book-page-left .spread-figure-card {
+  border: 1px solid #e4ecf6;
+  box-shadow: none;
+  padding: 6px;
+}
+
+.book-page-left .spread-figure-card img {
+  height: 280px;
+}
+
+.book-page-left .spread-info-card {
+  border: 1px solid #e4ecf6;
+  background: #f8fbff;
+  box-shadow: none;
+}
+
+.book-page-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--muted);
+  flex-shrink: 0;
+}
+
+.book-page-num {
+  font-size: 12px;
+  font-weight: 800;
+  color: #5b728d;
+  letter-spacing: 0.03em;
+}
+
+/* 3D 翻页纸叶动画（纯 GPU 加速） */
+.book-flip-leaf {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  z-index: 20;
+  pointer-events: none;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+.book-flip-leaf.flip-next {
+  left: 46%;
+  width: 54%;
+  transform-origin: left center;
+  animation: bookTurnNext 0.44s cubic-bezier(0.32, 0.04, 0.18, 1) forwards;
+}
+
+.book-flip-leaf.flip-prev {
+  left: 0;
+  width: 46%;
+  transform-origin: right center;
+  animation: bookTurnPrev 0.44s cubic-bezier(0.32, 0.04, 0.18, 1) forwards;
+}
+
+.book-flip-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  background: linear-gradient(90deg, #e7eef8 0%, #ffffff 14%, #ffffff 88%, #eef4fc 100%);
+  box-shadow: 0 10px 30px rgba(18, 40, 70, 0.22);
+}
+
+.book-flip-back {
+  transform: rotateY(180deg);
+  background: linear-gradient(270deg, #e7eef8 0%, #f8fbff 18%, #ffffff 90%, #eef4fc 100%);
+}
+
+@keyframes bookTurnNext {
+  0% {
+    transform: rotateY(0deg);
+    box-shadow: -8px 0 24px rgba(18, 40, 70, 0.16);
+  }
+  50% {
+    transform: rotateY(-92deg);
+    box-shadow: -20px 0 42px rgba(18, 40, 70, 0.28);
+  }
+  100% {
+    transform: rotateY(-180deg);
+    box-shadow: 6px 0 16px rgba(18, 40, 70, 0.08);
+  }
+}
+
+@keyframes bookTurnPrev {
+  0% {
+    transform: rotateY(0deg);
+    box-shadow: 8px 0 24px rgba(18, 40, 70, 0.16);
+  }
+  50% {
+    transform: rotateY(92deg);
+    box-shadow: 20px 0 42px rgba(18, 40, 70, 0.28);
+  }
+  100% {
+    transform: rotateY(180deg);
+    box-shadow: -6px 0 16px rgba(18, 40, 70, 0.08);
+  }
+}
+
+/* 手机端退回轻量单栏滑页 */
+@media (max-width: 1023px) {
+  .book-cover {
+    padding: 0;
+    background: transparent;
+    box-shadow: none;
+    perspective: none;
+  }
+  .book-spread {
+    grid-template-columns: 1fr;
+    box-shadow: var(--shadow-card);
+    border: 1px solid var(--line);
+    overflow: visible;
+  }
+  .book-spine,
+  .book-page-foot,
+  .book-flip-leaf {
+    display: none;
+  }
+  .book-page-left,
+  .book-page-right {
+    padding: 12px;
+    background: #ffffff;
+    overflow: visible;
+  }
+  .book-page-left .spread-figure-card img {
+    height: auto;
+    max-height: 260px;
+  }
+  .book-cover.turning-next .book-spread {
+    animation: mobileSlideNext 0.28s ease;
+  }
+  .book-cover.turning-prev .book-spread {
+    animation: mobileSlidePrev 0.28s ease;
+  }
+  @keyframes mobileSlideNext {
+    0% { opacity: 0.7; transform: translateX(18px); }
+    100% { opacity: 1; transform: translateX(0); }
+  }
+  @keyframes mobileSlidePrev {
+    0% { opacity: 0.7; transform: translateX(-18px); }
+    100% { opacity: 1; transform: translateX(0); }
+  }
+}
