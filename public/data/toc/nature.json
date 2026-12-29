@@ -2186,63 +2186,84 @@
               "id": "nature-earth6-01",
               "title": "宝石之王金刚石",
               "page": 143,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 143,
+              "articleFile": "data/articles/nature-earth6-01.json"
             },
             {
               "id": "nature-earth6-02",
               "title": "红宝石和蓝宝石",
               "page": 144,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 144,
+              "articleFile": "data/articles/nature-earth6-02.json"
             },
             {
               "id": "nature-earth6-03",
               "title": "翠绿透明的祖母绿",
               "page": 144,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 144,
+              "articleFile": "data/articles/nature-earth6-03.json"
             },
             {
               "id": "nature-earth6-04",
               "title": "晶莹纯洁的水晶",
               "page": 145,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 145,
+              "articleFile": "data/articles/nature-earth6-04.json"
             },
             {
               "id": "nature-earth6-05",
               "title": "纹理精美的玛瑙",
               "page": 145,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 145,
+              "articleFile": "data/articles/nature-earth6-05.json"
             },
             {
               "id": "nature-earth6-06",
               "title": "温润坚韧的玉",
               "page": 146,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 146,
+              "articleFile": "data/articles/nature-earth6-06.json"
             },
             {
               "id": "nature-earth6-07",
               "title": "闪光的金绿猫眼石",
               "page": 146,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 146,
+              "articleFile": "data/articles/nature-earth6-07.json"
             },
             {
               "id": "nature-earth6-08",
               "title": "透明色美的碧玺",
               "page": 147,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 147,
+              "articleFile": "data/articles/nature-earth6-08.json"
             },
             {
               "id": "nature-earth6-09",
               "title": "色形似松的绿松石",
               "page": 147,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 147,
+              "articleFile": "data/articles/nature-earth6-09.json"
             },
             {
               "id": "nature-earth6-10",
               "title": "变色多端的欧泊",
               "page": 148,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 148,
+              "articleFile": "data/articles/nature-earth6-10.json"
             }
-          ]
+          ],
+          "labId": "sub-earth-06"
         },
         {
           "id": "sub-earth-07",

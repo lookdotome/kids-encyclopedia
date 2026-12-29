@@ -1,0 +1,109 @@
+{
+  "id": "sub-earth-06",
+  "subcategoryId": "sub-earth-06",
+  "title": "第 6 小单元巩固工坊：璀璨的宝石",
+  "subtitle": "完成 2 个宝石鉴赏小挑战，排一排宝石硬度冠军榜、分清“世界五大珍贵宝石”与“二氧化硅宝石家族”！",
+  "badgeName": "璀璨宝石鉴赏家",
+  "stages": [
+    {
+      "id": "st-gem-hardness",
+      "type": "sequence",
+      "title": "第 1 关：宝石硬度“从温和到无敌”排行榜",
+      "instruction": "把下面 4 种常见宝石按**硬度从低到高**依次点亮，看看谁最娇嫩怕磕、谁是自然界无敌硬汉！",
+      "audio": "audio/lab-earth-06-st1.mp3",
+      "steps": [
+        {
+          "id": "gh1",
+          "label": "1. 绿松石 / 欧泊（含水娇嫩，怕干怕磕，硬度约 5–6）",
+          "image": "images/lab/lab-earth6-turquoise.webp"
+        },
+        {
+          "id": "gh2",
+          "label": "2. 水晶 / 碧玺（比玻璃更硬的六方晶体，硬度约 7）",
+          "image": "images/lab/lab-earth6-quartz.webp"
+        },
+        {
+          "id": "gh3",
+          "label": "3. 红宝石 / 蓝宝石（刚玉家族硬度老二，硬度 9）",
+          "image": "images/lab/lab-earth6-ruby.webp"
+        },
+        {
+          "id": "gh4",
+          "label": "4. 金刚石 / 钻石（自然界硬度满分冠军，硬度 10）",
+          "image": "images/lab/lab-earth6-diamond.webp"
+        }
+      ],
+      "successText": "全对啦！绿松石/欧泊 → 水晶/碧玺 → 红蓝宝石刚玉 → 硬度满分的宝石之王金刚石！",
+      "successAudio": "audio/lab-earth-06-st1-ok.mp3",
+      "wrongHint": "按硬度由低到高排：含水娇嫩的绿松石/欧泊 → 水晶/碧玺 → 红蓝宝石（仅次金刚石） → 宝石之王金刚石！",
+      "wrongAudio": "audio/lab-earth-06-st1-wrong.mp3"
+    },
+    {
+      "id": "st-big5-vs-silica",
+      "type": "classify",
+      "title": "第 2 关：世界五大珍贵宝石 vs 二氧化硅变身家族",
+      "instruction": "把下面 6 种璀璨宝石分别放进「世界五大珍贵宝石」和「二氧化硅变身家族」两个珠宝柜吧！",
+      "audio": "audio/lab-earth-06-st2.mp3",
+      "buckets": [
+        {
+          "id": "big5",
+          "label": "世界五大珍贵宝石",
+          "hint": "金刚石、红/蓝宝石、祖母绿、金绿猫眼石"
+        },
+        {
+          "id": "silica",
+          "label": "二氧化硅变身家族",
+          "hint": "同为二氧化硅却变出水晶、玛瑙与欧泊"
+        }
+      ],
+      "items": [
+        {
+          "id": "emerald",
+          "label": "哥伦比亚名产翠绿祖母绿",
+          "bucketId": "big5",
+          "image": "images/lab/lab-earth6-emerald.webp",
+          "fact": "祖母绿是绿柱石极品，与钻石、红蓝宝、猫眼石并称五大珍贵宝石！"
+        },
+        {
+          "id": "catseye",
+          "label": "闪动神奇活光的金绿猫眼石",
+          "bucketId": "big5",
+          "image": "images/lab/lab-earth6-catseye.webp",
+          "fact": "金绿猫眼石是唯一能直接叫“猫眼”的五大珍贵宝石成员！"
+        },
+        {
+          "id": "sapphire",
+          "label": "含钛呈蔚蓝的星光蓝宝石",
+          "bucketId": "big5",
+          "image": "images/lab/lab-earth6-sapphire.webp",
+          "fact": "蓝宝石与红宝石同属刚玉，同列世界五大珍贵宝石！"
+        },
+        {
+          "id": "crystal",
+          "label": "居里兄弟压出电的六方水晶",
+          "bucketId": "silica",
+          "image": "images/lab/lab-earth6-crystal.webp",
+          "fact": "水晶是透明单晶二氧化硅，压电效应支撑现代手表和卫星！"
+        },
+        {
+          "id": "agate",
+          "label": "火山气孔缠丝彩纹玛瑙",
+          "bucketId": "silica",
+          "image": "images/lab/lab-earth6-agate.webp",
+          "fact": "玛瑙是二氧化硅胶体层层沉淀而成，南京雨花石也是它！"
+        },
+        {
+          "id": "opal",
+          "label": "纳米硅球衍射彩虹的欧泊",
+          "bucketId": "silica",
+          "image": "images/lab/lab-earth6-opal.webp",
+          "fact": "欧泊是含水二氧化硅纳米微球方阵，能把白光变出整道彩虹！"
+        }
+      ],
+      "successText": "太棒了！你已经认全了世界五大珍贵宝石，也看穿了二氧化硅的“七十二变”！",
+      "successAudio": "audio/lab-earth-06-st2-ok.mp3",
+      "wrongHint": "分一分：祖母绿、猫眼石、蓝宝石属于世界五大珍贵宝石；水晶、玛瑙、欧泊都是二氧化硅家族的亲戚！",
+      "wrongAudio": "audio/lab-earth-06-st2-wrong.mp3"
+    }
+  ]
+}
