@@ -1,34 +1,35 @@
-/* 好奇星球式温暖科普博物风视觉变量（iPad 1180×820 为主，完整兼容手机 375px） */
+/* 清爽明亮 iPad 原生百科 App 视觉变量（纯白卡片 + 浅天空蓝底，零发黄/米褐） */
 :root {
-  --paper: #f8f6ee;
-  --paper-deep: #f1ecdd;
+  --paper: #f2f6fb;
+  --paper-deep: #e6eef7;
   --card: #ffffff;
-  --card-warm: #fffdf8;
-  --mist: #eaf4df;
-  --paint: #b9df9a;
-  --sand: #f3e7cf;
-  --sand-soft: #faf3e4;
-  --line: #e2dccb;
-  --line-strong: #cfc6b0;
+  --card-warm: #f8fbff;
+  --mist: #e7f6ee;
+  --paint: #bae6fd;
+  --sand: #e8f2ff;
+  --sand-soft: #f2f7ff;
+  --line: #dbe5f0;
+  --line-strong: #c0d1e4;
 
-  --ink: #1f3340;
-  --ink-soft: #4a5e6b;
-  --muted: #73848f;
+  --ink: #162433;
+  --ink-soft: #3a4f66;
+  --muted: #647991;
 
-  --deep: #2f5e36;
-  --green: #349849;
-  --green-bg: #e7f6ea;
-  --blue: #2374c7;
-  --blue-bg: #e8f2fd;
-  --terra: #c8704a;
-  --terra-bg: #fbefe8;
-  --gold: #d99b26;
-  --gold-bg: #fdf5df;
-  --purple: #7d52b8;
-  --purple-bg: #f3ecfc;
+  --brand: #1a6fd4;
+  --deep: #1a6fd4;
+  --green: #198754;
+  --green-bg: #e7f6ee;
+  --blue: #1a6fd4;
+  --blue-bg: #eaf3ff;
+  --terra: #e05a3f;
+  --terra-bg: #fff0ec;
+  --gold: #0ea5e9;
+  --gold-bg: #e6f6ff;
+  --purple: #6d4aff;
+  --purple-bg: #f1edff;
 
-  --shadow-card: 0 6px 20px rgba(42, 54, 42, 0.07);
-  --shadow-hover: 0 10px 26px rgba(42, 54, 42, 0.12);
+  --shadow-card: 0 6px 20px rgba(22, 36, 51, 0.06);
+  --shadow-hover: 0 10px 26px rgba(22, 36, 51, 0.11);
   --radius-xl: 22px;
   --radius-lg: 18px;
   --radius-md: 13px;
