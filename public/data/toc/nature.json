@@ -1822,39 +1822,52 @@
               "id": "nature-earth2-01",
               "title": "地质年代",
               "page": 116,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 116,
+              "articleFile": "data/articles/nature-earth2-01.json"
             },
             {
               "id": "nature-earth2-02",
               "title": "地壳的变迁",
               "page": 117,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 117,
+              "articleFile": "data/articles/nature-earth2-02.json"
             },
             {
               "id": "nature-earth2-03",
               "title": "三次大冰期",
               "page": 117,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 117,
+              "articleFile": "data/articles/nature-earth2-03.json"
             },
             {
               "id": "nature-earth2-04",
               "title": "大陆在漂移",
               "page": 118,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 118,
+              "articleFile": "data/articles/nature-earth2-04.json"
             },
             {
               "id": "nature-earth2-05",
               "title": "海底在扩张",
               "page": 119,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 119,
+              "articleFile": "data/articles/nature-earth2-05.json"
             },
             {
               "id": "nature-earth2-06",
               "title": "板块在运动",
               "page": 120,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 120,
+              "articleFile": "data/articles/nature-earth2-06.json"
             }
-          ]
+          ],
+          "labId": "sub-earth-02"
         },
         {
           "id": "sub-earth-03",

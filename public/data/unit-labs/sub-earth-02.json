@@ -1,0 +1,109 @@
+{
+  "id": "sub-earth-02",
+  "subcategoryId": "sub-earth-02",
+  "title": "第 2 小单元巩固工坊：地壳的变迁",
+  "subtitle": "完成 2 个大地演化小挑战，玩转地质年代与板块大漂移！",
+  "badgeName": "板块漂移小探险家",
+  "stages": [
+    {
+      "id": "st-geo-eras",
+      "type": "sequence",
+      "title": "第 1 关：穿越 46 亿年地质年代阶梯",
+      "instruction": "按从最古老到最近的地质时间顺序，依次点亮地球生命演化的 4 个大时代吧！",
+      "audio": "audio/lab-earth-02-st1.mp3",
+      "steps": [
+        {
+          "id": "e1",
+          "label": "1. 太古代（约 38 亿年前，原始细菌诞生）",
+          "image": "images/lab/lab-earth2-archean.webp"
+        },
+        {
+          "id": "e2",
+          "label": "2. 古生代（三叶虫、鱼类与两栖动物登场）",
+          "image": "images/lab/lab-earth2-paleozoic.webp"
+        },
+        {
+          "id": "e3",
+          "label": "3. 中生代（三叠/侏罗/白垩纪，恐龙与鱼龙称霸）",
+          "image": "images/lab/lab-earth2-mesozoic.webp"
+        },
+        {
+          "id": "e4",
+          "label": "4. 新生代（哺乳动物繁盛与人类时代）",
+          "image": "images/lab/lab-earth2-cenozoic.webp"
+        }
+      ],
+      "successText": "太厉害了！太古代 → 古生代 → 中生代 → 新生代，你已经把 46 亿年地球史串成一条清晰时间线啦！",
+      "successAudio": "audio/lab-earth-02-st1-ok.mp3",
+      "wrongHint": "按生命从简单到高级排哦：太古代原始细菌 → 古生代三叶虫鱼类 → 中生代恐龙 → 新生代哺乳动物与人类！",
+      "wrongAudio": "audio/lab-earth-02-st1-wrong.mp3"
+    },
+    {
+      "id": "st-plate-actions",
+      "type": "classify",
+      "title": "第 2 关：板块“张裂分离” vs “碰撞俯冲”",
+      "instruction": "把下面 6 个震撼的地球奇观，分进「板块分离/海底扩张」和「板块碰撞/挤压冰雕」两个动力车间！",
+      "audio": "audio/lab-earth-02-st2.mp3",
+      "buckets": [
+        {
+          "id": "spread",
+          "label": "板块张裂与海底扩张",
+          "hint": "岩浆涌出、裂谷张开、新海洋变宽"
+        },
+        {
+          "id": "collide",
+          "label": "板块碰撞与山海剧变",
+          "hint": "两板相撞挤高山、俯冲扎海沟"
+        }
+      ],
+      "items": [
+        {
+          "id": "ridge",
+          "label": "不断吐出新海底的洋中脊",
+          "bucketId": "spread",
+          "image": "images/lab/lab-earth2-ridge.webp",
+          "fact": "软流层岩浆从洋中脊裂缝涌出，把海底不断推向两侧！"
+        },
+        {
+          "id": "atlantic",
+          "label": "越变越宽的大西洋",
+          "bucketId": "spread",
+          "image": "images/lab/lab-earth2-atlantic.webp",
+          "fact": "美洲与欧非板块分离张裂，让大西洋每年变宽约 2 厘米！"
+        },
+        {
+          "id": "rift",
+          "label": "不断扩张的东非大裂谷",
+          "bucketId": "spread",
+          "image": "images/lab/lab-earth2-rift.webp",
+          "fact": "东非大裂谷正是大陆板块正在分裂张开的壮观现场！"
+        },
+        {
+          "id": "himalaya",
+          "label": "3000 万年前隆起的喜马拉雅山",
+          "bucketId": "collide",
+          "image": "images/lab/lab-earth2-himalaya.webp",
+          "fact": "印度板块向北猛撞亚欧板块，把古海挤成了世界屋脊！"
+        },
+        {
+          "id": "trench",
+          "label": "西太平洋万米深海沟",
+          "bucketId": "collide",
+          "image": "images/lab/lab-earth2-trench.webp",
+          "fact": "大洋板块碰撞时斜插进另一板块底部回熔，形成深邃海沟！"
+        },
+        {
+          "id": "yanshan",
+          "label": "崛起太行/天山的燕山造山运动",
+          "bucketId": "collide",
+          "image": "images/lab/lab-earth2-yanshan.webp",
+          "fact": "中生代强烈地壳挤压运动塑造了中国南北连片与名山！"
+        }
+      ],
+      "successText": "全对通关！你已经掌握了地球大陆漂移、海底扩张和板块运动的全部动力密码！",
+      "successAudio": "audio/lab-earth-02-st2-ok.mp3",
+      "wrongHint": "想想看：洋中脊、大西洋、东非大裂谷是板块拉开；喜马拉雅山、深海沟、燕山造山是板块相撞挤压！",
+      "wrongAudio": "audio/lab-earth-02-st2-wrong.mp3"
+    }
+  ]
+}
