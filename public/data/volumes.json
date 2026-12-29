@@ -1,0 +1,45 @@
+{
+  "volumes": [
+    {
+      "id": "nature",
+      "title": "自然·环境",
+      "subtitle": "从浩瀚宇宙、蓝星地球到恐龙、动植物与生态保护",
+      "accent": "#34C759",
+      "accentBg": "rgba(52, 199, 89, 0.14)",
+      "tocFile": "data/toc/nature.json",
+      "status": "active",
+      "plannedEntries": 157,
+      "readyEntries": 11
+    },
+    {
+      "id": "science",
+      "title": "科学·技术",
+      "subtitle": "数理化奥秘、工程机械、能源通信与现代航天科技",
+      "accent": "#007AFF",
+      "accentBg": "rgba(0, 122, 255, 0.12)",
+      "tocFile": "data/toc/science.json",
+      "status": "coming",
+      "plannedEntries": 310
+    },
+    {
+      "id": "society",
+      "title": "人类·社会",
+      "subtitle": "人体奥秘、世界地理、历史文明与社会生活",
+      "accent": "#FF9500",
+      "accentBg": "rgba(255, 149, 0, 0.14)",
+      "tocFile": "data/toc/society.json",
+      "status": "coming",
+      "plannedEntries": 300
+    },
+    {
+      "id": "culture",
+      "title": "文化·艺术",
+      "subtitle": "文学神话、音乐绘画、建筑雕塑与体育世界",
+      "accent": "#AF52DE",
+      "accentBg": "rgba(175, 82, 222, 0.12)",
+      "tocFile": "data/toc/culture.json",
+      "status": "coming",
+      "plannedEntries": 290
+    }
+  ]
+}

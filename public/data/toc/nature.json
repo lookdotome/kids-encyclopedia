@@ -1,0 +1,1958 @@
+{
+  "volumeId": "nature",
+  "volumeTitle": "自然·环境",
+  "sourceBook": "中国少年儿童百科全书 · 自然·环境（浙江教育出版社 1991，完整十门类目录 + 2026 科学更新版）",
+  "categories": [
+    {
+      "id": "cat-human-env",
+      "title": "人类与环境",
+      "subtitle": "四大圈层、生态系统、环境污染与拯救地球",
+      "icon": "earth",
+      "subcategories": [
+        {
+          "id": "sub-env-01",
+          "title": "一、生命与自然环境",
+          "entries": [
+            {
+              "id": "nature-env-01",
+              "title": "人类与自然环境",
+              "summary": "我们为什么离不开大气、水、岩石和生物圈",
+              "tags": [
+                "环境",
+                "生物圈",
+                "人类"
+              ],
+              "hasScienceUpdate": true,
+              "status": "ready",
+              "articleFile": "data/articles/nature-env-01.json",
+              "bookPage": 1,
+              "originalPage": 1
+            },
+            {
+              "id": "nature-env-02",
+              "title": "四位一体的自然界",
+              "summary": "大气、水、岩石和生物怎样手拉手运转",
+              "tags": [
+                "四大圈层",
+                "地球系统",
+                "自然界"
+              ],
+              "hasScienceUpdate": true,
+              "status": "ready",
+              "articleFile": "data/articles/nature-env-02.json",
+              "bookPage": 2,
+              "originalPage": 2
+            },
+            {
+              "id": "nature-env-03",
+              "title": "生态系统的组成",
+              "summary": "生产者、消费者和分解者的分工协作",
+              "tags": [
+                "生态系统",
+                "生产者",
+                "分解者"
+              ],
+              "hasScienceUpdate": false,
+              "status": "ready",
+              "articleFile": "data/articles/nature-env-03.json",
+              "bookPage": 3,
+              "originalPage": 3
+            },
+            {
+              "id": "nature-env-04",
+              "title": "食物链与食物网",
+              "summary": "螳螂捕蝉黄雀在后的自然密码",
+              "tags": [
+                "食物链",
+                "食物网",
+                "生态"
+              ],
+              "hasScienceUpdate": true,
+              "status": "ready",
+              "articleFile": "data/articles/nature-env-04.json",
+              "bookPage": 3,
+              "originalPage": 3
+            },
+            {
+              "id": "nature-env-05",
+              "title": "生态平衡的建立",
+              "summary": "大自然神奇的自动调节本领",
+              "tags": [
+                "生态平衡",
+                "自动调节",
+                "保护"
+              ],
+              "hasScienceUpdate": true,
+              "status": "ready",
+              "articleFile": "data/articles/nature-env-05.json",
+              "bookPage": 4,
+              "originalPage": 4
+            },
+            {
+              "id": "nature-env-06",
+              "title": "自然界的物质循环",
+              "summary": "一滴水和一个碳原子的奇幻旅行",
+              "tags": [
+                "物质循环",
+                "碳循环",
+                "水循环"
+              ],
+              "hasScienceUpdate": true,
+              "status": "ready",
+              "articleFile": "data/articles/nature-env-06.json",
+              "bookPage": 5,
+              "originalPage": 5
+            },
+            {
+              "id": "nature-env-07",
+              "title": "生物能量金字塔",
+              "summary": "为什么草原上草很多，而老虎总是很少？",
+              "tags": [
+                "能量金字塔",
+                "十分之一律",
+                "食物链"
+              ],
+              "hasScienceUpdate": false,
+              "status": "ready",
+              "articleFile": "data/articles/nature-env-07.json",
+              "bookPage": 6,
+              "originalPage": 6
+            },
+            {
+              "id": "nature-env-08",
+              "title": "全球性环境污染",
+              "summary": "空气、海洋与气候不分国界",
+              "tags": [
+                "环境污染",
+                "全球变暖",
+                "环保"
+              ],
+              "hasScienceUpdate": true,
+              "status": "ready",
+              "articleFile": "data/articles/nature-env-08.json",
+              "bookPage": 6,
+              "originalPage": 6
+            },
+            {
+              "id": "nature-env-09",
+              "title": "环境异常的效应",
+              "summary": "当温度、酸碱和光热超出生物忍耐极限",
+              "tags": [
+                "环境异常",
+                "热污染",
+                "珊瑚白化"
+              ],
+              "hasScienceUpdate": true,
+              "status": "ready",
+              "articleFile": "data/articles/nature-env-09.json",
+              "bookPage": 7,
+              "originalPage": 7
+            },
+            {
+              "id": "nature-env-10",
+              "title": "有害物质的富集",
+              "summary": "为什么食物链顶端的毒素会被放大成千上万倍？",
+              "tags": [
+                "生物富集",
+                "食物链",
+                "环保"
+              ],
+              "hasScienceUpdate": true,
+              "status": "ready",
+              "articleFile": "data/articles/nature-env-10.json",
+              "bookPage": 7,
+              "originalPage": 7
+            },
+            {
+              "id": "nature-env-11",
+              "title": "世界人口危机",
+              "summary": "从 50 亿到 80 亿，人类怎样与地球和谐共处",
+              "tags": [
+                "世界人口",
+                "可持续发展",
+                "地球承载力"
+              ],
+              "hasScienceUpdate": true,
+              "status": "ready",
+              "articleFile": "data/articles/nature-env-11.json",
+              "bookPage": 8,
+              "originalPage": 8
+            }
+          ]
+        },
+        {
+          "id": "sub-env-02",
+          "title": "二、现代生活环境",
+          "entries": [
+            {
+              "id": "nature-env2-01",
+              "title": "五彩缤纷的世界",
+              "summary": "原书第 9 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "五彩缤纷的世"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 9
+            },
+            {
+              "id": "nature-env2-02",
+              "title": "高楼林立的城市",
+              "summary": "原书第 9 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "高楼林立的城"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 9
+            },
+            {
+              "id": "nature-env2-03",
+              "title": "奔流如潮的汽车",
+              "summary": "原书第 10 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "奔流如潮的汽"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 10
+            },
+            {
+              "id": "nature-env2-04",
+              "title": "无处不在的声音",
+              "summary": "原书第 10 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "无处不在的声"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 10
+            },
+            {
+              "id": "nature-env2-05",
+              "title": "无缝不钻的电磁波",
+              "summary": "原书第 11 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "无缝不钻的电"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 11
+            },
+            {
+              "id": "nature-env2-06",
+              "title": "能源利用与热岛现象",
+              "summary": "原书第 12 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "能源利用与热"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 12
+            },
+            {
+              "id": "nature-env2-07",
+              "title": "现代消费与恶臭排放",
+              "summary": "原书第 12 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "现代消费与恶"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 12
+            },
+            {
+              "id": "nature-env2-08",
+              "title": "衣食住行与化学世界",
+              "summary": "原书第 13 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "衣食住行与化"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 13
+            }
+          ]
+        },
+        {
+          "id": "sub-env-03",
+          "title": "三、大自然的报复",
+          "entries": [
+            {
+              "id": "nature-env3-01",
+              "title": "生命源泉的枯竭——水污染",
+              "summary": "原书第 13 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "水污染"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 13
+            },
+            {
+              "id": "nature-env3-02",
+              "title": "生命要素的损害——大气污染",
+              "summary": "原书第 14 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "大气污染"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 14
+            },
+            {
+              "id": "nature-env3-03",
+              "title": "人类母亲的呼救——土壤污染",
+              "summary": "原书第 15 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "土壤污染"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 15
+            },
+            {
+              "id": "nature-env3-04",
+              "title": "健康大敌的侵犯——食品污染",
+              "summary": "原书第 16 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "食品污染"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 16
+            },
+            {
+              "id": "nature-env3-05",
+              "title": "生活空间的损失——垃圾污染",
+              "summary": "原书第 16 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "垃圾污染"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 16
+            },
+            {
+              "id": "nature-env3-06",
+              "title": "天上的污染——太空垃圾",
+              "summary": "原书第 17 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "太空垃圾"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 17
+            },
+            {
+              "id": "nature-env3-07",
+              "title": "人类益友在减少——生物资源衰退",
+              "summary": "原书第 17 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "生物资源衰退"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 17
+            },
+            {
+              "id": "nature-env3-08",
+              "title": "地球环境在变暖——温室效应",
+              "summary": "原书第 18 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "温室效应"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 18
+            },
+            {
+              "id": "nature-env3-09",
+              "title": "地球保护伞在变薄——臭氧层破坏",
+              "summary": "原书第 19 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "臭氧层破坏"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 19
+            },
+            {
+              "id": "nature-env3-10",
+              "title": "大气降水在变酸——酸雨",
+              "summary": "原书第 19 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "酸雨"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 19
+            },
+            {
+              "id": "nature-env3-11",
+              "title": "不毛之地在扩展——土地沙漠化",
+              "summary": "原书第 20 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "土地沙漠化"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 20
+            },
+            {
+              "id": "nature-env3-12",
+              "title": "毁林的恶果——洪旱灾害",
+              "summary": "原书第 21 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "洪旱灾害"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 21
+            },
+            {
+              "id": "nature-env3-13",
+              "title": "慢性中毒在持续——农药污染",
+              "summary": "原书第 21 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "农药污染"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 21
+            },
+            {
+              "id": "nature-env3-14",
+              "title": "隐形的杀手——噪声污染",
+              "summary": "原书第 22 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "噪声污染"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 22
+            },
+            {
+              "id": "nature-env3-15",
+              "title": "致癌的射线——放射性污染",
+              "summary": "原书第 22 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "放射性污染"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 22
+            }
+          ]
+        },
+        {
+          "id": "sub-env-04",
+          "title": "四、震惊世界的公害事件",
+          "entries": [
+            {
+              "id": "nature-env4-01",
+              "title": "“杀人”的烟雾",
+              "summary": "原书第 23 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "“杀人”的烟"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 23
+            },
+            {
+              "id": "nature-env4-02",
+              "title": "狂猫跳海与水俣病",
+              "summary": "原书第 24 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "狂猫跳海与水"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 24
+            },
+            {
+              "id": "nature-env4-03",
+              "title": "镉米中毒与痛痛病",
+              "summary": "原书第 25 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "镉米中毒与痛"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 25
+            },
+            {
+              "id": "nature-env4-04",
+              "title": "火鸡死亡与米糠油事件",
+              "summary": "原书第 25 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "火鸡死亡与米"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 25
+            },
+            {
+              "id": "nature-env4-05",
+              "title": "毒物泄漏与博帕尔惨案",
+              "summary": "原书第 26 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "毒物泄漏与博"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 26
+            },
+            {
+              "id": "nature-env4-06",
+              "title": "核污染与切尔诺贝利事故",
+              "summary": "原书第 27 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "核污染与切尔"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 27
+            }
+          ]
+        },
+        {
+          "id": "sub-env-05",
+          "title": "五、拯救地球",
+          "entries": [
+            {
+              "id": "nature-env5-01",
+              "title": "世界环境保护四部曲",
+              "summary": "原书第 27 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "世界环境保护"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 27
+            },
+            {
+              "id": "nature-env5-02",
+              "title": "合理开发利用自然资源",
+              "summary": "原书第 28 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "合理开发利用"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 28
+            },
+            {
+              "id": "nature-env5-03",
+              "title": "环境保护的监测哨兵",
+              "summary": "原书第 29 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "环境保护的监"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 29
+            },
+            {
+              "id": "nature-env5-04",
+              "title": "建立自然保护区",
+              "summary": "原书第 29 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "建立自然保护"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 29
+            },
+            {
+              "id": "nature-env5-05",
+              "title": "保护大地的绿色屏障",
+              "summary": "原书第 30 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "保护大地的绿"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 30
+            },
+            {
+              "id": "nature-env5-06",
+              "title": "保护珍贵的野生动物",
+              "summary": "原书第 31 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "保护珍贵的野"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 31
+            },
+            {
+              "id": "nature-env5-07",
+              "title": "“牧童经济”与“宇宙飞船经济”",
+              "summary": "原书第 32 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "“牧童经济”"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 32
+            },
+            {
+              "id": "nature-env5-08",
+              "title": "人工生物圈实验",
+              "summary": "原书第 32 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "人工生物圈实"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 32
+            },
+            {
+              "id": "nature-env5-09",
+              "title": "物尽其用的无废技术",
+              "summary": "原书第 33 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "物尽其用的无"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 33
+            },
+            {
+              "id": "nature-env5-10",
+              "title": "新兴的生态农业",
+              "summary": "原书第 34 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "新兴的生态农"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 34
+            },
+            {
+              "id": "nature-env5-11",
+              "title": "控制人口增长",
+              "summary": "原书第 34 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "控制人口增长"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 34
+            },
+            {
+              "id": "nature-env5-12",
+              "title": "保护大自然的环境法",
+              "summary": "原书第 35 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "保护大自然的"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 35
+            },
+            {
+              "id": "nature-env5-13",
+              "title": "中国的爱鸟周活动",
+              "summary": "原书第 35 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "中国的爱鸟周"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 35
+            },
+            {
+              "id": "nature-env5-14",
+              "title": "划时代的人类环境宣言",
+              "summary": "原书第 36 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "划时代的人类"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 36
+            },
+            {
+              "id": "nature-env5-15",
+              "title": "联合国环境与发展大会",
+              "summary": "原书第 36 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "联合国环境与"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 36
+            },
+            {
+              "id": "nature-env5-16",
+              "title": "“六·五”世界环境日",
+              "summary": "原书第 37 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "“六·五”世"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 37
+            },
+            {
+              "id": "nature-env5-17",
+              "title": "全球性的人与生物圈计划",
+              "summary": "原书第 37 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "全球性的人与"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 37
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-universe",
+      "title": "宇宙繁星",
+      "subtitle": "星系、恒星、星座、太阳系与太空探索",
+      "icon": "universe",
+      "subcategories": [
+        {
+          "id": "sub-uni-01",
+          "title": "一、高远无垠的太空 / 二、千姿百态的星",
+          "entries": [
+            {
+              "id": "nature-uni1-01",
+              "title": "广阔无边的宇宙",
+              "summary": "原书第 39 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "广阔无边的宇"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 39
+            },
+            {
+              "id": "nature-uni1-02",
+              "title": "宇宙海洋中的岛屿——星系",
+              "summary": "原书第 40 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "星系"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 40
+            },
+            {
+              "id": "nature-uni1-03",
+              "title": "天上的河——银河",
+              "summary": "原书第 41 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "银河"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 41
+            },
+            {
+              "id": "nature-uni1-04",
+              "title": "太空云雾——星云",
+              "summary": "原书第 42 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "星云"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 42
+            },
+            {
+              "id": "nature-uni1-05",
+              "title": "长明的天灯——恒星",
+              "summary": "原书第 45 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "恒星"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 45
+            },
+            {
+              "id": "nature-uni1-06",
+              "title": "昙花一现的超新星",
+              "summary": "原书第 48 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "昙花一现的超"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 48
+            },
+            {
+              "id": "nature-uni1-07",
+              "title": "太空灯塔——中子星",
+              "summary": "原书第 48 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "中子星"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 48
+            },
+            {
+              "id": "nature-uni1-08",
+              "title": "自身不发光的行星",
+              "summary": "原书第 49 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "自身不发光的"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 49
+            },
+            {
+              "id": "nature-uni1-09",
+              "title": "拖着尾巴的彗星",
+              "summary": "原书第 50 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "拖着尾巴的彗"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 50
+            },
+            {
+              "id": "nature-uni1-10",
+              "title": "从天而降的流星和陨石",
+              "summary": "原书第 51 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "从天而降的流"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 51
+            }
+          ]
+        },
+        {
+          "id": "sub-uni-05",
+          "title": "五、太阳大家庭（含八大行星与冥王星更新）",
+          "entries": [
+            {
+              "id": "nature-preview-01",
+              "title": "太阳系现在有几颗大行星？（含最小最冷的冥王星）",
+              "summary": "认识水金地火木土天海八大行星，了解冥王星为什么被重新归类为矮行星。",
+              "tags": [
+                "太阳系",
+                "冥王星",
+                "行星"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "articleFile": "data/articles/nature-preview-01.json",
+              "bookPage": 75
+            },
+            {
+              "id": "nature-uni5-01",
+              "title": "万物的生灵——太阳",
+              "summary": "原书第 76 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "太阳"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 76
+            },
+            {
+              "id": "nature-uni5-02",
+              "title": "“一天”等于“两年”的水星",
+              "summary": "原书第 79 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "“一天”等于"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 79
+            },
+            {
+              "id": "nature-uni5-03",
+              "title": "“一年”只有“两天”的金星",
+              "summary": "原书第 79 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "“一年”只有"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 79
+            },
+            {
+              "id": "nature-uni5-04",
+              "title": "人类的摇篮——地球",
+              "summary": "原书第 80 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "地球"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 80
+            },
+            {
+              "id": "nature-uni5-05",
+              "title": "“小地球”——火星",
+              "summary": "原书第 81 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "火星"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 81
+            },
+            {
+              "id": "nature-uni5-06",
+              "title": "最大个的行星——木星",
+              "summary": "原书第 81 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "木星"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 81
+            },
+            {
+              "id": "nature-uni5-07",
+              "title": "带着“项链”的土星",
+              "summary": "原书第 82 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "带着“项链”"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 82
+            },
+            {
+              "id": "nature-uni5-08",
+              "title": "躺着自转的天王星",
+              "summary": "原书第 83 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "躺着自转的天"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 83
+            },
+            {
+              "id": "nature-uni5-09",
+              "title": "笔尖下发现的海王星",
+              "summary": "原书第 83 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "笔尖下发现的"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 83
+            },
+            {
+              "id": "nature-uni5-10",
+              "title": "太阳系的“化石”——小行星",
+              "summary": "原书第 84 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "小行星"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 84
+            },
+            {
+              "id": "nature-uni5-11",
+              "title": "76 年才露一面的哈雷彗星",
+              "summary": "原书第 85 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "76 年才露"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 85
+            },
+            {
+              "id": "nature-uni5-12",
+              "title": "地球的卫星——月球",
+              "summary": "原书第 86 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "月球"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 86
+            }
+          ]
+        },
+        {
+          "id": "sub-uni-07",
+          "title": "六至八、太阳系运行、探测太空与宇宙认识",
+          "entries": [
+            {
+              "id": "nature-uni7-01",
+              "title": "盈亏圆缺的月相",
+              "summary": "原书第 89 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "盈亏圆缺的月"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 89
+            },
+            {
+              "id": "nature-uni7-02",
+              "title": "日食和月食",
+              "summary": "原书第 90 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "日食和月食"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 90
+            },
+            {
+              "id": "nature-uni7-03",
+              "title": "跟着月亮变化的潮汐",
+              "summary": "原书第 90 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "跟着月亮变化"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 90
+            },
+            {
+              "id": "nature-uni7-04",
+              "title": "农历中的阳历成分——二十四节气",
+              "summary": "原书第 94 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "二十四节气"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 94
+            },
+            {
+              "id": "nature-uni7-05",
+              "title": "今日千里眼——天文望远镜",
+              "summary": "原书第 100 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "天文望远镜"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 100
+            },
+            {
+              "id": "nature-uni7-06",
+              "title": "电波千里眼——射电望远镜",
+              "summary": "原书第 100 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "射电望远镜"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 100
+            },
+            {
+              "id": "nature-uni7-07",
+              "title": "测量宇宙的巨尺——光年",
+              "summary": "原书第 102 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "光年"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 102
+            },
+            {
+              "id": "nature-uni7-08",
+              "title": "最有影响的“大爆炸说”",
+              "summary": "原书第 105 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "最有影响的“"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 105
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-earth",
+      "title": "地球纵横",
+      "subtitle": "地壳板块、矿产宝石、气象灾害与海洋陆地",
+      "icon": "earth",
+      "subcategories": [
+        {
+          "id": "sub-earth-01",
+          "title": "一至二、地球的结构与地壳变迁",
+          "entries": [
+            {
+              "id": "nature-earth1-01",
+              "title": "地球的厚被——大气圈",
+              "summary": "原书第 108 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "大气圈"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 108
+            },
+            {
+              "id": "nature-earth1-02",
+              "title": "生命的摇篮——水圈",
+              "summary": "原书第 109 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "水圈"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 109
+            },
+            {
+              "id": "nature-earth1-03",
+              "title": "地球的外衣——地壳",
+              "summary": "原书第 110 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "地壳"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 110
+            },
+            {
+              "id": "nature-earth1-04",
+              "title": "地球的中间层——地幔",
+              "summary": "原书第 111 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "地幔"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 111
+            },
+            {
+              "id": "nature-earth1-05",
+              "title": "地球的核心——地核",
+              "summary": "原书第 111 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "地核"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 111
+            },
+            {
+              "id": "nature-earth1-06",
+              "title": "特殊的地层文字——化石",
+              "summary": "原书第 113 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "化石"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 113
+            },
+            {
+              "id": "nature-earth1-07",
+              "title": "大陆在漂移",
+              "summary": "原书第 118 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "大陆在漂移"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 118
+            },
+            {
+              "id": "nature-earth1-08",
+              "title": "板块在运动",
+              "summary": "原书第 120 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "板块在运动"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 120
+            }
+          ]
+        },
+        {
+          "id": "sub-earth-07",
+          "title": "七至十二、气象万千、大地灾害、水与地表风貌",
+          "entries": [
+            {
+              "id": "nature-earth7-01",
+              "title": "千变万化的云",
+              "summary": "原书第 148 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "千变万化的云"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 148
+            },
+            {
+              "id": "nature-earth7-02",
+              "title": "电荷碰撞生雷电",
+              "summary": "原书第 153 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "电荷碰撞生雷"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 153
+            },
+            {
+              "id": "nature-earth7-03",
+              "title": "无法阻挡的台风",
+              "summary": "原书第 157 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "无法阻挡的台"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 157
+            },
+            {
+              "id": "nature-earth7-04",
+              "title": "地震和地震带",
+              "summary": "原书第 158 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "地震和地震带"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 158
+            },
+            {
+              "id": "nature-earth7-05",
+              "title": "火山爆发",
+              "summary": "原书第 159 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "火山爆发"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 159
+            },
+            {
+              "id": "nature-earth7-06",
+              "title": "巨浪海啸",
+              "summary": "原书第 160 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "巨浪海啸"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 160
+            },
+            {
+              "id": "nature-earth7-07",
+              "title": "蓝色的宝库——海洋",
+              "summary": "原书第 174 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "海洋"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 174
+            },
+            {
+              "id": "nature-earth7-08",
+              "title": "水的循环",
+              "summary": "原书第 179 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "水的循环"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 179
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-geo",
+      "title": "地理风貌",
+      "subtitle": "江河湖海、世界名山、自然奇观与世界名城",
+      "icon": "earth",
+      "subcategories": [
+        {
+          "id": "sub-geo-01",
+          "title": "一至九、海、湖、岛、河、山、原野与名城",
+          "entries": [
+            {
+              "id": "nature-geo1-01",
+              "title": "中国最大的外海——南海",
+              "summary": "原书第 211 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "南海"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 211
+            },
+            {
+              "id": "nature-geo1-02",
+              "title": "最深的湖——贝加尔湖",
+              "summary": "原书第 219 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "贝加尔湖"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 219
+            },
+            {
+              "id": "nature-geo1-03",
+              "title": "世界最大的珊瑚礁——大堡礁",
+              "summary": "原书第 227 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "大堡礁"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 227
+            },
+            {
+              "id": "nature-geo1-04",
+              "title": "中国第一大河——长江",
+              "summary": "原书第 236 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "长江"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 236
+            },
+            {
+              "id": "nature-geo1-05",
+              "title": "世界之巅——珠穆朗玛峰",
+              "summary": "原书第 244 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "珠穆朗玛峰"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 244
+            },
+            {
+              "id": "nature-geo1-06",
+              "title": "世界屋脊——青藏高原",
+              "summary": "原书第 251 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "青藏高原"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 251
+            },
+            {
+              "id": "nature-geo1-07",
+              "title": "悬空彩带——极光",
+              "summary": "原书第 256 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "极光"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 256
+            },
+            {
+              "id": "nature-geo1-08",
+              "title": "童话世界——九寨沟",
+              "summary": "原书第 271 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "九寨沟"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 271
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-animals",
+      "title": "动物世界",
+      "subtitle": "远古恐龙与鸟类、珍稀动物、奇特本领与动物之最",
+      "icon": "life",
+      "subcategories": [
+        {
+          "id": "sub-ani-03",
+          "title": "三、原始古老的动物（含鸟类与恐龙更新）",
+          "entries": [
+            {
+              "id": "nature-preview-02",
+              "title": "恐龙真的全部灭绝了吗？（中生代巨“龙”与鸟类祖先）",
+              "summary": "化石证据告诉我们，天上飞的麻雀和老鹰，其实是活着的恐龙后代！",
+              "tags": [
+                "恐龙",
+                "鸟类",
+                "演化"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "articleFile": "data/articles/nature-preview-02.json",
+              "bookPage": 302
+            },
+            {
+              "id": "nature-ani3-01",
+              "title": "古生代一霸——三叶虫",
+              "summary": "原书第 299 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "三叶虫"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 299
+            },
+            {
+              "id": "nature-ani3-02",
+              "title": "原始活潜艇——鹦鹉螺",
+              "summary": "原书第 301 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "鹦鹉螺"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 301
+            },
+            {
+              "id": "nature-ani3-03",
+              "title": "现代总鳍鱼——矛尾鱼",
+              "summary": "原书第 303 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "矛尾鱼"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 303
+            },
+            {
+              "id": "nature-ani3-04",
+              "title": "鸟类的祖先——始祖鸟",
+              "summary": "原书第 303 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "始祖鸟"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 303
+            },
+            {
+              "id": "nature-ani3-05",
+              "title": "古代长毛象——猛犸象",
+              "summary": "原书第 304 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "猛犸象"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 304
+            },
+            {
+              "id": "nature-ani3-06",
+              "title": "卵生的哺乳动物——鸭嘴兽",
+              "summary": "原书第 304 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "鸭嘴兽"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 304
+            }
+          ]
+        },
+        {
+          "id": "sub-ani-04",
+          "title": "四至十八、世界珍稀动物、奇异本领与动物之最",
+          "entries": [
+            {
+              "id": "nature-ani4-01",
+              "title": "中国国宝——大熊猫",
+              "summary": "原书第 305 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "大熊猫"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 305
+            },
+            {
+              "id": "nature-ani4-02",
+              "title": "东方宝石——朱鹮",
+              "summary": "原书第 308 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "朱鹮"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 308
+            },
+            {
+              "id": "nature-ani4-03",
+              "title": "难得露面的白鳍豚",
+              "summary": "原书第 308 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "难得露面的白"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 308
+            },
+            {
+              "id": "nature-ani4-04",
+              "title": "海中高压线——电鳗",
+              "summary": "原书第 356 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "电鳗"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 356
+            },
+            {
+              "id": "nature-ani4-05",
+              "title": "筑坝工程师——河狸",
+              "summary": "原书第 359 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "河狸"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 359
+            },
+            {
+              "id": "nature-ani4-06",
+              "title": "最大的哺乳动物——蓝鲸",
+              "summary": "原书第 380 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "蓝鲸"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 380
+            },
+            {
+              "id": "nature-ani4-07",
+              "title": "短跑冠军——猎豹",
+              "summary": "原书第 382 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "猎豹"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 382
+            },
+            {
+              "id": "nature-ani4-08",
+              "title": "最小的鸟——蜂鸟",
+              "summary": "原书第 383 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "蜂鸟"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 383
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-plants",
+      "title": "植物王国",
+      "subtitle": "根茎叶花果、人类粮仓、名花珍木与奇异植物",
+      "icon": "life",
+      "subcategories": [
+        {
+          "id": "sub-plant-01",
+          "title": "一至十九、生命要素、粮仓名果、珍稀与奇异植物",
+          "entries": [
+            {
+              "id": "nature-plant1-01",
+              "title": "植物的命脉——根",
+              "summary": "原书第 388 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "根"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 388
+            },
+            {
+              "id": "nature-plant1-02",
+              "title": "营养加工厂——叶",
+              "summary": "原书第 389 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "叶"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 389
+            },
+            {
+              "id": "nature-plant1-03",
+              "title": "五谷之首——水稻",
+              "summary": "原书第 393 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "水稻"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 393
+            },
+            {
+              "id": "nature-plant1-04",
+              "title": "古老的活化石——水杉",
+              "summary": "原书第 437 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "水杉"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 437
+            },
+            {
+              "id": "nature-plant1-05",
+              "title": "昆虫陷阱——猪笼草",
+              "summary": "原书第 448 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "猪笼草"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 448
+            },
+            {
+              "id": "nature-plant1-06",
+              "title": "吃人树——奠柏（科学辟谣更新）",
+              "summary": "原书第 446 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "奠柏（科学辟"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 446
+            },
+            {
+              "id": "nature-plant1-07",
+              "title": "最古老的树——银杏",
+              "summary": "原书第 461 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "银杏"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 461
+            },
+            {
+              "id": "nature-plant1-08",
+              "title": "最大的花——大王花",
+              "summary": "原书第 464 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "大王花"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 464
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-microbes",
+      "title": "微生物大观",
+      "subtitle": "细菌、真菌、病毒、疫苗与造福人类的小生命",
+      "icon": "life",
+      "subcategories": [
+        {
+          "id": "sub-mic-01",
+          "title": "一至四、微生物王国、传染病防线与未来生力军",
+          "entries": [
+            {
+              "id": "nature-mic1-01",
+              "title": "显微镜下的生命",
+              "summary": "原书第 468 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "显微镜下的生"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 468
+            },
+            {
+              "id": "nature-mic1-02",
+              "title": "居位显赫的细菌",
+              "summary": "原书第 470 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "居位显赫的细"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 470
+            },
+            {
+              "id": "nature-mic1-03",
+              "title": "罪恶昭彰的病毒",
+              "summary": "原书第 472 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "罪恶昭彰的病"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 472
+            },
+            {
+              "id": "nature-mic1-04",
+              "title": "发酵之母——酵母菌",
+              "summary": "原书第 478 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "酵母菌"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 478
+            },
+            {
+              "id": "nature-mic1-05",
+              "title": "抵抗防线——疫苗",
+              "summary": "原书第 482 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "疫苗"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 482
+            },
+            {
+              "id": "nature-mic1-06",
+              "title": "新型能源——微生物电池",
+              "summary": "原书第 485 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "微生物电池"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 485
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-body",
+      "title": "人体构造与保健",
+      "subtitle": "免疫、消化、循环、神经系统、营养与现代医学",
+      "icon": "life",
+      "subcategories": [
+        {
+          "id": "sub-body-01",
+          "title": "人体构造（九大系统）与人体保健（急救与医学）",
+          "entries": [
+            {
+              "id": "nature-body1-01",
+              "title": "严密的防卫体系——人体免疫系统",
+              "summary": "原书第 491 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "人体免疫系统"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 491
+            },
+            {
+              "id": "nature-body1-02",
+              "title": "血液流通的动力站——心脏",
+              "summary": "原书第 501 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "心脏"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 501
+            },
+            {
+              "id": "nature-body1-03",
+              "title": "人体最高司令部——大脑",
+              "summary": "原书第 520 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "大脑"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 520
+            },
+            {
+              "id": "nature-body1-04",
+              "title": "遗传的密码",
+              "summary": "原书第 532 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "遗传的密码"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 532
+            },
+            {
+              "id": "nature-body1-05",
+              "title": "生命在于运动",
+              "summary": "原书第 536 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "生命在于运动"
+              ],
+              "hasScienceUpdate": false,
+              "status": "planned",
+              "bookPage": 536
+            },
+            {
+              "id": "nature-body1-06",
+              "title": "预防接种",
+              "summary": "原书第 537 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "预防接种"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 537
+            },
+            {
+              "id": "nature-body1-07",
+              "title": "人工呼吸和心脏按摩",
+              "summary": "原书第 548 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "人工呼吸和心"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 548
+            },
+            {
+              "id": "nature-body1-08",
+              "title": "CT——脏器神探",
+              "summary": "原书第 557 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "脏器神探"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 557
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-mystery",
+      "title": "自然之谜",
+      "subtitle": "天体之谜、地球之谜、人类动植物之谜（附现代科学揭秘）",
+      "icon": "universe",
+      "subcategories": [
+        {
+          "id": "sub-mys-01",
+          "title": "一至五、天体、地球、人类、动物与植物之谜",
+          "entries": [
+            {
+              "id": "nature-mys1-01",
+              "title": "太阳系第十个兄弟之谜",
+              "summary": "原书第 571 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "太阳系第十个"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 571
+            },
+            {
+              "id": "nature-mys1-02",
+              "title": "月背之谜",
+              "summary": "原书第 572 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "月背之谜"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 572
+            },
+            {
+              "id": "nature-mys1-03",
+              "title": "黑洞之谜",
+              "summary": "原书第 574 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "黑洞之谜"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 574
+            },
+            {
+              "id": "nature-mys1-04",
+              "title": "“魔鬼三角”之谜",
+              "summary": "原书第 577 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "“魔鬼三角”"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 577
+            },
+            {
+              "id": "nature-mys1-05",
+              "title": "恐龙灭绝之谜",
+              "summary": "原书第 594 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "恐龙灭绝之谜"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 594
+            },
+            {
+              "id": "nature-mys1-06",
+              "title": "旅鼠投海之谜",
+              "summary": "原书第 596 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "旅鼠投海之谜"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 596
+            },
+            {
+              "id": "nature-mys1-07",
+              "title": "大象墓地之谜",
+              "summary": "原书第 597 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "大象墓地之谜"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 597
+            },
+            {
+              "id": "nature-mys1-08",
+              "title": "动物季节迁飞之谜",
+              "summary": "原书第 600 页词条，将结合当代科学新知进行完整原创重写。",
+              "tags": [
+                "动物季节迁飞"
+              ],
+              "hasScienceUpdate": true,
+              "status": "planned",
+              "bookPage": 600
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

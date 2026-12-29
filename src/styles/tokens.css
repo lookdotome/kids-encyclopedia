@@ -1,0 +1,43 @@
+/* 好奇星球式温暖科普博物风视觉变量（iPad 1180×820 为主，完整兼容手机 375px） */
+:root {
+  --paper: #f8f6ee;
+  --paper-deep: #f1ecdd;
+  --card: #ffffff;
+  --card-warm: #fffdf8;
+  --mist: #eaf4df;
+  --paint: #b9df9a;
+  --sand: #f3e7cf;
+  --sand-soft: #faf3e4;
+  --line: #e2dccb;
+  --line-strong: #cfc6b0;
+
+  --ink: #1f3340;
+  --ink-soft: #4a5e6b;
+  --muted: #73848f;
+
+  --deep: #2f5e36;
+  --green: #349849;
+  --green-bg: #e7f6ea;
+  --blue: #2374c7;
+  --blue-bg: #e8f2fd;
+  --terra: #c8704a;
+  --terra-bg: #fbefe8;
+  --gold: #d99b26;
+  --gold-bg: #fdf5df;
+  --purple: #7d52b8;
+  --purple-bg: #f3ecfc;
+
+  --shadow-card: 0 6px 20px rgba(42, 54, 42, 0.07);
+  --shadow-hover: 0 10px 26px rgba(42, 54, 42, 0.12);
+  --radius-xl: 22px;
+  --radius-lg: 18px;
+  --radius-md: 13px;
+  --radius-pill: 999px;
+
+  --font-ui: ui-rounded, "SF Pro Rounded", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+  --body-size: 18px;
+}
+
+.font-large {
+  --body-size: 21px;
+}
