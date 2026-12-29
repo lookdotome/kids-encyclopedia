@@ -2716,105 +2716,140 @@
               "id": "nature-earth12-01",
               "title": "奇怪的七巧板——大陆",
               "page": 180,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 180,
+              "articleFile": "data/articles/nature-earth12-01.json"
             },
             {
               "id": "nature-earth12-02",
               "title": "大地的舞台——高原",
               "page": 180,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 180,
+              "articleFile": "data/articles/nature-earth12-02.json"
             },
             {
               "id": "nature-earth12-03",
               "title": "山的家族——山地",
               "page": 181,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 181,
+              "articleFile": "data/articles/nature-earth12-03.json"
             },
             {
               "id": "nature-earth12-04",
               "title": "大地的骨架——山脉",
               "page": 181,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 181,
+              "articleFile": "data/articles/nature-earth12-04.json"
             },
             {
               "id": "nature-earth12-05",
               "title": "连绵的高地——丘陵",
               "page": 182,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 182,
+              "articleFile": "data/articles/nature-earth12-05.json"
             },
             {
               "id": "nature-earth12-06",
               "title": "绿色的地毯——平原",
               "page": 182,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 182,
+              "articleFile": "data/articles/nature-earth12-06.json"
             },
             {
               "id": "nature-earth12-07",
               "title": "河口平原——三角洲",
               "page": 183,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 183,
+              "articleFile": "data/articles/nature-earth12-07.json"
             },
             {
               "id": "nature-earth12-08",
               "title": "不幸之地——沙漠",
               "page": 184,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 184,
+              "articleFile": "data/articles/nature-earth12-08.json"
             },
             {
               "id": "nature-earth12-09",
               "title": "沙海绿岛——绿洲",
               "page": 185,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 185,
+              "articleFile": "data/articles/nature-earth12-09.json"
             },
             {
               "id": "nature-earth12-10",
               "title": "绿色陷阱——沼泽",
               "page": 185,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 185,
+              "articleFile": "data/articles/nature-earth12-10.json"
             },
             {
               "id": "nature-earth12-11",
               "title": "天然泥盆——盆地",
               "page": 185,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 185,
+              "articleFile": "data/articles/nature-earth12-11.json"
             },
             {
               "id": "nature-earth12-12",
               "title": "水中陆地——岛屿",
               "page": 186,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 186,
+              "articleFile": "data/articles/nature-earth12-12.json"
             },
             {
               "id": "nature-earth12-13",
               "title": "大陆的桥梁——地峡",
               "page": 186,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 186,
+              "articleFile": "data/articles/nature-earth12-13.json"
             },
             {
               "id": "nature-earth12-14",
               "title": "海上走廊——海峡",
               "page": 187,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 187,
+              "articleFile": "data/articles/nature-earth12-14.json"
             },
             {
               "id": "nature-earth12-15",
               "title": "伸入大陆的海——海湾",
               "page": 187,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 187,
+              "articleFile": "data/articles/nature-earth12-15.json"
             },
             {
               "id": "nature-earth12-16",
               "title": "水下平原——大陆架",
               "page": 187,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 187,
+              "articleFile": "data/articles/nature-earth12-16.json"
             },
             {
               "id": "nature-earth12-17",
               "title": "海陆分界线——海岸线",
               "page": 188,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 188,
+              "articleFile": "data/articles/nature-earth12-17.json"
             }
-          ]
+          ],
+          "labId": "sub-earth-12"
         },
         {
           "id": "sub-earth-13",

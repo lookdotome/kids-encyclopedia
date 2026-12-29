@@ -1,0 +1,109 @@
+{
+  "id": "sub-earth-12",
+  "subcategoryId": "sub-earth-12",
+  "title": "第 12 小单元巩固工坊：地表风貌",
+  "subtitle": "完成 2 个小小地理学家挑战，按海拔阶梯排好陆地与海底地形，并分清一对对容易搞混的“海陆双胞胎地貌”！",
+  "badgeName": "小小地理学家",
+  "stages": [
+    {
+      "id": "st-elevation-ladder",
+      "type": "sequence",
+      "title": "第 1 关：从“世界屋脊”下到“水下平原”！按海拔从高到低排一排",
+      "instruction": "把下面 4 种地球经典地形按**海拔高度从最高到最低**依次点亮，走完一趟海陆海拔大阶梯吧！",
+      "audio": "audio/lab-earth-12-st1.mp3",
+      "steps": [
+        {
+          "id": "el1",
+          "label": "1. 高原与高山（如平均超 4000 米的青藏高原与 3500 米以上高山）",
+          "image": "images/lab/lab-earth12-plateau.webp"
+        },
+        {
+          "id": "el2",
+          "label": "2. 连绵丘陵（海拔 200–500 米，圆滚滚适合种茶园果树）",
+          "image": "images/lab/lab-earth12-hills.webp"
+        },
+        {
+          "id": "el3",
+          "label": "3. 冲积平原与三角洲（海拔 200 米以下，坦荡肥沃鱼米之乡）",
+          "image": "images/lab/lab-earth12-plain.webp"
+        },
+        {
+          "id": "el4",
+          "label": "4. 水下平原大陆架（海面以下 0–200 米浅海，油气与大渔场宝库）",
+          "image": "images/lab/lab-earth12-shelf.webp"
+        }
+      ],
+      "successText": "全对啦！高原高山 → 200–500 米丘陵 → 200 米以下平原 → 水下 200 米内大陆架，地球立体阶梯门儿清！",
+      "successAudio": "audio/lab-earth-12-st1-ok.mp3",
+      "wrongHint": "按海拔从高到低排：高原高山（>3500米）→ 丘陵（200–500米）→ 平原（<200米）→ 水下大陆架（海面下0–200米）！",
+      "wrongAudio": "audio/lab-earth-12-st1-wrong.mp3"
+    },
+    {
+      "id": "st-land-vs-sea-forms",
+      "type": "classify",
+      "title": "第 2 关：火眼金睛分清“陆地地貌家族”和“海陆交界地貌家族”",
+      "instruction": "把下面 6 种容易混淆的地貌卡片，分别放进「内陆奇观地貌」和「海洋与海陆交界地貌」两个地理档案盒吧！",
+      "audio": "audio/lab-earth-12-st2.mp3",
+      "buckets": [
+        {
+          "id": "inland",
+          "label": "内陆奇观地貌",
+          "hint": "盆地、沙海绿洲、地球之肾沼泽"
+        },
+        {
+          "id": "coastal",
+          "label": "海陆交界地貌",
+          "hint": "大陆桥梁地峡、海上走廊海峡、伸入大陆的海湾"
+        }
+      ],
+      "items": [
+        {
+          "id": "basin",
+          "label": "四周高山环抱的“聚宝盆”——盆地",
+          "bucketId": "inland",
+          "image": "images/lab/lab-earth12-basin.webp",
+          "fact": "如“天府之国”四川盆地、“盐泽”柴达木盆地与吐鲁番盆地！"
+        },
+        {
+          "id": "oasis",
+          "label": "雪山融水滋养的“沙海绿岛”——绿洲",
+          "bucketId": "inland",
+          "image": "images/lab/lab-earth12-oasis.webp",
+          "fact": "沙漠中的绿色珍珠，天山祁连山脚和撒哈拉枣椰林最迷人！"
+        },
+        {
+          "id": "marsh",
+          "label": "蓄洪净水的“地球之肾”——沼泽湿地",
+          "bucketId": "inland",
+          "image": "images/lab/lab-earth12-marsh.webp",
+          "fact": "红军长征曾穿过的草地，如今受全面保护成为珍稀候鸟家园！"
+        },
+        {
+          "id": "isthmus",
+          "label": "两海夹一陆的“大陆桥梁”——地峡",
+          "bucketId": "coastal",
+          "image": "images/lab/lab-earth12-isthmus.webp",
+          "fact": "如巴拿马地峡与苏伊士地峡，挖通运河能省下上万公里航程！"
+        },
+        {
+          "id": "strait",
+          "label": "两陆夹一海的“海上走廊”——海峡",
+          "bucketId": "coastal",
+          "image": "images/lab/lab-earth12-strait.webp",
+          "fact": "如台湾海峡、马六甲海峡和 1670 公里世界最长莫桑比克海峡！"
+        },
+        {
+          "id": "bay",
+          "label": "三面靠陆、一面朝海的“大臂弯”——海湾",
+          "bucketId": "coastal",
+          "image": "images/lab/lab-earth12-bay.webp",
+          "fact": "如胶州湾与大喇叭形杭州湾，五六千年前西湖曾泡在杭州湾里！"
+        }
+      ],
+      "successText": "太棒了！地峡对海峡、沙漠对绿洲、盆地对海湾，你已经是名副其实的小小地理学家啦！",
+      "successAudio": "audio/lab-earth-12-st2-ok.mp3",
+      "wrongHint": "分一分：盆地、绿洲、沼泽在内陆；地峡、海峡、海湾都紧贴海洋与海陆交界！",
+      "wrongAudio": "audio/lab-earth-12-st2-wrong.mp3"
+    }
+  ]
+}
