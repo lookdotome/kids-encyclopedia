@@ -71,11 +71,19 @@ export const App: React.FC = () => {
     window.scrollTo({ top: 0 });
   };
 
-  const openEntry = async (vol: VolumeMeta, entry: TocEntry) => {
+  const openEntry = async (vol: VolumeMeta, entry: TocEntry, preloadedArticle?: ArticleData) => {
     const file = entry.articleFile || (entry.status === 'ready' ? `data/articles/${entry.id}.json` : undefined);
-    if (!file) return;
+    if (!file && !preloadedArticle) return;
     stopAudio();
-    setLoading(true);
+    if (preloadedArticle) {
+      setRoute({ kind: 'article', volume: vol, entry });
+      setArticle(preloadedArticle);
+      setProgress(markArticleRead(entry.id));
+      window.scrollTo({ top: 0 });
+      return;
+    }
+    const keepMounted = route.kind === 'article' && !!article;
+    if (!keepMounted) setLoading(true);
     setRoute({ kind: 'article', volume: vol, entry });
     try {
       const res = await fetch(`./${file}`);
@@ -83,7 +91,7 @@ export const App: React.FC = () => {
       setArticle(data);
       setProgress(markArticleRead(entry.id));
     } finally {
-      setLoading(false);
+      if (!keepMounted) setLoading(false);
       window.scrollTo({ top: 0 });
     }
   };
@@ -183,7 +191,7 @@ export const App: React.FC = () => {
           nextEntry={nextEntry}
           unitLabId={currentSubId && availableLabIds[currentSubId] ? currentSubId : undefined}
           labCompleted={!!(currentSubId && progress.completedLabIds.includes(currentSubId))}
-          onNavigateEntry={(e) => openEntry(route.volume, e)}
+          onNavigateEntry={(e, preloaded) => openEntry(route.volume, e, preloaded)}
           onBackToVolume={() => openVolume(route.volume)}
           onOpenTocDrawer={() => setDrawerOpen(true)}
           onOpenUnitLab={(subId) => openUnitLabModal(subId)}

@@ -15,7 +15,7 @@ interface Props {
   nextEntry: TocEntry | null;
   unitLabId?: string;
   labCompleted?: boolean;
-  onNavigateEntry: (entry: TocEntry) => void;
+  onNavigateEntry: (entry: TocEntry, preloadedArticle?: ArticleData) => void;
   onBackToVolume: () => void;
   onOpenTocDrawer: () => void;
   onOpenUnitLab?: (subcatId: string) => void;
@@ -70,7 +70,13 @@ export const ArticleView: React.FC<Props> = ({
       fetch(`./${file}`)
         .then((r) => r.json())
         .then((d: ArticleData) => {
-          if (alive) setPrefetched((prev) => ({ ...prev, [e.id]: d }));
+          if (!alive) return;
+          setPrefetched((prev) => ({ ...prev, [e.id]: d }));
+          const imgSrc = d.heroImage?.src || d.heroIllustration;
+          if (imgSrc) {
+            const img = new Image();
+            img.src = `./${imgSrc.replace(/^\.\//, '')}`;
+          }
         })
         .catch(() => {});
     });
@@ -120,7 +126,7 @@ export const ArticleView: React.FC<Props> = ({
     playPageRustle();
     setFlip({ dir, targetEntry: target, targetArticle: targetArt, targetIndex: targetIdx });
     flipTimerRef.current = window.setTimeout(() => {
-      onNavigateEntry(target);
+      onNavigateEntry(target, targetArt);
       setFlip(null);
     }, 620);
   };
