@@ -3,12 +3,16 @@
   -webkit-tap-highlight-color: transparent;
 }
 
+html {
+  overflow-x: clip;
+  overscroll-behavior: none;
+}
+
 html, body, #root {
   margin: 0;
   padding: 0;
   min-height: 100%;
   width: 100%;
-  overflow-x: hidden;
   font-family: var(--font-ui);
   color: var(--ink);
   background: var(--paper);
@@ -1622,7 +1626,6 @@ button, input {
 
 /* ===== iPad 原生 App 触控手感 & 能量金字塔滑块 ===== */
 html, body {
-  overscroll-behavior: none;
   -webkit-tap-highlight-color: transparent;
 }
 
