@@ -94,6 +94,8 @@ export interface ArticleData {
   readMinutes?: number;
   illustration?: string;
   heroImage?: ArticleImage;
+  heroIllustration?: string;
+  heroCaption?: string;
   sections: ArticleSection[];
   scienceUpdates?: ScienceUpdateItem[];
   didYouKnow?: string[];

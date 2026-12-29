@@ -63,10 +63,11 @@ export const ArticleView: React.FC<Props> = ({
   // Pre-fetch adjacent articles so 3D dual-face realistic page flip starts on frame 1 with 0 delay!
   useEffect(() => {
     let alive = true;
-    const toFetch = [prevEntry, nextEntry].filter((e): e is TocEntry => !!(e && e.articleFile));
+    const toFetch = [prevEntry, nextEntry].filter((e): e is TocEntry => !!(e && (e.articleFile || e.status === 'ready')));
     toFetch.forEach((e) => {
-      if (prefetched[e.id] || !e.articleFile) return;
-      fetch(`./${e.articleFile}`)
+      const file = e.articleFile || `data/articles/${e.id}.json`;
+      if (prefetched[e.id]) return;
+      fetch(`./${file}`)
         .then((r) => r.json())
         .then((d: ArticleData) => {
           if (alive) setPrefetched((prev) => ({ ...prev, [e.id]: d }));
@@ -102,12 +103,13 @@ export const ArticleView: React.FC<Props> = ({
   }, [quizOpen]);
 
   const triggerTurnPage = async (dir: 'next' | 'prev', target: TocEntry | null) => {
-    if (!target || !target.articleFile || flip) return;
+    const file = target?.articleFile || (target?.status === 'ready' ? `data/articles/${target.id}.json` : undefined);
+    if (!target || !file || flip) return;
     stopAudio();
     let targetArt = prefetched[target.id];
     if (!targetArt) {
       try {
-        const res = await fetch(`./${target.articleFile}`);
+        const res = await fetch(`./${file}`);
         targetArt = await res.json();
       } catch {
         onNavigateEntry(target);
@@ -187,6 +189,8 @@ export const ArticleView: React.FC<Props> = ({
         <div className="spread-figure-card">
           {art.heroImage ? (
             <AnnotatedFigure image={art.heroImage} />
+          ) : art.heroIllustration ? (
+            <AnnotatedFigure image={{ src: art.heroIllustration, alt: `${art.title} 科普插图`, caption: art.heroCaption }} />
           ) : art.illustration && art.illustration.startsWith('nature-env-') ? (
             <AnnotatedFigure
               image={{

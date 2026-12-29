@@ -1,0 +1,169 @@
+{
+  "id": "sub-env-03",
+  "subcategoryId": "sub-env-03",
+  "title": "第 3 小单元巩固工坊：大自然的报复",
+  "subtitle": "3 个小互动，复习水污染、酸雨和森林涵养水源。",
+  "badgeName": "环境保护小卫士",
+  "stages": [
+    {
+      "id": "st-classify",
+      "type": "classify",
+      "title": "第 1 关：污染来自哪里",
+      "instruction": "先点选一张卡片，再点对应的篮子，分清它主要属于哪一类污染。",
+      "audio": "audio/lab-env-03-st1.mp3",
+      "buckets": [
+        {
+          "id": "water",
+          "label": "水污染",
+          "hint": "有害物质进入水体"
+        },
+        {
+          "id": "air",
+          "label": "大气污染",
+          "hint": "有害气体和飘尘进入空气"
+        },
+        {
+          "id": "soil",
+          "label": "土壤污染",
+          "hint": "有害物质进入土壤"
+        }
+      ],
+      "items": [
+        {
+          "id": "sewage",
+          "label": "未经处理的工业废水",
+          "bucketId": "water",
+          "image": "images/lab/u3-sewage.webp",
+          "fact": "水污染的来源主要是未经处理的工业废水、生活废水和医院污水。"
+        },
+        {
+          "id": "smoke",
+          "label": "工厂烟囱的煤粉尘",
+          "bucketId": "air",
+          "image": "images/lab/u3-smoke.webp",
+          "fact": "煤粉尘是大气污染物之一，飘尘会进入肺里。"
+        },
+        {
+          "id": "metal",
+          "label": "土壤里的重金属",
+          "bucketId": "soil",
+          "image": "images/lab/u3-metal.webp",
+          "fact": "土壤污染中重金属污染危害最大，而且重金属根本不分解。"
+        },
+        {
+          "id": "hospital",
+          "label": "医院污水",
+          "bucketId": "water",
+          "image": "images/lab/u3-hospital.webp",
+          "fact": "医院污水也是水污染的重要来源。"
+        },
+        {
+          "id": "exhaust",
+          "label": "汽车尾气",
+          "bucketId": "air",
+          "image": "images/lab/u3-exhaust.webp",
+          "fact": "汽车尾气排放氮氧化物，是大气污染和酸雨的来源之一。"
+        },
+        {
+          "id": "pesticide",
+          "label": "残留在土壤中的农药",
+          "bucketId": "soil",
+          "image": "images/lab/u3-pesticide.webp",
+          "fact": "农药会沉降或残留在土壤中，造成土壤污染。"
+        }
+      ],
+      "successText": "全部分类正确！水、空气和土壤都会被污染，保护它们就是保护生命。",
+      "successAudio": "audio/lab-env-03-st1-ok.mp3",
+      "wrongHint": "再想一想：这种污染主要进入了水、空气，还是土壤？",
+      "wrongAudio": "audio/lab-env-03-st1-wrong.mp3"
+    },
+    {
+      "id": "st-acid",
+      "type": "sequence",
+      "title": "第 2 关：酸雨是怎样落下来的",
+      "instruction": "按原书第 19 到 20 页的顺序，依次点选酸雨形成的过程。",
+      "audio": "audio/lab-env-03-st2.mp3",
+      "steps": [
+        {
+          "id": "emit",
+          "label": "燃烧排放二氧化硫和氮氧化物",
+          "image": "images/lab/u3-emit.webp"
+        },
+        {
+          "id": "cloud",
+          "label": "云内成雨，形成酸性雨滴",
+          "image": "images/lab/u3-cloud.webp"
+        },
+        {
+          "id": "wash",
+          "label": "云下冲刷，雨滴变大",
+          "image": "images/lab/u3-wash.webp"
+        },
+        {
+          "id": "fall",
+          "label": "酸雨降落到地面",
+          "image": "images/lab/u3-fall.webp"
+        }
+      ],
+      "successText": "顺序正确！酸性气体经过云内成雨和云下冲刷，最后变成酸雨落到地面。",
+      "successAudio": "audio/lab-env-03-st2-ok.mp3",
+      "wrongHint": "再检查一下：先有排放，再在云里成雨，然后下降时冲刷，最后落到地面。",
+      "wrongAudio": "audio/lab-env-03-st2-wrong.mp3"
+    },
+    {
+      "id": "st-forest",
+      "type": "classify",
+      "title": "第 3 关：森林能不能挡住洪水",
+      "instruction": "对照 1975 年河南暴雨的例子，把四座水库分到“上游森林少”或“上游森林多”。",
+      "audio": "audio/lab-env-03-st3.mp3",
+      "buckets": [
+        {
+          "id": "few",
+          "label": "上游森林稀少",
+          "hint": "大坝被冲毁"
+        },
+        {
+          "id": "many",
+          "label": "上游森林覆盖率高",
+          "hint": "水库安然脱险"
+        }
+      ],
+      "items": [
+        {
+          "id": "banqiao",
+          "label": "板桥水库",
+          "bucketId": "few",
+          "image": "images/lab/u3-dam.webp",
+          "fact": "板桥水库上游森林稀少，大坝崩塌。"
+        },
+        {
+          "id": "shimantan",
+          "label": "石漫滩水库",
+          "bucketId": "few",
+          "image": "images/lab/u3-dam.webp",
+          "fact": "石漫滩水库上游森林稀少，大坝崩塌。"
+        },
+        {
+          "id": "boshan",
+          "label": "薄山水库",
+          "bucketId": "many",
+          "image": "images/lab/u3-forest.webp",
+          "fact": "薄山水库上游森林覆盖率高达 90%，安然脱险。"
+        },
+        {
+          "id": "dongfeng",
+          "label": "东风水库",
+          "bucketId": "many",
+          "image": "images/lab/u3-forest.webp",
+          "fact": "东风水库上游森林覆盖率高达 90%，安然脱险。"
+        }
+      ],
+      "successText": "分对了！森林能截留雨水、滞缓洪水，植树造林是保护土地的重要办法。",
+      "successAudio": "audio/lab-env-03-st3-ok.mp3",
+      "wrongHint": "想想原书的对比：上游森林少的水库崩塌了，森林覆盖率高的水库保全了。",
+      "wrongAudio": "audio/lab-env-03-st3-wrong.mp3"
+    }
+  ],
+  "victoryText": "太棒了！你已经复习了大自然的报复这一单元，获得环境保护小卫士徽章！",
+  "victoryAudio": "audio/lab-env-03-victory.mp3"
+}

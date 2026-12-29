@@ -1,0 +1,156 @@
+{
+  "id": "sub-env-02",
+  "subcategoryId": "sub-env-02",
+  "title": "第 2 小单元巩固工坊：现代生活环境",
+  "subtitle": "3 个小互动，复习声音分贝等级、城市热岛降温和生活环保常识！",
+  "badgeName": "绿色城市小设计师",
+  "stages": [
+    {
+      "id": "st-classify",
+      "type": "classify",
+      "title": "第 1 关：分辨城市好帮手与环境小麻烦",
+      "instruction": "先点选一张卡片，再点下面对应的篮子，看看哪些能让城市更舒适，哪些会带来环境困扰！",
+      "audio": "audio/lab-env-02-st1.mp3",
+      "buckets": [
+        {
+          "id": "helper",
+          "label": "城市好帮手",
+          "hint": "让生活更清新舒适"
+        },
+        {
+          "id": "trouble",
+          "label": "环境小麻烦",
+          "hint": "需要控制和治理"
+        }
+      ],
+      "items": [
+        {
+          "id": "park-trees",
+          "label": "城市绿地公园",
+          "bucketId": "helper",
+          "image": "images/lab/u2-park-trees.webp",
+          "fact": "增加城市公共绿地能遮阴降温、净化空气，有效缓解热岛效应。"
+        },
+        {
+          "id": "open-window",
+          "label": "勤开窗通风",
+          "bucketId": "helper",
+          "image": "images/lab/u2-open-window.webp",
+          "fact": "勤开窗能把室内油漆和家具散发的有害气体排出去。"
+        },
+        {
+          "id": "ev-bus",
+          "label": "绿色公交与新能源车",
+          "bucketId": "helper",
+          "image": "images/lab/u2-ev-bus.webp",
+          "fact": "减少尾气排放，让马路上的空气更清新。"
+        },
+        {
+          "id": "overpump",
+          "label": "过量抽地下水",
+          "bucketId": "trouble",
+          "image": "images/lab/u2-overpump.webp",
+          "fact": "过度开采地下水会导致地下水位下降和城市地面下沉。"
+        },
+        {
+          "id": "loud-noise",
+          "label": "120分贝强噪声",
+          "bucketId": "trouble",
+          "image": "images/lab/u2-loud-noise.webp",
+          "fact": "达到 120 分贝痛阈的强噪声会让耳朵疼痛并损伤听力。"
+        },
+        {
+          "id": "road-grain",
+          "label": "在马路上晒粮食",
+          "bucketId": "trouble",
+          "image": "images/lab/u2-road-grain.webp",
+          "fact": "公路上的灰尘、废气和柏油挥发物会污染晾晒的粮食。"
+        }
+      ],
+      "successText": "全部分类正确！多建绿地、勤通风、绿色出行，就能把现代城市变得更宜居。",
+      "successAudio": "audio/lab-env-02-st1-ok.mp3",
+      "wrongHint": "再想一想：这件事是让空气、水源和身体更健康，还是会带来污染和伤害？",
+      "wrongAudio": "audio/lab-env-02-st1-wrong.mp3"
+    },
+    {
+      "id": "st-sound",
+      "type": "sequence",
+      "title": "第 2 关：给声音分贝排排队",
+      "instruction": "对照原书第 10 页的声音等级图，按从最轻到最响的顺序，依次点选下面 5 张卡片！",
+      "audio": "audio/lab-env-02-st2.mp3",
+      "steps": [
+        {
+          "id": "s20",
+          "label": "20分贝 · 树叶沙沙",
+          "image": "images/lab/u2-leaves.webp"
+        },
+        {
+          "id": "s30",
+          "label": "30分贝 · 轻声耳语",
+          "image": "images/lab/u2-whisper.webp"
+        },
+        {
+          "id": "s80",
+          "label": "80分贝 · 公共汽车",
+          "image": "images/lab/u2-bus.webp"
+        },
+        {
+          "id": "s100",
+          "label": "100分贝 · 织布机",
+          "image": "images/lab/u2-loom.webp"
+        },
+        {
+          "id": "s120",
+          "label": "120分贝 · 球磨机",
+          "image": "images/lab/u2-mill.webp"
+        }
+      ],
+      "successText": "太准了！从 20 分贝树叶沙沙到 120 分贝痛阈，保护耳朵一定要远离长期强噪声。",
+      "successAudio": "audio/lab-env-02-st2-ok.mp3",
+      "wrongHint": "再检查一下声音大小哦：树叶沙沙最轻，球磨机 120 分贝最响。",
+      "wrongAudio": "audio/lab-env-02-st2-wrong.mp3"
+    },
+    {
+      "id": "st-fuel",
+      "type": "slider",
+      "title": "第 3 关：汽车耗气与尾气小实验",
+      "instruction": "拖动滑块改变汽油燃烧的公斤数，观察原书第 10 页统计的新鲜空气消耗量与废气排放量！",
+      "audio": "audio/lab-env-02-st3.mp3",
+      "unit": "公斤",
+      "min": 1,
+      "max": 10,
+      "step": 1,
+      "defaultValue": 2,
+      "tiers": [
+        {
+          "label": "氮氧化物排放（约 12 克/公斤）",
+          "ratio": 0.012,
+          "color": "#f9d6c2",
+          "image": "images/lab/u2-exhaust.webp"
+        },
+        {
+          "label": "一氧化碳排放（约 180 克/公斤）",
+          "ratio": 0.18,
+          "color": "#fde8b8",
+          "image": "images/lab/u2-co.webp"
+        },
+        {
+          "label": "燃烧消耗汽油量",
+          "ratio": 1,
+          "color": "#d7f0c7",
+          "image": "images/lab/u2-fuel.webp"
+        },
+        {
+          "label": "消耗新鲜空气量（15 倍！）",
+          "ratio": 15,
+          "color": "#bae6fd",
+          "image": "images/lab/u2-air.webp"
+        }
+      ],
+      "conclusion": "燃油车每烧 1 公斤汽油，就要消耗 15 公斤新鲜空气，还会排出 150 到 200 克一氧化碳和多种废气！少开燃油车、多坐公交或新能源车，能帮城市省下大量新鲜空气。",
+      "conclusionAudio": "audio/lab-env-02-st3-ok.mp3"
+    }
+  ],
+  "victoryText": "太棒了！你已经掌握了现代生活环境的全部秘密，获得绿色城市小设计师徽章！",
+  "victoryAudio": "audio/lab-env-02-victory.mp3"
+}

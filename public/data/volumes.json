@@ -9,7 +9,8 @@
       "tocFile": "data/toc/nature.json",
       "status": "active",
       "plannedEntries": 157,
-      "readyEntries": 11
+      "readyEntries": 70,
+      "totalEntries": 1097
     },
     {
       "id": "science",

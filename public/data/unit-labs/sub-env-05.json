@@ -1,0 +1,144 @@
+{
+  "id": "sub-env-05",
+  "subcategoryId": "sub-env-05",
+  "title": "第 5 小单元巩固工坊：拯救地球小卫士",
+  "subtitle": "完成 3 个生态守护挑战，毕业第一篇《人类与环境》！",
+  "badgeName": "地球终极守护官",
+  "stages": [
+    {
+      "id": "st-resources",
+      "type": "classify",
+      "title": "第 1 关：给自然资源分分类",
+      "instruction": "把下面 6 种自然资源放进「生态与生物资源」或「不可再生矿产资源」两个篮子里吧！",
+      "audio": "audio/lab-env-05-st1.mp3",
+      "buckets": [
+        {
+          "id": "renew",
+          "label": "生态 / 生物资源",
+          "hint": "阳光风力潮汐或可再生动植物"
+        },
+        {
+          "id": "mineral",
+          "label": "不可再生矿产",
+          "hint": "煤炭、石油、天然气与矿渣"
+        }
+      ],
+      "items": [
+        {
+          "id": "sun",
+          "label": "阳光与风力",
+          "bucketId": "renew",
+          "image": "images/lab/u5-sun-wind.webp",
+          "fact": "光、热、风力、潮汐都属于恒定生态资源。"
+        },
+        {
+          "id": "forest",
+          "label": "森林与动物",
+          "bucketId": "renew",
+          "image": "images/lab/u5-forest.webp",
+          "fact": "动植物和土壤属于可再生的生物资源，但仍要科学保护。"
+        },
+        {
+          "id": "water",
+          "label": "江河与潮汐",
+          "bucketId": "renew",
+          "image": "images/lab/u5-water.webp",
+          "fact": "水力和潮汐属于生态资源，我国人均淡水偏少，必须节约用水。"
+        },
+        {
+          "id": "coal",
+          "label": "煤炭",
+          "bucketId": "mineral",
+          "image": "images/lab/u5-coal.webp",
+          "fact": "煤炭是亿万年形成的不可再生矿产资源。"
+        },
+        {
+          "id": "oil",
+          "label": "石油与天然气",
+          "bucketId": "mineral",
+          "image": "images/lab/u5-oil.webp",
+          "fact": "石油和天然气用一点少一点，必须合理开发利用。"
+        },
+        {
+          "id": "slag",
+          "label": "钢渣制水泥",
+          "bucketId": "mineral",
+          "image": "images/lab/u5-slag.webp",
+          "fact": "矿渣来自不可再生矿产，用无废技术变成水泥就是“弃之为废，用之为宝”。"
+        }
+      ],
+      "successText": "全部分对啦！分清哪些资源可再生、哪些不可再生，才能合理开发保护地球。",
+      "successAudio": "audio/lab-env-05-st1-ok.mp3",
+      "wrongHint": "想一想：它是阳光水流森林，还是地下挖出来的煤、石油和矿渣呢？",
+      "wrongAudio": "audio/lab-env-05-st1-wrong.mp3"
+    },
+    {
+      "id": "st-mulberry",
+      "type": "sequence",
+      "title": "第 2 关：桑基鱼塘生态大循环",
+      "instruction": "按珠江三角洲“桑基鱼塘”的能量循环顺序，依次点亮下面 4 个步骤！",
+      "audio": "audio/lab-env-05-st2.mp3",
+      "steps": [
+        {
+          "id": "m1",
+          "label": "种桑养蚕（桑叶喂蚕）",
+          "image": "images/lab/u5-mulberry.webp"
+        },
+        {
+          "id": "m2",
+          "label": "蚕砂喂鱼（蚕粪入塘）",
+          "image": "images/lab/u5-silkworm.webp"
+        },
+        {
+          "id": "m3",
+          "label": "鱼粪肥塘（水肥鱼壮）",
+          "image": "images/lab/u5-fish.webp"
+        },
+        {
+          "id": "m4",
+          "label": "塘泥肥桑（滋养桑树）",
+          "image": "images/lab/u5-mud.webp"
+        }
+      ],
+      "successText": "太棒了！“种桑养蚕、蚕砂喂鱼、鱼粪肥塘、塘泥肥桑”就是零浪费的中国传统生态农业奇迹！",
+      "successAudio": "audio/lab-env-05-st2-ok.mp3",
+      "wrongHint": "顺着吃和滋养的链条来排：桑叶养蚕 → 蚕砂喂鱼 → 鱼粪肥塘 → 塘泥肥桑。",
+      "wrongAudio": "audio/lab-env-05-st2-wrong.mp3"
+    },
+    {
+      "id": "st-foursteps",
+      "type": "sequence",
+      "title": "第 3 关：世界环保四部曲排排看",
+      "instruction": "人类保护地球经历了哪四个由浅入深的阶段？按历史顺序依次点出来吧！",
+      "audio": "audio/lab-env-05-st3.mp3",
+      "steps": [
+        {
+          "id": "p1",
+          "label": "第一阶段 · 被动限制排放",
+          "image": "images/lab/u5-step-limit.webp"
+        },
+        {
+          "id": "p2",
+          "label": "第二阶段 · 公害后应急治理",
+          "image": "images/lab/u5-step-treat.webp"
+        },
+        {
+          "id": "p3",
+          "label": "第三阶段 · 以防为主综合预防",
+          "image": "images/lab/u5-step-prevent.webp"
+        },
+        {
+          "id": "p4",
+          "label": "第四阶段 · 人与自然整体规划",
+          "image": "images/lab/u5-step-plan.webp"
+        }
+      ],
+      "successText": "顺序完全正确！人类环保正一步步从被动限制，走向预防与人与自然和谐共生的整体规划！",
+      "successAudio": "audio/lab-env-05-st3-ok.mp3",
+      "wrongHint": "记住原书总结的四部曲口诀：限制 → 治理 → 预防 → 规划。",
+      "wrongAudio": "audio/lab-env-05-st3-wrong.mp3"
+    }
+  ],
+  "victoryText": "恭喜通关！你成功拿到了地球终极守护官徽章，正式学完第一篇《人类与环境》全部 57 篇百科知识！",
+  "victoryAudio": "audio/lab-env-05-victory.mp3"
+}

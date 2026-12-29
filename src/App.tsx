@@ -72,12 +72,13 @@ export const App: React.FC = () => {
   };
 
   const openEntry = async (vol: VolumeMeta, entry: TocEntry) => {
-    if (!entry.articleFile) return;
+    const file = entry.articleFile || (entry.status === 'ready' ? `data/articles/${entry.id}.json` : undefined);
+    if (!file) return;
     stopAudio();
     setLoading(true);
     setRoute({ kind: 'article', volume: vol, entry });
     try {
-      const res = await fetch(`./${entry.articleFile}`);
+      const res = await fetch(`./${file}`);
       const data: ArticleData = await res.json();
       setArticle(data);
       setProgress(markArticleRead(entry.id));
