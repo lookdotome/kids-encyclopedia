@@ -1695,7 +1695,7 @@ button, .pill-btn, .vol-tab, .spread-tab, .lab-chip, .lab-bucket {
   flex: 1;
   min-height: 0;
   display: grid;
-  grid-template-columns: 46% 1fr;
+  grid-template-columns: 1fr 1fr;
   background: #ffffff;
   border-radius: 15px;
   /* 左右外侧叠层书页厚度感 */
@@ -1720,13 +1720,13 @@ button, .pill-btn, .vol-tab, .spread-tab, .lab-chip, .lab-bucket {
 }
 
 .book-page-left {
-  padding: 12px 22px 10px 16px;
+  padding: 14px 24px 10px 18px;
   gap: 8px;
   background: linear-gradient(90deg, #ffffff 91%, #eef3fa 97%, #dde6f2 100%);
 }
 
 .book-page-right {
-  padding: 12px 18px 10px 24px;
+  padding: 14px 18px 10px 24px;
   background: linear-gradient(270deg, #ffffff 92%, #f1f5fb 98%, #e2eaf5 100%);
   overflow: hidden;
 }
@@ -1735,8 +1735,8 @@ button, .pill-btn, .vol-tab, .spread-tab, .lab-chip, .lab-bucket {
   position: absolute;
   top: 0;
   bottom: 0;
-  left: 46%;
-  width: 24px;
+  left: 50%;
+  width: 26px;
   transform: translateX(-50%);
   pointer-events: none;
   z-index: 6;
@@ -1796,15 +1796,15 @@ button, .pill-btn, .vol-tab, .spread-tab, .lab-chip, .lab-bucket {
 }
 
 .book-flip-leaf.flip-next {
-  left: 46%;
-  width: 54%;
+  left: 50%;
+  width: 50%;
   transform-origin: left center;
   animation: bookTurnNext 0.44s cubic-bezier(0.32, 0.04, 0.18, 1) forwards;
 }
 
 .book-flip-leaf.flip-prev {
   left: 0;
-  width: 46%;
+  width: 50%;
   transform-origin: right center;
   animation: bookTurnPrev 0.44s cubic-bezier(0.32, 0.04, 0.18, 1) forwards;
 }
@@ -1895,5 +1895,132 @@ button, .pill-btn, .vol-tab, .spread-tab, .lab-chip, .lab-bucket {
   @keyframes mobileSlidePrev {
     0% { opacity: 0.7; transform: translateX(-18px); }
     100% { opacity: 1; transform: translateX(0); }
+  }
+}
+
+
+/* ===== 单元巩固工坊弹窗蓝白大圆角触控组件（>=56px 触控热区） ===== */
+.lab-chip {
+  min-height: 46px;
+  padding: 0 16px;
+  border-radius: 14px;
+  border: 2px solid #c6daf5;
+  background: #ffffff;
+  color: #162433;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(26, 111, 212, 0.08);
+  transition: transform 0.12s ease, border-color 0.15s, background 0.15s, box-shadow 0.15s;
+}
+
+.lab-chip:hover:not(:disabled) {
+  border-color: #1a6fd4;
+  background: #f2f8ff;
+}
+
+.lab-chip.selected {
+  background: #1a6fd4;
+  border-color: #1a6fd4;
+  color: #ffffff;
+  box-shadow: 0 6px 16px rgba(26, 111, 212, 0.28);
+  transform: translateY(-1px);
+}
+
+.lab-buckets {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.lab-bucket {
+  min-height: 124px;
+  padding: 14px 12px;
+  border-radius: 16px;
+  border: 2px dashed #9ec2f2;
+  background: #f5f9ff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s, transform 0.12s;
+}
+
+.lab-bucket:hover {
+  border-color: #1a6fd4;
+  background: #eaf3ff;
+  transform: translateY(-1px);
+}
+
+.lab-order-slots {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+}
+
+.lab-slot {
+  min-height: 58px;
+  padding: 8px 6px;
+  border-radius: 14px;
+  border: 2px dashed #c0d4ee;
+  background: #f5f9ff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  font-size: 13.5px;
+  font-weight: 800;
+  color: var(--muted);
+}
+
+.lab-slot.filled {
+  border-style: solid;
+  border-color: #1a6fd4;
+  background: #eaf3ff;
+  color: #162433;
+}
+
+.lab-slot-num {
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  background: #dbe9fc;
+  color: #1a6fd4;
+  font-size: 12px;
+  font-weight: 900;
+  display: grid;
+  place-items: center;
+}
+
+.lab-feedback {
+  margin-top: 12px;
+  padding: 11px 14px;
+  border-radius: 14px;
+  font-size: 14.5px;
+  font-weight: 700;
+  line-height: 1.55;
+}
+
+.lab-feedback.ok {
+  background: #e7f6ee;
+  border: 1.5px solid #8fd4b0;
+  color: #146c43;
+}
+
+.lab-feedback.err {
+  background: #fff1f0;
+  border: 1.5px solid #f5b4b0;
+  color: #b42318;
+}
+
+@media (max-width: 767px) {
+  .lab-buckets {
+    grid-template-columns: 1fr;
+  }
+  .lab-order-slots {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
