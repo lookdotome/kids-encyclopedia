@@ -3089,147 +3089,196 @@
               "id": "nature-geo1-01",
               "title": "最大最深的海——珊瑚海",
               "page": 209,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 209,
+              "articleFile": "data/articles/nature-geo1-01.json"
             },
             {
               "id": "nature-geo1-02",
               "title": "最小的海——马尔马拉海",
               "page": 209,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 209,
+              "articleFile": "data/articles/nature-geo1-02.json"
             },
             {
               "id": "nature-geo1-03",
               "title": "最浅的海——亚速海",
               "page": 210,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 210,
+              "articleFile": "data/articles/nature-geo1-03.json"
             },
             {
               "id": "nature-geo1-04",
               "title": "最咸的海——红海",
               "page": 210,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 210,
+              "articleFile": "data/articles/nature-geo1-04.json"
             },
             {
               "id": "nature-geo1-05",
               "title": "最淡的海——波罗的海",
               "page": 210,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 210,
+              "articleFile": "data/articles/nature-geo1-05.json"
             },
             {
               "id": "nature-geo1-06",
               "title": "中国最大的外海——南海",
               "page": 211,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 211,
+              "articleFile": "data/articles/nature-geo1-06.json"
             },
             {
               "id": "nature-geo1-07",
               "title": "三大洲之间的海——地中海",
               "page": 211,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 211,
+              "articleFile": "data/articles/nature-geo1-07.json"
             },
             {
               "id": "nature-geo1-08",
               "title": "没有海岸的海——马尾藻海",
               "page": 212,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 212,
+              "articleFile": "data/articles/nature-geo1-08.json"
             },
             {
               "id": "nature-geo1-09",
               "title": "死气沉沉的海——黑海",
               "page": 212,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 212,
+              "articleFile": "data/articles/nature-geo1-09.json"
             },
             {
               "id": "nature-geo1-10",
               "title": "多岛之海——爱琴海",
               "page": 213,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 213,
+              "articleFile": "data/articles/nature-geo1-10.json"
             },
             {
               "id": "nature-geo1-11",
               "title": "最大的内海——加勒比海",
               "page": 213,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 213,
+              "articleFile": "data/articles/nature-geo1-11.json"
             },
             {
               "id": "nature-geo1-12",
               "title": "最大的海湾——孟加拉湾",
               "page": 214,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 214,
+              "articleFile": "data/articles/nature-geo1-12.json"
             },
             {
               "id": "nature-geo1-13",
               "title": "世界第二大湾——墨西哥湾",
               "page": 214,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 214,
+              "articleFile": "data/articles/nature-geo1-13.json"
             },
             {
               "id": "nature-geo1-14",
               "title": "“妇女”湾——几内亚湾",
               "page": 215,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 215,
+              "articleFile": "data/articles/nature-geo1-14.json"
             },
             {
               "id": "nature-geo1-15",
               "title": "石油宝库——波斯湾",
               "page": 215,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 215,
+              "articleFile": "data/articles/nature-geo1-15.json"
             },
             {
               "id": "nature-geo1-16",
               "title": "最长的海峡——莫桑比克海峡",
               "page": 215,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 215,
+              "articleFile": "data/articles/nature-geo1-16.json"
             },
             {
               "id": "nature-geo1-17",
               "title": "最宽最深的海峡——德雷克海峡",
               "page": 216,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 216,
+              "articleFile": "data/articles/nature-geo1-17.json"
             },
             {
               "id": "nature-geo1-18",
               "title": "远东十字路口——马六甲海峡",
               "page": 216,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 216,
+              "articleFile": "data/articles/nature-geo1-18.json"
             },
             {
               "id": "nature-geo1-19",
               "title": "运输最繁忙的海峡——英吉利海峡",
               "page": 216,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 216,
+              "articleFile": "data/articles/nature-geo1-19.json"
             },
             {
               "id": "nature-geo1-20",
               "title": "迂回曲折的海峡——麦哲伦海峡",
               "page": 217,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 217,
+              "articleFile": "data/articles/nature-geo1-20.json"
             },
             {
               "id": "nature-geo1-21",
               "title": "分界线众多的地方——白令海峡",
               "page": 217,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 217,
+              "articleFile": "data/articles/nature-geo1-21.json"
             },
             {
               "id": "nature-geo1-22",
               "title": "大西洋与地中海的咽喉——直布罗陀海峡",
               "page": 218,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 218,
+              "articleFile": "data/articles/nature-geo1-22.json"
             },
             {
               "id": "nature-geo1-23",
               "title": "西方世界的生命线——霍尔木兹海峡",
               "page": 218,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 218,
+              "articleFile": "data/articles/nature-geo1-23.json"
             },
             {
               "id": "nature-geo1-24",
               "title": "黑海和地中海的纽带——黑海海峡",
               "page": 219,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 219,
+              "articleFile": "data/articles/nature-geo1-24.json"
             }
-          ]
+          ],
+          "labId": "sub-geo-01"
         },
         {
           "id": "sub-geo-02",

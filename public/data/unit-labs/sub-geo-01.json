@@ -1,0 +1,109 @@
+{
+  "id": "sub-geo-01",
+  "subcategoryId": "sub-geo-01",
+  "title": "第 1 小单元巩固工坊：各种各样的海",
+  "subtitle": "欢迎来到第四篇《地理风貌》第一关！先给四大名海按“海水含盐度从最咸到最淡”排队，再把世界著名海湾与海峡送回各自档案盒！",
+  "badgeName": "七海航海大舰长",
+  "stages": [
+    {
+      "id": "st-sea-salinity-order",
+      "type": "sequence",
+      "title": "第 1 关：世界名海咸度大比拼！按海水含盐度从“最咸”到“最淡”排排队",
+      "instruction": "把下面 4 片个性十足的名海，按照**表层海水含盐度从最高（最咸）到最低（最淡）**的顺序依次点亮吧！",
+      "audio": "audio/lab-geo-01-st1.mp3",
+      "steps": [
+        {
+          "id": "sl1",
+          "label": "1. 红海（41‰–42‰）：世界最咸的海，海底热洞甚至超 270‰",
+          "image": "images/lab/lab-geo1-redsea.webp"
+        },
+        {
+          "id": "sl2",
+          "label": "2. 珊瑚海（约 35‰ 正常海盐）：世界最大最深的海，清澈滋养大堡礁",
+          "image": "images/lab/lab-geo1-coralsea.webp"
+        },
+        {
+          "id": "sl3",
+          "label": "3. 亚速海（9‰–11‰）：世界最浅的海，含盐较低成肥沃大鱼塘",
+          "image": "images/lab/lab-geo1-azov.webp"
+        },
+        {
+          "id": "sl4",
+          "label": "4. 波罗的海（7‰–8‰）：世界最淡的海，舀起海水几乎尝不出咸味",
+          "image": "images/lab/lab-geo1-baltic.webp"
+        }
+      ],
+      "successText": "太准啦！红海（最咸）→ 珊瑚海（正常）→ 亚速海（偏淡）→ 波罗的海（最淡），你完全掌握了海洋咸度密码！",
+      "successAudio": "audio/lab-geo-01-st1-ok.mp3",
+      "wrongHint": "按含盐度从高到低排：红海（41‰+）→ 珊瑚海（约 35‰）→ 亚速海（9‰–11‰）→ 波罗的海（7‰–8‰）！",
+      "wrongAudio": "audio/lab-geo-01-st1-wrong.mp3"
+    },
+    {
+      "id": "st-bays-vs-straits",
+      "type": "classify",
+      "title": "第 2 关：海湾 vs 海峡大分类！分清“怀抱大洋的海湾”与“咽喉通道的海峡”",
+      "instruction": "把下面 6 处享誉世界的海洋地理奇观，准确放进「世界著名大海湾」和「世界著名咽喉海峡」两个航海档案盒！",
+      "audio": "audio/lab-geo-01-st2.mp3",
+      "buckets": [
+        {
+          "id": "bay",
+          "label": "世界著名大海湾",
+          "hint": "深深凹进陆地的广阔海湾"
+        },
+        {
+          "id": "strait",
+          "label": "世界著名咽喉海峡",
+          "hint": "两块陆地之间连通海域的狭窄通道"
+        }
+      ],
+      "items": [
+        {
+          "id": "bengal",
+          "label": "孟加拉湾（217.3 万平方公里，世界最大海湾）",
+          "bucketId": "bay",
+          "image": "images/lab/lab-geo1-bengal.webp",
+          "fact": "唯一面积超 200 万平方公里的海湾，接纳恒河与雅鲁藏布江！"
+        },
+        {
+          "id": "mexico",
+          "label": "墨西哥湾（154.3 万平方公里，孕育湾流与油气）",
+          "bucketId": "bay",
+          "image": "images/lab/lab-geo1-mexico.webp",
+          "fact": "世界第二大湾，也是温暖欧美气候的墨西哥湾暖流出发站！"
+        },
+        {
+          "id": "persian",
+          "label": "波斯湾（石油宝库，夏季边缘达 36℃ 世界最热湾）",
+          "bucketId": "bay",
+          "image": "images/lab/lab-geo1-persian.webp",
+          "fact": "储藏全球一半以上石油，同时是世界水温最高的海湾！"
+        },
+        {
+          "id": "malacca",
+          "label": "马六甲海峡（远东十字路口，年过 10 万艘大船）",
+          "bucketId": "strait",
+          "image": "images/lab/lab-geo1-malacca.webp",
+          "fact": "东连南海太平洋、西通印度洋，东端坐落世界大港新加坡！"
+        },
+        {
+          "id": "bering",
+          "label": "白令海峡（六重分界线，隔 4 公里两岛相差一天）",
+          "bucketId": "strait",
+          "image": "images/lab/lab-geo1-bering.webp",
+          "fact": "同时分开两洋、两海、两洲、两国、两半岛与国际日期变更线！"
+        },
+        {
+          "id": "gibraltar",
+          "label": "直布罗陀海峡（最窄 13 公里，欧非咽喉双层海流）",
+          "bucketId": "strait",
+          "image": "images/lab/lab-geo1-gibraltar.webp",
+          "fact": "表层涌入大西洋淡海水、深层排出地中海咸海水，保地中海不干！"
+        }
+      ],
+      "successText": "航线全绿！海湾与海峡的地理之最你统统拿捏，恭喜荣获“七海航海大舰长”勋章！",
+      "successAudio": "audio/lab-geo-01-st2-ok.mp3",
+      "wrongHint": "看清名字与形态：孟加拉湾、墨西哥湾、波斯湾是大海湾；马六甲、白令、直布罗陀是连通海域的咽喉海峡！",
+      "wrongAudio": "audio/lab-geo-01-st2-wrong.mp3"
+    }
+  ]
+}
