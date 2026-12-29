@@ -2859,87 +2859,116 @@
               "id": "nature-earth13-01",
               "title": "大地的缩影——地图",
               "page": 188,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 188,
+              "articleFile": "data/articles/nature-earth13-01.json"
             },
             {
               "id": "nature-earth13-02",
               "title": "海上指南——航海图",
               "page": 189,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 189,
+              "articleFile": "data/articles/nature-earth13-02.json"
             },
             {
               "id": "nature-earth13-03",
               "title": "南北半球的分界线——赤道",
               "page": 189,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 189,
+              "articleFile": "data/articles/nature-earth13-03.json"
             },
             {
               "id": "nature-earth13-04",
               "title": "地球上的网——经线和纬线",
               "page": 190,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 190,
+              "articleFile": "data/articles/nature-earth13-04.json"
             },
             {
               "id": "nature-earth13-05",
               "title": "热温带的分界线——南北回归线",
               "page": 190,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 190,
+              "articleFile": "data/articles/nature-earth13-05.json"
             },
             {
               "id": "nature-earth13-06",
               "title": "温寒带的分界线——南北极圈",
               "page": 191,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 191,
+              "articleFile": "data/articles/nature-earth13-06.json"
             },
             {
               "id": "nature-earth13-07",
               "title": "地球之端——两极",
               "page": 192,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 192,
+              "articleFile": "data/articles/nature-earth13-07.json"
             },
             {
               "id": "nature-earth13-08",
               "title": "地球上的指南——方向",
               "page": 192,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 192,
+              "articleFile": "data/articles/nature-earth13-08.json"
             },
             {
               "id": "nature-earth13-09",
               "title": "各国的地方时间——时区",
               "page": 193,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 193,
+              "articleFile": "data/articles/nature-earth13-09.json"
             },
             {
               "id": "nature-earth13-10",
               "title": "格林威治时间——国际标准时间",
               "page": 193,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 193,
+              "articleFile": "data/articles/nature-earth13-10.json"
             },
             {
               "id": "nature-earth13-11",
               "title": "国际日期变更线",
               "page": 194,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 194,
+              "articleFile": "data/articles/nature-earth13-11.json"
             },
             {
               "id": "nature-earth13-12",
               "title": "地球上的五个气候带",
               "page": 194,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 194,
+              "articleFile": "data/articles/nature-earth13-12.json"
             },
             {
               "id": "nature-earth13-13",
               "title": "地球公转与春夏秋冬",
               "page": 195,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 195,
+              "articleFile": "data/articles/nature-earth13-13.json"
             },
             {
               "id": "nature-earth13-14",
               "title": "地球自转与昼夜更替",
               "page": 195,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 195,
+              "articleFile": "data/articles/nature-earth13-14.json"
             }
-          ]
+          ],
+          "labId": "sub-earth-13"
         },
         {
           "id": "sub-earth-14",
@@ -2949,75 +2978,100 @@
               "id": "nature-earth14-01",
               "title": "世界第一大洲——亚洲",
               "page": 196,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 196,
+              "articleFile": "data/articles/nature-earth14-01.json"
             },
             {
               "id": "nature-earth14-02",
               "title": "高原大陆——非洲",
               "page": 197,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 197,
+              "articleFile": "data/articles/nature-earth14-02.json"
             },
             {
               "id": "nature-earth14-03",
               "title": "世界第三大洲——北美洲",
               "page": 198,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 198,
+              "articleFile": "data/articles/nature-earth14-03.json"
             },
             {
               "id": "nature-earth14-04",
               "title": "三角大陆——南美洲",
               "page": 199,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 199,
+              "articleFile": "data/articles/nature-earth14-04.json"
             },
             {
               "id": "nature-earth14-05",
               "title": "半岛大陆——欧洲",
               "page": 201,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 200,
+              "articleFile": "data/articles/nature-earth14-05.json"
             },
             {
               "id": "nature-earth14-06",
               "title": "世界最小的洲——大洋洲",
               "page": 202,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 202,
+              "articleFile": "data/articles/nature-earth14-06.json"
             },
             {
               "id": "nature-earth14-07",
               "title": "冰雪大陆——南极洲",
               "page": 203,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 203,
+              "articleFile": "data/articles/nature-earth14-07.json"
             },
             {
               "id": "nature-earth14-08",
               "title": "世界第一大洋——太平洋",
               "page": 204,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 204,
+              "articleFile": "data/articles/nature-earth14-08.json"
             },
             {
               "id": "nature-earth14-09",
               "title": "世界第二大洋——大西洋",
               "page": 204,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 205,
+              "articleFile": "data/articles/nature-earth14-09.json"
             },
             {
               "id": "nature-earth14-10",
               "title": "世界第三大洋——印度洋",
               "page": 206,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 206,
+              "articleFile": "data/articles/nature-earth14-10.json"
             },
             {
               "id": "nature-earth14-11",
               "title": "世界最小的洋——北冰洋",
               "page": 206,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 206,
+              "articleFile": "data/articles/nature-earth14-11.json"
             },
             {
               "id": "nature-earth14-12",
               "title": "中国的地理位置",
               "page": 207,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 207,
+              "articleFile": "data/articles/nature-earth14-12.json"
             }
-          ]
+          ],
+          "labId": "sub-earth-14"
         }
       ]
     },

@@ -1,0 +1,109 @@
+{
+  "id": "sub-earth-14",
+  "subcategoryId": "sub-earth-14",
+  "title": "第 14 小单元巩固工坊：地球上的大陆与海洋",
+  "subtitle": "恭喜来到第三篇《地球纵横》收官大关！给四大洋按面积从大到小排队，再把世界之最送回正确的“大陆”或“大洋”档案盒！",
+  "badgeName": "环球大洲大洋总司令",
+  "stages": [
+    {
+      "id": "st-oceans-order",
+      "type": "sequence",
+      "title": "第 1 关：世界四大洋比大小！按面积从大到小依次点亮",
+      "instruction": "把地球上经典的四大洋，按**面积从最大到最小**的顺序排成一条蓝色队列吧！",
+      "audio": "audio/lab-earth-14-st1.mp3",
+      "steps": [
+        {
+          "id": "oc1",
+          "label": "1. 太平洋（1.8 亿平方公里）：世界第一大洋，占全球海洋整整一半",
+          "image": "images/lab/lab-earth14-pacific.webp"
+        },
+        {
+          "id": "oc2",
+          "label": "2. 大西洋（9337 万平方公里）：世界第二大洋，“S”形海岸启发大陆漂移",
+          "image": "images/lab/lab-earth14-atlantic.webp"
+        },
+        {
+          "id": "oc3",
+          "label": "3. 印度洋（7410 万平方公里）：世界第三大洋，拥有冬夏反向的季风洋流",
+          "image": "images/lab/lab-earth14-indian.webp"
+        },
+        {
+          "id": "oc4",
+          "label": "4. 北冰洋（1310 万平方公里）：世界最小最浅的大洋，2/3 海面常年覆冰",
+          "image": "images/lab/lab-earth14-arctic.webp"
+        }
+      ],
+      "successText": "太棒了！太大印北——太平洋 → 大西洋 → 印度洋 → 北冰洋，四大洋排名一字不差！（现代还新增了南冰洋合称五大洋哦！）",
+      "successAudio": "audio/lab-earth-14-st1-ok.mp3",
+      "wrongHint": "按面积从大到小记口诀“太大印北”：太平洋（1.8 亿）→ 大西洋（9337 万）→ 印度洋（7410 万）→ 北冰洋（1310 万）！",
+      "wrongAudio": "audio/lab-earth-14-st1-wrong.mp3"
+    },
+    {
+      "id": "st-east-vs-west-continents",
+      "type": "classify",
+      "title": "第 2 关：七大洲地理奇观大分类！谁住在“东半球为主”、谁住在“西半球或南极”？",
+      "instruction": "把下面 6 个大洲的王牌名片，准确放进「东半球主力大洲（亚/非/欧/大洋）」和「西半球与南极大陆（北美/南美/南极）」两个地球档案盒！",
+      "audio": "audio/lab-earth-14-st2.mp3",
+      "buckets": [
+        {
+          "id": "east",
+          "label": "东半球主力大洲（亚、非、欧、大洋）",
+          "hint": "亚洲、非洲、欧洲与大洋洲的王牌奇观"
+        },
+        {
+          "id": "west_polar",
+          "label": "西半球与南极（北美、南美、南极）",
+          "hint": "北美洲、南美洲与南极洲的王牌奇观"
+        }
+      ],
+      "items": [
+        {
+          "id": "asia",
+          "label": "亚洲：4400 万平方公里世界第一大洲，中国屹立其东部",
+          "bucketId": "east",
+          "image": "images/lab/lab-earth14-asia.webp",
+          "fact": "亚洲中部青藏高原高耸、大河呈放射状奔流入海！"
+        },
+        {
+          "id": "africa",
+          "label": "非洲：高原大陆、撒哈拉沙漠、尼罗河与东非大裂谷",
+          "bucketId": "east",
+          "image": "images/lab/lab-earth14-africa.webp",
+          "fact": "非洲是世界第二大洲，也是热带野生动物的天堂！"
+        },
+        {
+          "id": "oceania",
+          "label": "大洋洲：世界最小洲，2000 公里大堡礁、袋鼠与鸭嘴兽",
+          "bucketId": "east",
+          "image": "images/lab/lab-earth14-oceania.webp",
+          "fact": "澳大利亚长期孤立漂泊，保存了独一无二的古老物种！"
+        },
+        {
+          "id": "namerica",
+          "label": "北美洲：落基山脉、北美五大淡水湖与 13 个岛国",
+          "bucketId": "west_polar",
+          "image": "images/lab/lab-earth14-namerica.webp",
+          "fact": "北美洲位于西半球北部，拥有世界最大的淡水湖群！"
+        },
+        {
+          "id": "samerica",
+          "label": "南美洲：9000 公里安第斯山、亚马孙雨林与巨型王莲",
+          "bucketId": "west_polar",
+          "image": "images/lab/lab-earth14-samerica.webp",
+          "fact": "南美洲是西半球南部的大三角大陆，拥有最大高原巴西高原！"
+        },
+        {
+          "id": "antarctica",
+          "label": "南极洲：2000 米世界最大冰库、企鹅与中国五座科考站",
+          "bucketId": "west_polar",
+          "image": "images/lab/lab-earth14-antarctica.webp",
+          "fact": "南极洲位于地球最南端，是唯一没有常住居民的冰雪大陆！"
+        }
+      ],
+      "successText": "完美通关！恭喜你学完了整部第三篇《地球纵横》，荣获“环球大洲大洋总司令”勋章！",
+      "successAudio": "audio/lab-earth-14-st2-ok.mp3",
+      "wrongHint": "记住：亚洲、非洲、大洋洲主要在东半球；北美洲、南美洲在西半球，南极洲在地球最南端！",
+      "wrongAudio": "audio/lab-earth-14-st2-wrong.mp3"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "sub-earth-13",
+  "subcategoryId": "sub-earth-13",
+  "title": "第 13 小单元巩固工坊：地球上的时间和方位",
+  "subtitle": "完成 2 个环球时空小船长挑战，按纬度从北极走到赤道、并分清“地球自转”与“地球公转”带来的神奇现象！",
+  "badgeName": "环球时空小船长",
+  "stages": [
+    {
+      "id": "st-latitudes-order",
+      "type": "sequence",
+      "title": "第 1 关：坐飞船从北极点一路飞往赤道！按纬度从北到南排一排",
+      "instruction": "把下面 4 条地球仪上的重要纬线和极点，按**从最北端到地球正中央（赤道）**的顺序依次点亮吧！",
+      "audio": "audio/lab-earth-13-st1.mp3",
+      "steps": [
+        {
+          "id": "lt1",
+          "label": "1. 北极点（北纬 90°）：所有经线汇聚于此，站在这里四面全是南",
+          "image": "images/lab/lab-earth13-northpole.webp"
+        },
+        {
+          "id": "lt2",
+          "label": "2. 北极圈（北纬 66°34′）：北寒带与北温带分界线，圈内有极昼极夜",
+          "image": "images/lab/lab-earth13-arctic.webp"
+        },
+        {
+          "id": "lt3",
+          "label": "3. 北回归线（北纬 23°26′）：夏至正午太阳直射，广东从化有标志塔",
+          "image": "images/lab/lab-earth13-tropic.webp"
+        },
+        {
+          "id": "lt4",
+          "label": "4. 赤道（0° 纬线）：地球最长纬线圈，平分南北两半球",
+          "image": "images/lab/lab-earth13-equator.webp"
+        }
+      ],
+      "successText": "全对啦！90° 北极点 → 66°34′ 北极圈 → 23°26′ 北回归线 → 0° 赤道，地球仪上的重要纬线你全记牢了！",
+      "successAudio": "audio/lab-earth-13-st1-ok.mp3",
+      "wrongHint": "按从最北到中央排序：北极点（90°）→ 北极圈（66°34′）→ 北回归线（23°26′）→ 赤道（0°）！",
+      "wrongAudio": "audio/lab-earth-13-st1-wrong.mp3"
+    },
+    {
+      "id": "st-rotation-vs-revolution",
+      "type": "classify",
+      "title": "第 2 关：谁是“地球自转”的功劳？谁是“地球斜轴公转”的杰作？",
+      "instruction": "把下面 6 个神奇的地球时空现象，准确放进「地球自转造成的现象」和「地球斜轴公转造成的现象」两个档案盒吧！",
+      "audio": "audio/lab-earth-13-st2.mp3",
+      "buckets": [
+        {
+          "id": "rotation",
+          "label": "地球自转造成的现象",
+          "hint": "24 小时自西向东旋转带来的变化"
+        },
+        {
+          "id": "revolution",
+          "label": "地球斜轴公转造成的现象",
+          "hint": "一年绕太阳一圈带来的季节与日照变化"
+        }
+      ],
+      "items": [
+        {
+          "id": "daynight",
+          "label": "每天日出日落的昼夜更替与晨昏圈",
+          "bucketId": "rotation",
+          "image": "images/lab/lab-earth13-daynight.webp",
+          "fact": "地球每 24 小时自转一圈，向阳面为昼、背阳面为夜！"
+        },
+        {
+          "id": "timezones",
+          "label": "东早西晚的 24 个时区与国际日期变更线",
+          "bucketId": "rotation",
+          "image": "images/lab/lab-earth13-timezone.webp",
+          "fact": "自西向东自转令东边先见太阳，每 15° 经度相差 1 小时！"
+        },
+        {
+          "id": "coriolis",
+          "label": "北半球向右偏、南半球向左偏的地转偏向力",
+          "bucketId": "rotation",
+          "image": "images/lab/lab-earth13-coriolis.webp",
+          "fact": "地球自转产生无形偏向力，导弹、航海和航空都要修正它！"
+        },
+        {
+          "id": "seasons",
+          "label": "春夏秋冬四季交替与南北半球季节相反",
+          "bucketId": "revolution",
+          "image": "images/lab/lab-earth13-seasons.webp",
+          "fact": "地轴倾斜绕日公转，北半球穿棉袄时南半球正在海滨避暑！"
+        },
+        {
+          "id": "polarday",
+          "label": "南北极圈内 24 小时不落太阳的极昼与极夜",
+          "bucketId": "revolution",
+          "image": "images/lab/lab-earth13-polarday.webp",
+          "fact": "夏至整个北极圈极昼、南极圈极夜，冬至正好彻底反过来！"
+        },
+        {
+          "id": "fivezones",
+          "label": "热带、南北温带与南北寒带地球五带划分",
+          "bucketId": "revolution",
+          "image": "images/lab/lab-earth13-fivezones.webp",
+          "fact": "由斜轴公转决定的回归线与极圈，划分出地球五条冷暖带！"
+        }
+      ],
+      "successText": "太棒了！你彻底分清了地球自转和公转带来的全部时空大奥秘，恭喜成为环球时空小船长！",
+      "successAudio": "audio/lab-earth-13-st2-ok.mp3",
+      "wrongHint": "分一分：昼夜更替、时差时区、地转偏向力是自转造成的；四季更替、极昼极夜、地球五带是斜轴公转造成的！",
+      "wrongAudio": "audio/lab-earth-13-st2-wrong.mp3"
+    }
+  ]
+}
