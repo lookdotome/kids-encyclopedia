@@ -1,0 +1,115 @@
+{
+  "id": "sub-ani-05",
+  "subcategoryId": "sub-ani-05",
+  "title": "第 5 小单元巩固工坊：奇特古怪的动物",
+  "subtitle": "完成 2 个奇特动物挑战：先分清水里与陆地怪杰，再分清奇特外形与奇特绝招！",
+  "badgeName": "奇特动物小达人",
+  "stages": [
+    {
+      "id": "st-water-or-land",
+      "type": "classify",
+      "title": "第 1 关：水里的奇才，还是陆地上的怪杰？",
+      "instruction": "把下面 4 种奇特动物送进「水中奇才」和「陆地怪杰」两个档案盒。",
+      "audio": "audio/lab-ani-05-st1.mp3",
+      "buckets": [
+        {
+          "id": "water",
+          "label": "水中奇才",
+          "hint": "在大海或河流里施展奇特本领的鱼类"
+        },
+        {
+          "id": "land",
+          "label": "陆地怪杰",
+          "hint": "在热带树冠或森林里展现绝招的动物"
+        }
+      ],
+      "items": [
+        {
+          "id": "foureyes",
+          "label": "四眼鱼（一眼同时看水上水下）",
+          "bucketId": "water",
+          "image": "images/lab/lab-ani5-foureyes.webp",
+          "fact": "四眼鱼眼中的水平膜把眼睛一分为二，上半看空中、下半看水下。"
+        },
+        {
+          "id": "remora",
+          "label": "䲟鱼（头顶吸盘免费旅行）",
+          "bucketId": "water",
+          "image": "images/lab/lab-ani5-remora.webp",
+          "fact": "䲟鱼把第一背鳍变成吸盘，吸附在鲨鱼、海龟或轮船底部周游大海。"
+        },
+        {
+          "id": "chameleon",
+          "label": "避役（变色龙一目二视）",
+          "bucketId": "land",
+          "image": "images/lab/lab-ani5-chameleon.webp",
+          "fact": "避役在热带丛林树冠里能快速变色、两眼分开转动并弹舌捕虫。"
+        },
+        {
+          "id": "howler",
+          "label": "吼猴（喉咙自带回音器）",
+          "bucketId": "land",
+          "image": "images/lab/lab-ani5-howler.webp",
+          "fact": "吼猴群居在南美森林树冠上，靠特殊舌骨回音器发出震耳吼声。"
+        }
+      ],
+      "successText": "分对了！四眼鱼和䲟鱼是水里的奇才；避役和吼猴是森林树冠上的陆地怪杰。",
+      "successAudio": "audio/lab-ani-05-st1-ok.mp3",
+      "wrongHint": "四眼鱼和䲟鱼生活在水里；避役和吼猴生活在陆地森林中。",
+      "wrongAudio": "audio/lab-ani-05-st1-wrong.mp3"
+    },
+    {
+      "id": "st-shape-or-skill",
+      "type": "classify",
+      "title": "第 2 关：外形古怪，还是绝招惊人？",
+      "instruction": "把下面 4 种动物送进「奇特的身体外形」和「惊人的生存绝招」两个档案盒。",
+      "audio": "audio/lab-ani-05-st2.mp3",
+      "buckets": [
+        {
+          "id": "shape",
+          "label": "奇特的身体外形",
+          "hint": "长得像茶壶或空中飞翔的大蝙蝠"
+        },
+        {
+          "id": "skill",
+          "label": "惊人的生存绝招",
+          "hint": "能离水上岸爬树，或遇险时眼睛喷血"
+        }
+      ],
+      "items": [
+        {
+          "id": "seasquirt",
+          "label": "海鞘（形似茶壶的脊索动物）",
+          "bucketId": "shape",
+          "image": "images/lab/lab-ani5-seasquirt.webp",
+          "fact": "海鞘成体固着在海底像茶壶一样，一碰就从出水管喷出水柱。"
+        },
+        {
+          "id": "manta",
+          "label": "蝠鲼（展翼像大蝙蝠）",
+          "bucketId": "shape",
+          "image": "images/lab/lab-ani5-manta.webp",
+          "fact": "蝠鲼宽阔的胸鳍上下摆动，游起来就像空中飞翔的大蝙蝠。"
+        },
+        {
+          "id": "mudskipper",
+          "label": "弹涂鱼（离水爬树的小鱼）",
+          "bucketId": "skill",
+          "image": "images/lab/lab-ani5-mudskipper.webp",
+          "fact": "弹涂鱼能用湿润皮肤和口腔黏膜呼吸空气，靠胸鳍爬上红树林。"
+        },
+        {
+          "id": "hornedlizard",
+          "label": "角蟾（遇险时眼睛喷血）",
+          "bucketId": "skill",
+          "image": "images/lab/lab-ani5-hornedlizard.webp",
+          "fact": "沙漠里的角蟾（角蜥）遇到敌人时会鼓大肚子并从眼角喷出血柱。"
+        }
+      ],
+      "successText": "分对了！海鞘和蝠鲼的外形最让人过目难忘；弹涂鱼离水爬树和角蟾眼睛喷血是令人惊叹的绝招。",
+      "successAudio": "audio/lab-ani-05-st2-ok.mp3",
+      "wrongHint": "海鞘像茶壶、蝠鲼像蝙蝠，属于奇特的身体外形；弹涂鱼爬树和角蟾喷血属于惊人的生存绝招。",
+      "wrongAudio": "audio/lab-ani-05-st2-wrong.mp3"
+    }
+  ]
+}

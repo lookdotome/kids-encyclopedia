@@ -1,0 +1,115 @@
+{
+  "id": "sub-ani-02",
+  "subcategoryId": "sub-ani-02",
+  "title": "第 2 小单元巩固工坊：动物的行为与生存",
+  "subtitle": "完成 2 个行为挑战：先分清自我防御和互惠互助，再分清智慧通讯和忍饥耐渴！",
+  "badgeName": "动物行为小观察家",
+  "stages": [
+    {
+      "id": "st-defense-or-help",
+      "type": "classify",
+      "title": "第 1 关：自我防御，还是互惠互助？",
+      "instruction": "把下面 4 个动物故事送进「伪装与防御」和「互惠互助」两个档案盒。",
+      "audio": "audio/lab-ani-02-st1.mp3",
+      "buckets": [
+        {
+          "id": "defense",
+          "label": "伪装与防御",
+          "hint": "靠拟态、保护色或利刺保护自己"
+        },
+        {
+          "id": "help",
+          "label": "互惠互助",
+          "hint": "两种动物彼此帮忙、双方受益"
+        }
+      ],
+      "items": [
+        {
+          "id": "stick",
+          "label": "竹节虫（伪装成树枝）",
+          "bucketId": "defense",
+          "image": "images/lab/lab-ani2-stick.webp",
+          "fact": "竹节虫靠极像树枝的拟态躲避天敌。"
+        },
+        {
+          "id": "hedgehog",
+          "label": "刺猬（浑身防身利刺）",
+          "bucketId": "defense",
+          "image": "images/lab/lab-ani2-hedgehog.webp",
+          "fact": "刺猬身上的利刺是抵御捕食者的好武器。"
+        },
+        {
+          "id": "shrimp",
+          "label": "海葵虾与红海葵（盾牌换剩饭）",
+          "bucketId": "help",
+          "image": "images/lab/lab-ani2-shrimp.webp",
+          "fact": "海葵虾举起红海葵吓退入侵者，红海葵则吃海葵虾剩下的食物残肴。"
+        },
+        {
+          "id": "termite",
+          "label": "白蚁与超鞭毛虫（合力消化木头）",
+          "bucketId": "help",
+          "image": "images/lab/lab-ani2-termite.webp",
+          "fact": "超鞭毛虫帮白蚁分解木质纤维，双方都能获得养料。"
+        }
+      ],
+      "successText": "分对了！竹节虫和刺猬靠拟态与利刺自我防御；海葵虾与红海葵、白蚁与超鞭毛虫是互惠互助的好搭档。",
+      "successAudio": "audio/lab-ani-02-st1-ok.mp3",
+      "wrongHint": "竹节虫和刺猬属于伪装与防御；海葵虾与红海葵、白蚁与超鞭毛虫属于互惠互助。",
+      "wrongAudio": "audio/lab-ani-02-st1-wrong.mp3"
+    },
+    {
+      "id": "st-comm-or-endure",
+      "type": "classify",
+      "title": "第 2 关：通讯与智慧，还是忍饥耐渴？",
+      "instruction": "把下面 4 个动物绝活送进「通讯与智慧」和「忍饥耐渴」两个档案盒。",
+      "audio": "audio/lab-ani-02-st2.mp3",
+      "buckets": [
+        {
+          "id": "comm",
+          "label": "通讯与智慧",
+          "hint": "用舞蹈传递消息，或动脑筋使用工具"
+        },
+        {
+          "id": "endure",
+          "label": "忍饥耐渴",
+          "hint": "能在缺水或没有食物的环境里坚持很久"
+        }
+      ],
+      "items": [
+        {
+          "id": "bee",
+          "label": "蜜蜂（跳圆舞和摆尾舞）",
+          "bucketId": "comm",
+          "image": "images/lab/lab-ani2-bee.webp",
+          "fact": "工蜂用不同的舞步告诉同伴花蜜有多远、在哪个方向。"
+        },
+        {
+          "id": "chimp",
+          "label": "黑猩猩（叠木箱摘香蕉）",
+          "bucketId": "comm",
+          "image": "images/lab/lab-ani2-chimp.webp",
+          "fact": "黑猩猩不仅会叠木箱够香蕉，还会用草棒钓白蚁。"
+        },
+        {
+          "id": "camel",
+          "label": "骆驼（沙漠缺水走数十天）",
+          "bucketId": "endure",
+          "image": "images/lab/lab-ani2-camel.webp",
+          "fact": "骆驼靠一整套节水本领和驼峰储能，能在沙漠缺水行走很久。"
+        },
+        {
+          "id": "python",
+          "label": "大蟒蛇（能忍饥两年多）",
+          "bucketId": "endure",
+          "image": "images/lab/lab-ani2-python.webp",
+          "fact": "冷血动物能耗极低，大蟒蛇甚至能忍受极长时间不进食。"
+        }
+      ],
+      "successText": "分对了！蜜蜂跳舞和黑猩猩叠木箱属于通讯与智慧；骆驼和大蟒蛇是忍饥耐渴的生存高手。",
+      "successAudio": "audio/lab-ani-02-st2-ok.mp3",
+      "wrongHint": "蜜蜂和黑猩猩展示的是通讯与智慧；骆驼和大蟒蛇展示的是忍饥耐渴。",
+      "wrongAudio": "audio/lab-ani-02-st2-wrong.mp3"
+    }
+  ]
+}

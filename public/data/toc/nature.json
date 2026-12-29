@@ -4479,63 +4479,84 @@
               "id": "nature-ani2-01",
               "title": "动物的生存竞争",
               "page": 293,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 293,
+              "articleFile": "data/articles/nature-ani2-01.json"
             },
             {
               "id": "nature-ani2-02",
               "title": "动物的本能行为",
               "page": 294,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 294,
+              "articleFile": "data/articles/nature-ani2-02.json"
             },
             {
               "id": "nature-ani2-03",
               "title": "动物的行为进化",
               "page": 295,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 295,
+              "articleFile": "data/articles/nature-ani2-03.json"
             },
             {
               "id": "nature-ani2-04",
               "title": "动物的互惠互助",
               "page": 295,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 295,
+              "articleFile": "data/articles/nature-ani2-04.json"
             },
             {
               "id": "nature-ani2-05",
               "title": "动物的相关相克",
               "page": 296,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 296,
+              "articleFile": "data/articles/nature-ani2-05.json"
             },
             {
               "id": "nature-ani2-06",
               "title": "动物的通讯联络",
               "page": 296,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 296,
+              "articleFile": "data/articles/nature-ani2-06.json"
             },
             {
               "id": "nature-ani2-07",
               "title": "动物的聪明才智",
               "page": 297,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 297,
+              "articleFile": "data/articles/nature-ani2-07.json"
             },
             {
               "id": "nature-ani2-08",
               "title": "动物的疆域领地",
               "page": 297,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 297,
+              "articleFile": "data/articles/nature-ani2-08.json"
             },
             {
               "id": "nature-ani2-09",
               "title": "动物的耐饥渴力",
               "page": 298,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 298,
+              "articleFile": "data/articles/nature-ani2-09.json"
             },
             {
               "id": "nature-ani2-10",
               "title": "动物的寿命长短",
               "page": 299,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 299,
+              "articleFile": "data/articles/nature-ani2-10.json"
             }
-          ]
+          ],
+          "labId": "sub-ani-02"
         },
         {
           "id": "sub-ani-03",
@@ -4648,99 +4669,132 @@
               "id": "nature-ani4-01",
               "title": "中国国宝——大熊猫",
               "page": 305,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 305,
+              "articleFile": "data/articles/nature-ani4-01.json"
             },
             {
               "id": "nature-ani4-02",
               "title": "丛林之王——东北虎",
               "page": 306,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 306,
+              "articleFile": "data/articles/nature-ani4-02.json"
             },
             {
               "id": "nature-ani4-03",
               "title": "长江特产——扬子鳄",
               "page": 307,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 307,
+              "articleFile": "data/articles/nature-ani4-03.json"
             },
             {
               "id": "nature-ani4-04",
               "title": "游牧民族——中华鲟",
               "page": 307,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 307,
+              "articleFile": "data/articles/nature-ani4-04.json"
             },
             {
               "id": "nature-ani4-05",
               "title": "长寿之神——丹顶鹤",
               "page": 307,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 307,
+              "articleFile": "data/articles/nature-ani4-05.json"
             },
             {
               "id": "nature-ani4-06",
               "title": "东方宝石——朱鹮",
               "page": 308,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 308,
+              "articleFile": "data/articles/nature-ani4-06.json"
             },
             {
               "id": "nature-ani4-07",
               "title": "难得露面的白鱀豚",
               "page": 308,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 308,
+              "articleFile": "data/articles/nature-ani4-07.json"
             },
             {
               "id": "nature-ani4-08",
               "title": "金毛青面的金丝猴",
               "page": 309,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 309,
+              "articleFile": "data/articles/nature-ani4-08.json"
             },
             {
               "id": "nature-ani4-09",
               "title": "相貌奇特的麋鹿",
               "page": 309,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 309,
+              "articleFile": "data/articles/nature-ani4-09.json"
             },
             {
               "id": "nature-ani4-10",
               "title": "光彩夺目的极乐鸟",
               "page": 310,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 310,
+              "articleFile": "data/articles/nature-ani4-10.json"
             },
             {
               "id": "nature-ani4-11",
               "title": "无翼夜行的几维鸟",
               "page": 310,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 310,
+              "articleFile": "data/articles/nature-ani4-11.json"
             },
             {
               "id": "nature-ani4-12",
               "title": "浑身清香的树袋熊",
               "page": 311,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 311,
+              "articleFile": "data/articles/nature-ani4-12.json"
             },
             {
               "id": "nature-ani4-13",
               "title": "出没无常的奥卡狓",
               "page": 311,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 311,
+              "articleFile": "data/articles/nature-ani4-13.json"
             },
             {
               "id": "nature-ani4-14",
               "title": "似猪非猪的美洲貘",
               "page": 312,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 312,
+              "articleFile": "data/articles/nature-ani4-14.json"
             },
             {
               "id": "nature-ani4-15",
               "title": "绝迹复现的泰卡鸡",
               "page": 312,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 312,
+              "articleFile": "data/articles/nature-ani4-15.json"
             },
             {
               "id": "nature-ani4-16",
               "title": "耐饥长寿的象龟",
               "page": 313,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 313,
+              "articleFile": "data/articles/nature-ani4-16.json"
             }
-          ]
+          ],
+          "labId": "sub-ani-04"
         },
         {
           "id": "sub-ani-05",
@@ -4750,75 +4804,100 @@
               "id": "nature-ani5-01",
               "title": "形似植物的海鞘",
               "page": 313,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 313,
+              "articleFile": "data/articles/nature-ani5-01.json"
             },
             {
               "id": "nature-ani5-02",
               "title": "一眼两用的四眼鱼",
               "page": 314,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 314,
+              "articleFile": "data/articles/nature-ani5-02.json"
             },
             {
               "id": "nature-ani5-03",
               "title": "能离开水的弹涂鱼",
               "page": 314,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 314,
+              "articleFile": "data/articles/nature-ani5-03.json"
             },
             {
               "id": "nature-ani5-04",
               "title": "跃水腾空的蝠鲼",
               "page": 314,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 314,
+              "articleFile": "data/articles/nature-ani5-04.json"
             },
             {
               "id": "nature-ani5-05",
-              "title": "免费旅行的鲫鱼",
+              "title": "免费旅行的䲟鱼",
               "page": 315,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 315,
+              "articleFile": "data/articles/nature-ani5-05.json"
             },
             {
               "id": "nature-ani5-06",
               "title": "遨游四海的海蛙",
               "page": 315,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 315,
+              "articleFile": "data/articles/nature-ani5-06.json"
             },
             {
               "id": "nature-ani5-07",
               "title": "十分古怪的崇安髭蟾",
               "page": 316,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 316,
+              "articleFile": "data/articles/nature-ani5-07.json"
             },
             {
               "id": "nature-ani5-08",
               "title": "眼睛喷血的角蟾",
               "page": 316,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 316,
+              "articleFile": "data/articles/nature-ani5-08.json"
             },
             {
               "id": "nature-ani5-09",
               "title": "变色龙——避役",
               "page": 317,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 317,
+              "articleFile": "data/articles/nature-ani5-09.json"
             },
             {
               "id": "nature-ani5-10",
               "title": "大声怪笑的笑鸥",
               "page": 317,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 317,
+              "articleFile": "data/articles/nature-ani5-10.json"
             },
             {
               "id": "nature-ani5-11",
               "title": "凶猛蛮横的袋獾",
               "page": 317,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 317,
+              "articleFile": "data/articles/nature-ani5-11.json"
             },
             {
               "id": "nature-ani5-12",
               "title": "咆哮如雷的吼猴",
               "page": 318,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 318,
+              "articleFile": "data/articles/nature-ani5-12.json"
             }
-          ]
+          ],
+          "labId": "sub-ani-05"
         },
         {
           "id": "sub-ani-06",

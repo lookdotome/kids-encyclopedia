@@ -1,0 +1,129 @@
+{
+  "id": "sub-ani-04",
+  "subcategoryId": "sub-ani-04",
+  "title": "第 4 小单元巩固工坊：世界珍稀动物",
+  "subtitle": "完成 2 个珍稀动物小测试：先分清中国特有的珍稀国宝和海外珍禽异兽，再按栖息环境帮它们找到家！",
+  "badgeName": "珍稀动物守护星",
+  "stages": [
+    {
+      "id": "st-china-or-world",
+      "type": "classify",
+      "title": "第 1 关：中国珍稀国宝，还是海外珍禽异兽？",
+      "instruction": "把下面 6 种珍稀动物送进「中国珍稀代表」和「海外珍禽异兽」两个档案盒。",
+      "audio": "audio/lab-ani-04-st1.mp3",
+      "buckets": [
+        {
+          "id": "china",
+          "label": "中国珍稀代表",
+          "hint": "大熊猫、扬子鳄、朱鹮等中国国宝级物种"
+        },
+        {
+          "id": "world",
+          "label": "海外珍禽异兽",
+          "hint": "树袋熊、几维鸟、象龟等海外特有物种"
+        }
+      ],
+      "items": [
+        {
+          "id": "panda",
+          "label": "大熊猫（川陕甘竹林国宝）",
+          "bucketId": "china",
+          "image": "images/lab/lab-ani4-panda.webp",
+          "fact": "大熊猫主要分布在我国四川、甘肃、陕西的高山竹林，是享誉世界的中国国宝。"
+        },
+        {
+          "id": "alligator",
+          "label": "扬子鳄（长江特产活化石）",
+          "bucketId": "china",
+          "image": "images/lab/lab-ani4-alligator.webp",
+          "fact": "扬子鳄是我国长江流域特有的淡水鳄鱼，保留了古老爬行动物特征。"
+        },
+        {
+          "id": "ibis",
+          "label": "朱鹮（洋县重现东方宝石）",
+          "bucketId": "china",
+          "image": "images/lab/lab-ani4-ibis.webp",
+          "fact": "1981 年在陕西洋县重现 7 只后，如今全球朱鹮种群已突破 1 万只。"
+        },
+        {
+          "id": "koala",
+          "label": "树袋熊（澳大利亚食桉叶）",
+          "bucketId": "world",
+          "image": "images/lab/lab-ani4-koala.webp",
+          "fact": "树袋熊是澳大利亚特有的有袋类，整天栖在桉树上，几乎不喝水。"
+        },
+        {
+          "id": "kiwi",
+          "label": "几维鸟（新西兰无翼国鸟）",
+          "bucketId": "world",
+          "image": "images/lab/lab-ani4-kiwi.webp",
+          "fact": "几维鸟是新西兰国鸟，没有翅膀和尾羽，鼻孔长在细长喙的最尖端。"
+        },
+        {
+          "id": "tortoise",
+          "label": "象龟（加拉帕戈斯巨龟）",
+          "bucketId": "world",
+          "image": "images/lab/lab-ani4-tortoise.webp",
+          "fact": "加拉帕戈斯象龟甲壳长达 1.5 米、腿粗似象脚，耐饥且极为长寿。"
+        }
+      ],
+      "successText": "太棒了！大熊猫、扬子鳄、朱鹮都是中国珍稀代表；树袋熊、几维鸟和象龟来自澳大利亚、新西兰和加拉帕戈斯群岛。",
+      "successAudio": "audio/lab-ani-04-st1-ok.mp3",
+      "wrongHint": "想想哪三种住在中国（大熊猫、扬子鳄、朱鹮），哪三种住在海外（树袋熊、几维鸟、象龟）。",
+      "wrongAudio": "audio/lab-ani-04-st1-wrong.mp3"
+    },
+    {
+      "id": "st-water-or-forest",
+      "type": "classify",
+      "title": "第 2 关：江河湿地精灵，还是山林密林居民？",
+      "instruction": "把下面 4 种珍稀动物送进「江河与湿地精灵」和「山林与雨林居民」两个家园。",
+      "audio": "audio/lab-ani-04-st2.mp3",
+      "buckets": [
+        {
+          "id": "water_wetland",
+          "label": "江河与湿地精灵",
+          "hint": "中华鲟、丹顶鹤等依水而居的物种"
+        },
+        {
+          "id": "forest",
+          "label": "山林与雨林居民",
+          "hint": "东北虎、金丝猴、奥卡狓等森林居民"
+        }
+      ],
+      "items": [
+        {
+          "id": "sturgeon",
+          "label": "中华鲟（长江海洋洄游鱼）",
+          "bucketId": "water_wetland",
+          "image": "images/lab/lab-ani4-sturgeon.webp",
+          "fact": "中华鲟生在长江、长在海洋，是大型洄游性鱼类。"
+        },
+        {
+          "id": "crane",
+          "label": "丹顶鹤（芦苇沼泽湿地鸟）",
+          "bucketId": "water_wetland",
+          "image": "images/lab/lab-ani4-crane.webp",
+          "fact": "丹顶鹤栖息在开阔的芦苇丛与浅水沼泽，并不住在松树上。"
+        },
+        {
+          "id": "tiger",
+          "label": "东北虎（高山针叶林之王）",
+          "bucketId": "forest",
+          "image": "images/lab/lab-ani4-tiger.webp",
+          "fact": "东北虎住在小兴安岭与长白山高山针叶林，是森林的保护者。"
+        },
+        {
+          "id": "okapi",
+          "label": "奥卡狓（刚果雨林隐士）",
+          "bucketId": "forest",
+          "image": "images/lab/lab-ani4-okapi.webp",
+          "fact": "奥卡狓藏身非洲热带雨林密林深处，腿部斑纹是绝佳保护色。"
+        }
+      ],
+      "successText": "全对啦！中华鲟和丹顶鹤依赖江河与湿地生存；东北虎和奥卡狓是珍贵的山林与雨林居民。",
+      "successAudio": "audio/lab-ani-04-st2-ok.mp3",
+      "wrongHint": "中华鲟和丹顶鹤离不开江河湿地；东北虎和奥卡狓生活在山林与雨林里。",
+      "wrongAudio": "audio/lab-ani-04-st2-wrong.mp3"
+    }
+  ]
+}
