@@ -130,22 +130,26 @@
         {
           "label": "顶层：吃小鱼的大鱼 / 人",
           "ratio": 0.001,
-          "color": "#ffe1e8"
+          "color": "#ffe1e8",
+          "image": "images/lab/big-fish.webp"
         },
         {
           "label": "第三层：吃浮游动物的小鱼",
           "ratio": 0.01,
-          "color": "#d8eeff"
+          "color": "#d8eeff",
+          "image": "images/lab/small-fish.webp"
         },
         {
           "label": "第二层：浮游小动物",
           "ratio": 0.1,
-          "color": "#d7f0c7"
+          "color": "#d7f0c7",
+          "image": "images/lab/zooplankton.webp"
         },
         {
           "label": "底层：水草与浮游植物",
           "ratio": 1,
-          "color": "#a8dc93"
+          "color": "#a8dc93",
+          "image": "images/lab/water-plants.webp"
         }
       ],
       "conclusion": "每往上一层，大约只有 10% 的能量能传给下一级：500 公斤水草养活 50 公斤浮游小动物、5 公斤小鱼，最后只能长出 0.5 公斤大鱼！所以越往食物链顶端，动物数量越稀少。",
