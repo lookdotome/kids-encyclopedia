@@ -1,0 +1,109 @@
+{
+  "id": "sub-geo-02",
+  "subcategoryId": "sub-geo-02",
+  "title": "第 2 小单元巩固工坊：形形色色的湖",
+  "subtitle": "完成 2 个湖泊探险家挑战：先按“海拔从云端天湖到世界最低湖”排排队，再分清“淡水湖家族”和“咸水/奇特地质湖”！",
+  "badgeName": "百湖奇观大探险家",
+  "stages": [
+    {
+      "id": "st-lake-elevation-order",
+      "type": "sequence",
+      "title": "第 1 关：从云端跳到地球最低谷！把四大名湖按“湖面海拔从最高到最低”排排队",
+      "instruction": "把下面 4 座世界之最名湖，按照**湖面海拔高度从最高到最低**的顺序依次点亮吧！",
+      "audio": "audio/lab-geo-02-st1.mp3",
+      "steps": [
+        {
+          "id": "el1",
+          "label": "1. 纳木错（海拔 4718 米）：青藏高原圣洁“天湖”，云端咸水湖",
+          "image": "images/lab/lab-geo2-namtso.webp"
+        },
+        {
+          "id": "el2",
+          "label": "2. 的的喀喀湖（海拔 3812 米）：南美安第斯山世界最高大型淡水湖",
+          "image": "images/lab/lab-geo2-titicaca.webp"
+        },
+        {
+          "id": "el3",
+          "label": "3. 白头山天池（海拔 2200 米）：长白山巅 373 米中国最深火山口湖",
+          "image": "images/lab/lab-geo2-tianchi.webp"
+        },
+        {
+          "id": "el4",
+          "label": "4. 死海（海拔约 -430 米）：低于海平面 400 多米的世界最低湖泊",
+          "image": "images/lab/lab-geo2-deadsea.webp"
+        }
+      ],
+      "successText": "太稳了！纳木错（4718 米）→ 的的喀喀湖（3812 米）→ 白头山天池（2200 米）→ 死海（-430 米），高低落差超 5000 米全记牢！",
+      "successAudio": "audio/lab-geo-02-st1-ok.mp3",
+      "wrongHint": "记住海拔顺序：纳木错（4718 米）→ 的的喀喀湖（3812 米）→ 白头山天池（2200 米）→ 死海（低于海平面约 430 米）！",
+      "wrongAudio": "audio/lab-geo-02-st1-wrong.mp3"
+    },
+    {
+      "id": "st-fresh-vs-special-lakes",
+      "type": "classify",
+      "title": "第 2 关：清甜淡水湖 vs 咸水/地质奇湖大分类！",
+      "instruction": "把下面 6 座世界名湖，准确放进「世界著名淡水湖」和「咸水湖与地质奇湖（沸湖/沥青湖）」两个探险档案盒！",
+      "audio": "audio/lab-geo-02-st2.mp3",
+      "buckets": [
+        {
+          "id": "fresh",
+          "label": "世界著名淡水湖",
+          "hint": "蓄满清甜淡水、滋养江河与生灵的大湖"
+        },
+        {
+          "id": "special",
+          "label": "咸水湖与地质奇湖",
+          "hint": "高盐咸水湖，或沸腾/装满天然沥青的神奇湖泊"
+        }
+      ],
+      "items": [
+        {
+          "id": "baikal",
+          "label": "贝加尔湖（最深淡水湖，住着贝加尔海豹）",
+          "bucketId": "fresh",
+          "image": "images/lab/lab-geo2-baikal.webp",
+          "fact": "装下全球约五分之一地表液态淡水，清澈深邃！"
+        },
+        {
+          "id": "greatlakes",
+          "label": "北美五大湖（最大淡水湖群，造就尼亚加拉瀑布）",
+          "bucketId": "fresh",
+          "image": "images/lab/lab-geo2-greatlakes.webp",
+          "fact": "五个亲兄弟相连成“淡水的海洋”，老大苏必利尔湖世界第一！"
+        },
+        {
+          "id": "jingpo",
+          "label": "镜泊湖（火山熔岩堵住牡丹江形成的淡水堰塞湖）",
+          "bucketId": "fresh",
+          "image": "images/lab/lab-geo2-jingpo.webp",
+          "fact": "熔岩堤坝缺口飞泻出 20 米壮观的吊水楼瀑布！"
+        },
+        {
+          "id": "caspian",
+          "label": "里海（世界最大咸水湖，面积堪比日本）",
+          "bucketId": "special",
+          "image": "images/lab/lab-geo2-caspian.webp",
+          "fact": "四面环陆却大深且咸，盛产石油与珍贵鲟鱼！"
+        },
+        {
+          "id": "qinghai",
+          "label": "青海湖（中国最大咸水湖，鸟岛与珍稀湟鱼）",
+          "bucketId": "special",
+          "image": "images/lab/lab-geo2-qinghai.webp",
+          "fact": "生态保护下如今湖面扩大超 4600 平方公里！"
+        },
+        {
+          "id": "pitchlake",
+          "label": "特立尼达沥青湖（装满 1200 万吨天然沥青的大漆盆）",
+          "bucketId": "special",
+          "image": "images/lab/lab-geo2-pitchlake.webp",
+          "fact": "湖底“湖的母亲”源源不断涌补沥青，还保存史前化石！"
+        }
+      ],
+      "successText": "满分通关！淡水湖、咸水湖和地质奇湖你一眼就能辨明，恭喜荣获“百湖奇观大探险家”勋章！",
+      "successAudio": "audio/lab-geo-02-st2-ok.mp3",
+      "wrongHint": "分一分：贝加尔湖、北美五大湖、镜泊湖是淡水湖；里海、青海湖是咸水湖，沥青湖是地质奇湖！",
+      "wrongAudio": "audio/lab-geo-02-st2-wrong.mp3"
+    }
+  ]
+}

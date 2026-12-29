@@ -3288,93 +3288,124 @@
               "id": "nature-geo2-01",
               "title": "最大的湖——里海",
               "page": 219,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 219,
+              "articleFile": "data/articles/nature-geo2-01.json"
             },
             {
               "id": "nature-geo2-02",
               "title": "最深的湖——贝加尔湖",
               "page": 219,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 219,
+              "articleFile": "data/articles/nature-geo2-02.json"
             },
             {
               "id": "nature-geo2-03",
               "title": "最大的淡水湖群——五大湖",
               "page": 220,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 220,
+              "articleFile": "data/articles/nature-geo2-03.json"
             },
             {
               "id": "nature-geo2-04",
               "title": "最高的淡水湖——的的喀喀湖",
               "page": 220,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 220,
+              "articleFile": "data/articles/nature-geo2-04.json"
             },
             {
               "id": "nature-geo2-05",
               "title": "中国最大的咸水湖——青海湖",
               "page": 220,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 220,
+              "articleFile": "data/articles/nature-geo2-05.json"
             },
             {
               "id": "nature-geo2-06",
               "title": "热气腾腾的湖——沸湖",
               "page": 221,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 221,
+              "articleFile": "data/articles/nature-geo2-06.json"
             },
             {
               "id": "nature-geo2-07",
               "title": "天然的沥青厂——沥青湖",
               "page": 221,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 221,
+              "articleFile": "data/articles/nature-geo2-07.json"
             },
             {
               "id": "nature-geo2-08",
               "title": "“天上”的湖泊——纳木湖",
               "page": 222,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 222,
+              "articleFile": "data/articles/nature-geo2-08.json"
             },
             {
               "id": "nature-geo2-09",
               "title": "能源宝库——基武湖",
               "page": 222,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 222,
+              "articleFile": "data/articles/nature-geo2-09.json"
             },
             {
               "id": "nature-geo2-10",
               "title": "最低最咸的湖——死海",
               "page": 222,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 222,
+              "articleFile": "data/articles/nature-geo2-10.json"
             },
             {
               "id": "nature-geo2-11",
               "title": "火山建造的湖——镜泊湖",
               "page": 223,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 223,
+              "articleFile": "data/articles/nature-geo2-11.json"
             },
             {
               "id": "nature-geo2-12",
               "title": "“一片汪洋”的湖泊——乍得湖",
               "page": 223,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 223,
+              "articleFile": "data/articles/nature-geo2-12.json"
             },
             {
               "id": "nature-geo2-13",
               "title": "时隐时现的湖——埃尔湖",
               "page": 223,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 223,
+              "articleFile": "data/articles/nature-geo2-13.json"
             },
             {
               "id": "nature-geo2-14",
               "title": "双层湖——努沃克湖",
               "page": 224,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 224,
+              "articleFile": "data/articles/nature-geo2-14.json"
             },
             {
               "id": "nature-geo2-15",
               "title": "火山口湖——白头山天池",
               "page": 224,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 224,
+              "articleFile": "data/articles/nature-geo2-15.json"
             }
-          ]
+          ],
+          "labId": "sub-geo-02"
         },
         {
           "id": "sub-geo-03",
