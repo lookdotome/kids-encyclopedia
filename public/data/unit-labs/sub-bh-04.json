@@ -1,0 +1,113 @@
+{
+  "id": "sub-bh-04",
+  "subcategoryId": "sub-bh-04",
+  "title": "急救常识小卫士工坊",
+  "subtitle": "分清烧伤、中暑、煤气、异物和蛇咬伤时的安全做法与危险做法！",
+  "badgeName": "急救小卫士",
+  "stages": [
+    {
+      "id": "st1",
+      "type": "classify",
+      "title": "第一关：安全的现场处理 vs 会加重危险的做法",
+      "instruction": "烫伤先用流动凉水冲洗，煤气中毒要离开到空气新鲜的地方；往伤口涂牙膏、吞饭团送异物、用嘴吸毒都会加重危险。快来分一分吧！",
+      "audio": "audio/lab-bh-04-st1.mp3",
+      "buckets": [
+        {
+          "id": "safe",
+          "label": "安全的现场处理",
+          "hint": "凉水冲洗、离开现场、告诉大人"
+        },
+        {
+          "id": "danger",
+          "label": "会加重危险的做法",
+          "hint": "涂牙膏、吞饭团、用嘴吸毒"
+        }
+      ],
+      "items": [
+        {
+          "id": "cool_burn",
+          "label": "烫伤后用流动凉水冲洗",
+          "image": "images/lab/lab-bh4-burn.webp",
+          "bucket": "safe"
+        },
+        {
+          "id": "fresh_air",
+          "label": "煤气中毒后移到空气新鲜处",
+          "image": "images/lab/lab-bh4-air.webp",
+          "bucket": "safe"
+        },
+        {
+          "id": "tell_adult",
+          "label": "异物卡喉时立刻告诉大人",
+          "image": "images/lab/lab-bh4-help.webp",
+          "bucket": "safe"
+        },
+        {
+          "id": "toothpaste",
+          "label": "烫伤后往伤口涂牙膏",
+          "image": "images/lab/lab-bh4-paste.webp",
+          "bucket": "danger"
+        },
+        {
+          "id": "rice_ball",
+          "label": "异物卡住时吞饭团硬送",
+          "image": "images/lab/lab-bh4-rice.webp",
+          "bucket": "danger"
+        },
+        {
+          "id": "suck_venom",
+          "label": "蛇咬伤后用嘴吸毒",
+          "image": "images/lab/lab-bh4-snake.webp",
+          "bucket": "danger"
+        }
+      ]
+    },
+    {
+      "id": "st2",
+      "type": "classify",
+      "title": "第二关：要尽快送医院的情况 vs 可以先休息降温的较轻情况",
+      "instruction": "严重烧伤、神志不清的中暑、气管被异物堵住，都要尽快送医院。轻度中暑可以先到阴凉处休息、喝水。把它们分开吧！",
+      "audio": "audio/lab-bh-04-st2.mp3",
+      "buckets": [
+        {
+          "id": "hospital",
+          "label": "要尽快送医院",
+          "hint": "严重烧伤、昏迷、气道堵塞"
+        },
+        {
+          "id": "rest",
+          "label": "先到阴凉处休息",
+          "hint": "轻度中暑、头晕乏力"
+        }
+      ],
+      "items": [
+        {
+          "id": "severe_burn",
+          "label": "大面积或很深的烧伤",
+          "image": "images/lab/lab-bh4-severe.webp",
+          "bucket": "hospital"
+        },
+        {
+          "id": "faint_heat",
+          "label": "中暑后神志不清",
+          "image": "images/lab/lab-bh4-faint.webp",
+          "bucket": "hospital"
+        },
+        {
+          "id": "airway",
+          "label": "异物堵住气管、脸色发紫",
+          "image": "images/lab/lab-bh4-choke.webp",
+          "bucket": "hospital"
+        },
+        {
+          "id": "mild_heat",
+          "label": "轻度中暑、头晕乏力",
+          "image": "images/lab/lab-bh4-shade.webp",
+          "bucket": "rest"
+        }
+      ]
+    }
+  ],
+  "victoryText": "太棒了！你已经分清了烧伤、中暑、煤气中毒、吞入异物和毒蛇咬伤时的安全做法，获得急救小卫士徽章！",
+  "victoryAudio": "audio/lab-bh-04-victory.mp3"
+}
