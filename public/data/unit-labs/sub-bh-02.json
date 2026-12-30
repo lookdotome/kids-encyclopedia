@@ -1,0 +1,95 @@
+{
+  "id": "lab-bh-02",
+  "subcategoryId": "sub-bh-02",
+  "title": "营养健康小餐桌工坊",
+  "subtitle": "分清不同营养素的好食物来源，把好饮食习惯与安全隐患准确分开！",
+  "badgeName": "小小营养师",
+  "stages": [
+    {
+      "id": "st1",
+      "type": "classify",
+      "title": "第一关：蛋白质与能量主力 vs 维生素与纤维素主力",
+      "instruction": "鱼蛋牛奶和主食主要提供蛋白质和能量；新鲜蔬果主要提供丰富维生素和膳食纤维。快来分一分吧！",
+      "audio": "audio/lab-bh-02-st1.mp3",
+      "buckets": [
+        {
+          "id": "protein_energy",
+          "label": "蛋白质与能量主力",
+          "hint": "蛋奶豆类、谷物主食"
+        },
+        {
+          "id": "vitamin_fiber",
+          "label": "维生素与纤维素主力",
+          "hint": "胡萝卜、绿叶菜、新鲜水果"
+        }
+      ],
+      "items": [
+        {
+          "id": "milk_egg",
+          "label": "牛奶与鸡蛋",
+          "image": "images/lab/lab-bh2-protein.webp",
+          "bucket": "protein_energy"
+        },
+        {
+          "id": "grain",
+          "label": "全谷米面",
+          "image": "images/lab/lab-bh2-grain.webp",
+          "bucket": "protein_energy"
+        },
+        {
+          "id": "carrot",
+          "label": "胡萝卜与绿叶菜",
+          "image": "images/lab/lab-bh2-veggie.webp",
+          "bucket": "vitamin_fiber"
+        },
+        {
+          "id": "fruit",
+          "label": "新鲜柑橘水果",
+          "image": "images/lab/lab-bh2-fruit.webp",
+          "bucket": "vitamin_fiber"
+        }
+      ]
+    },
+    {
+      "id": "st2",
+      "type": "classify",
+      "title": "第二关：健康好习惯 vs 饮食安全隐患",
+      "instruction": "细嚼慢咽、定时定量是好习惯；吃发芽土豆、毒蘑菇或变质剩菜会引起食物中毒。把它们分开吧！",
+      "audio": "audio/lab-bh-02-st2.mp3",
+      "buckets": [
+        {
+          "id": "good_habit",
+          "label": "健康好习惯",
+          "hint": "细嚼慢咽、合理搭配"
+        },
+        {
+          "id": "danger_food",
+          "label": "饮食安全隐患",
+          "hint": "发芽土豆、毒蘑菇"
+        }
+      ],
+      "items": [
+        {
+          "id": "chew",
+          "label": "细嚼慢咽",
+          "image": "images/lab/lab-bh2-goodhabit.webp",
+          "bucket": "good_habit"
+        },
+        {
+          "id": "sprout_potato",
+          "label": "发芽马铃薯",
+          "image": "images/lab/lab-bh2-potato.webp",
+          "bucket": "danger_food"
+        },
+        {
+          "id": "toxic_mushroom",
+          "label": "野生毒蘑菇",
+          "image": "images/lab/lab-bh2-mushroom.webp",
+          "bucket": "danger_food"
+        }
+      ]
+    }
+  ],
+  "victoryText": "太棒了！你已经掌握了七大营养要素、良好饮食习惯和防食物中毒的本领，获得小小营养师徽章！",
+  "victoryAudio": "audio/lab-bh-02-victory.mp3"
+}
