@@ -1,0 +1,106 @@
+{
+  "id": "sub-mys-03",
+  "volumeId": "nature",
+  "categoryId": "cat-mystery",
+  "title": "人类之谜探秘工坊",
+  "subtitle": "先分辨哪些人类谜团已经查明真相、哪些属于传闻误解，再帮身体和大脑挑出科学的成长方式！",
+  "badgeName": "人类奥秘小侦探",
+  "stages": [
+    {
+      "id": "st1",
+      "type": "classify",
+      "prompt": "第一关：把下面 4 张卡片分成“科学查明真相”和“传闻与误解”两类！",
+      "audio": "audio/lab-mys-03-st1.mp3",
+      "buckets": [
+        {
+          "id": "truth",
+          "label": "科学查明真相",
+          "color": "#4D88B8"
+        },
+        {
+          "id": "myth",
+          "label": "传闻与误解",
+          "color": "#D96B52"
+        }
+      ],
+      "items": [
+        {
+          "id": "i-bear",
+          "label": "神农架“红毛野人”多为马熊",
+          "image": "images/lab/lab-mys3-bear.webp",
+          "bucket": "truth"
+        },
+        {
+          "id": "i-clock",
+          "label": "大脑与细胞里的生物钟",
+          "image": "images/lab/lab-mys3-clock.webp",
+          "bucket": "truth"
+        },
+        {
+          "id": "i-eye",
+          "label": "“敲头或拔牙能治盲眼”",
+          "image": "images/lab/lab-mys3-eye.webp",
+          "bucket": "myth"
+        },
+        {
+          "id": "i-maya",
+          "label": "“玛雅人一夜神秘消失”",
+          "image": "images/lab/lab-mys3-maya.webp",
+          "bucket": "myth"
+        }
+      ],
+      "feedbackOk": "全对啦！科学家已用 DNA 和分子生物学查明了“野人”和生物钟的真相，而“敲头治眼病”与“玛雅人神秘消失”都属于误解！",
+      "audioOk": "audio/lab-mys-03-st1-ok.mp3",
+      "feedbackWrong": "再想想哦：马熊与生物钟都有扎实的科学证据；而敲头拔牙不能治眼病，玛雅后裔至今也仍生活在中美洲！",
+      "audioWrong": "audio/lab-mys-03-st1-wrong.mp3"
+    },
+    {
+      "id": "st2",
+      "type": "classify",
+      "prompt": "第二关：哪些做法“科学助力成长”，哪些是“常见误区要避开”？",
+      "audio": "audio/lab-mys-03-st2.mp3",
+      "buckets": [
+        {
+          "id": "good",
+          "label": "科学助力成长",
+          "color": "#5B9A8B"
+        },
+        {
+          "id": "avoid",
+          "label": "常见误区要避开",
+          "color": "#D96B52"
+        }
+      ],
+      "items": [
+        {
+          "id": "i-growth",
+          "label": "均衡营养与充足睡眠",
+          "image": "images/lab/lab-mys3-growth.webp",
+          "bucket": "good"
+        },
+        {
+          "id": "i-brain",
+          "label": "勤动脑、多阅读与科学训练",
+          "image": "images/lab/lab-mys3-brain.webp",
+          "bucket": "good"
+        },
+        {
+          "id": "i-nosleep",
+          "label": "“熬夜不睡也能精力充沛”",
+          "image": "images/lab/lab-mys3-nosleep.webp",
+          "bucket": "avoid"
+        },
+        {
+          "id": "i-height",
+          "label": "“矮个子聪明、高个子笨”",
+          "image": "images/lab/lab-mys3-height.webp",
+          "bucket": "avoid"
+        }
+      ],
+      "feedbackOk": "太棒了！均衡营养、充足睡眠和勤动脑锻炼才是健康成长的秘诀，不要熬夜，也别轻信身高决定智力的旧说法！",
+      "audioOk": "audio/lab-mys-03-st2-ok.mp3",
+      "feedbackWrong": "再试试看：营养、睡眠和阅读训练能帮助长高和开发大脑；熬夜和以身高论聪明都是要避开的误区！",
+      "audioWrong": "audio/lab-mys-03-st2-wrong.mp3"
+    }
+  ]
+}
