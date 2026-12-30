@@ -1,0 +1,113 @@
+{
+  "id": "sub-bh-06",
+  "subcategoryId": "sub-bh-06",
+  "title": "中医智慧探索小工坊",
+  "subtitle": "分清中医诊法与特色疗法，学会用科学理性的态度认识传统医学！",
+  "badgeName": "中医小行家",
+  "stages": [
+    {
+      "id": "st1",
+      "type": "classify",
+      "title": "第一关：中医“四诊”诊断法 vs 中医特色调理与治疗法",
+      "instruction": "望舌苔、三指把脉属于“四诊”诊断法；中草药、针灸、推拿、拔罐和药膳属于调理与治疗方法。快来把它们分一分吧！",
+      "audio": "audio/lab-bh-06-st1.mp3",
+      "buckets": [
+        {
+          "id": "diagnose",
+          "label": "中医“四诊”诊断法",
+          "hint": "望神色舌苔、闻声问诊、切脉"
+        },
+        {
+          "id": "therapy",
+          "label": "中医特色调理与疗法",
+          "hint": "中草药、针灸、推拿、食疗"
+        }
+      ],
+      "items": [
+        {
+          "id": "pulse",
+          "label": "三指切脉",
+          "image": "images/lab/lab-bh6-pulse.webp",
+          "bucket": "diagnose"
+        },
+        {
+          "id": "tongue",
+          "label": "观察舌苔与神色",
+          "image": "images/lab/lab-bh6-tongue.webp",
+          "bucket": "diagnose"
+        },
+        {
+          "id": "herbs",
+          "label": "四性五味中草药",
+          "image": "images/lab/lab-bh6-herbs.webp",
+          "bucket": "therapy"
+        },
+        {
+          "id": "acu",
+          "label": "毫针与温和艾灸",
+          "image": "images/lab/lab-bh6-acu.webp",
+          "bucket": "therapy"
+        },
+        {
+          "id": "tuina",
+          "label": "舒缓肩背推拿",
+          "image": "images/lab/lab-bh6-tuina.webp",
+          "bucket": "therapy"
+        },
+        {
+          "id": "diet",
+          "label": "海带紫菜汤等食疗",
+          "image": "images/lab/lab-bh6-diet.webp",
+          "bucket": "therapy"
+        }
+      ]
+    },
+    {
+      "id": "st2",
+      "type": "classify",
+      "title": "第二关：科学理性的好做法 vs 容易伤身的误区",
+      "instruction": "服中药遵医嘱、把八段锦当作日常锻炼、生病及时看医生都是科学好做法；自己玩明火拔罐、盲目大力按揉急性扭伤、轻信喝醋防流感则是误区。把它们分开吧！",
+      "audio": "audio/lab-bh-06-st2.mp3",
+      "buckets": [
+        {
+          "id": "scientific",
+          "label": "科学理性的好做法",
+          "hint": "遵医嘱、结合现代检查、适度锻炼"
+        },
+        {
+          "id": "myth",
+          "label": "容易伤身的误区",
+          "hint": "乱用偏方、自己玩火罐、夸大食疗"
+        }
+      ],
+      "items": [
+        {
+          "id": "doctor",
+          "label": "服中药严格遵循医嘱",
+          "image": "images/lab/lab-bh6-doctor.webp",
+          "bucket": "scientific"
+        },
+        {
+          "id": "qigong",
+          "label": "把八段锦当作日常舒缓锻炼",
+          "image": "images/lab/lab-bh6-qigong.webp",
+          "bucket": "scientific"
+        },
+        {
+          "id": "firecup",
+          "label": "小朋友自己在家玩明火拔罐",
+          "image": "images/lab/lab-bh6-firecup.webp",
+          "bucket": "myth"
+        },
+        {
+          "id": "vinegar",
+          "label": "以为喝醋熏醋就能治好流感",
+          "image": "images/lab/lab-bh6-vinegar.webp",
+          "bucket": "myth"
+        }
+      ]
+    }
+  ],
+  "victoryText": "太棒了！你已经认识了中医四诊、经络穴位、中草药、针灸、推拿、拔罐、传统健身功法和食疗药膳，还学会了用科学态度守护健康，获得中医小行家徽章！",
+  "victoryAudio": "audio/lab-bh-06-victory.mp3"
+}

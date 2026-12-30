@@ -8334,43 +8334,43 @@
               "id": "nature-bh2-01",
               "title": "合理营养是健康的基础",
               "page": 542,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bh2-02",
               "title": "七大营养要素",
               "page": 542,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bh2-03",
               "title": "维生素和维生素缺乏症",
               "page": 543,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bh2-04",
               "title": "生命活动的添加剂——微量元素",
               "page": 544,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bh2-05",
               "title": "营养全面的强化食品",
               "page": 544,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bh2-06",
               "title": "养成良好的饮食习惯",
               "page": 545,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bh2-07",
               "title": "当心食物中毒",
               "page": 545,
-              "status": "planned"
+              "status": "ready"
             }
           ]
         },
@@ -8413,61 +8413,61 @@
               "id": "nature-bh4-01",
               "title": "人工呼吸和心脏按摩",
               "page": 548,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bh4-02",
               "title": "外伤止血抢救",
               "page": 548,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bh4-03",
               "title": "骨折与关节脱位",
               "page": 549,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bh4-04",
               "title": "触电急救",
               "page": 550,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bh4-05",
               "title": "溺水急救",
               "page": 550,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bh4-06",
               "title": "烧伤急救",
               "page": 550,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bh4-07",
               "title": "中暑急救",
               "page": 551,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bh4-08",
               "title": "煤气中毒急救",
               "page": 551,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bh4-09",
               "title": "吞入异物急救",
               "page": 552,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bh4-10",
               "title": "毒蛇咬伤的急救",
               "page": 552,
-              "status": "planned"
+              "status": "ready"
             }
           ]
         },
@@ -8479,7 +8479,7 @@
               "id": "nature-bh5-01",
               "title": "注射——输入药物的捷径",
               "page": 553,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 553,
               "articleFile": "data/articles/nature-bh5-01.json"
             },
@@ -8487,7 +8487,7 @@
               "id": "nature-bh5-02",
               "title": "输液——抢救的有效手段",
               "page": 553,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 553,
               "articleFile": "data/articles/nature-bh5-02.json"
             },
@@ -8495,7 +8495,7 @@
               "id": "nature-bh5-03",
               "title": "输血——挽救生命的应急措施",
               "page": 554,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 554,
               "articleFile": "data/articles/nature-bh5-03.json"
             },
@@ -8503,7 +8503,7 @@
               "id": "nature-bh5-04",
               "title": "心电图——观察心脏的眼睛",
               "page": 554,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 554,
               "articleFile": "data/articles/nature-bh5-04.json"
             },
@@ -8511,7 +8511,7 @@
               "id": "nature-bh5-05",
               "title": "显示大脑活动的脑电图",
               "page": 555,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 555,
               "articleFile": "data/articles/nature-bh5-05.json"
             },
@@ -8519,7 +8519,7 @@
               "id": "nature-bh5-06",
               "title": "透视、拍片与造影",
               "page": 556,
-              "status": "planned",
+              "status": "ready",
               "originalPage": 556,
               "articleFile": "data/articles/nature-bh5-06.json"
             },
@@ -8527,63 +8527,84 @@
               "id": "nature-bh5-07",
               "title": "B 型超声波诊断（B 超）",
               "page": 556,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 556,
+              "articleFile": "data/articles/nature-bh5-07.json"
             },
             {
               "id": "nature-bh5-08",
               "title": "探索内脏的纤维内窥镜",
               "page": 557,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 557,
+              "articleFile": "data/articles/nature-bh5-08.json"
             },
             {
               "id": "nature-bh5-09",
               "title": "CT——脏器神探",
               "page": 557,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 557,
+              "articleFile": "data/articles/nature-bh5-09.json"
             },
             {
               "id": "nature-bh5-10",
-              "title": "抗生素——杀菌能手",
+              "title": "抗生素——“杀菌”能手",
               "page": 557,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 557,
+              "articleFile": "data/articles/nature-bh5-10.json"
             },
             {
               "id": "nature-bh5-11",
               "title": "单克隆抗体——生物导弹",
               "page": 558,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 558,
+              "articleFile": "data/articles/nature-bh5-11.json"
             },
             {
               "id": "nature-bh5-12",
               "title": "人体器官移植",
               "page": 559,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 559,
+              "articleFile": "data/articles/nature-bh5-12.json"
             },
             {
               "id": "nature-bh5-13",
               "title": "巧夺天工的人造器官",
               "page": 559,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 559,
+              "articleFile": "data/articles/nature-bh5-13.json"
             },
             {
               "id": "nature-bh5-14",
               "title": "电脑医生",
               "page": 560,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 560,
+              "articleFile": "data/articles/nature-bh5-14.json"
             },
             {
               "id": "nature-bh5-15",
               "title": "观念不断更新的预防医学",
               "page": 560,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 560,
+              "articleFile": "data/articles/nature-bh5-15.json"
             },
             {
               "id": "nature-bh5-16",
               "title": "验血与全息论",
               "page": 561,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 561,
+              "articleFile": "data/articles/nature-bh5-16.json"
             }
-          ]
+          ],
+          "labFile": "data/unit-labs/sub-bh-05.json"
         },
         {
           "id": "sub-bh-06",
@@ -8593,49 +8614,49 @@
               "id": "nature-bh6-01",
               "title": "中国传统医学的诊断法——“四诊”",
               "page": 562,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bh6-02",
               "title": "经络与穴位",
               "page": 562,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bh6-03",
               "title": "中国医学宝藏——中草药",
               "page": 563,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bh6-04",
               "title": "走向世界的针灸疗法",
               "page": 563,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bh6-05",
               "title": "推拿与按摩",
               "page": 564,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bh6-06",
               "title": "简便易行的拔火罐疗法",
               "page": 565,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bh6-07",
               "title": "中华气功",
               "page": 565,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-bh6-08",
               "title": "食物疗法与药膳",
               "page": 565,
-              "status": "planned"
+              "status": "ready"
             }
           ]
         }
