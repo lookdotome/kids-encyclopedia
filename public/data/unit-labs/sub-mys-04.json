@@ -1,0 +1,131 @@
+{
+  "id": "sub-mys-04",
+  "subcategoryId": "sub-mys-04",
+  "title": "动物之谜巩固工坊",
+  "subtitle": "分辨动物的真实神奇本领与被现代科学澄清的动物谣言！",
+  "badgeName": "动物之谜小专家",
+  "stages": [
+    {
+      "id": "stage-1",
+      "type": "classify",
+      "title": "第一关：超级导航员 vs 生存变形计",
+      "instruction": "把下面这些奇妙动物送进对应的观察室：哪些擅长跨越千里的超级导航？哪些拥有冬眠、休眠或变性等神奇生存绝技？",
+      "audio": "audio/lab-mys-04-st1.mp3",
+      "buckets": [
+        {
+          "id": "navigators",
+          "label": "万里超级导航员",
+          "hint": "借助太阳、星辰、地磁或气味远航迁徙的动物"
+        },
+        {
+          "id": "survival-masters",
+          "label": "神奇生存大师",
+          "hint": "靠冬眠、单半球睡眠、隐生或变性适应环境的动物"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "绿海龟",
+          "image": "images/lab/lab-mys4-turtle.webp",
+          "bucket": "navigators"
+        },
+        {
+          "id": "i2",
+          "label": "北极燕鸥",
+          "image": "images/lab/lab-mys4-tern.webp",
+          "bucket": "navigators"
+        },
+        {
+          "id": "i3",
+          "label": "君主蝶",
+          "image": "images/lab/lab-mys4-butterfly.webp",
+          "bucket": "navigators"
+        },
+        {
+          "id": "i4",
+          "label": "回游鲑鱼",
+          "image": "images/lab/lab-mys4-salmon.webp",
+          "bucket": "navigators"
+        },
+        {
+          "id": "i5",
+          "label": "冬眠黑熊",
+          "image": "images/lab/lab-mys4-bear.webp",
+          "bucket": "survival-masters"
+        },
+        {
+          "id": "i6",
+          "label": "红海红鲷鱼",
+          "image": "images/lab/lab-mys4-fish.webp",
+          "bucket": "survival-masters"
+        },
+        {
+          "id": "i7",
+          "label": "单脑睡眠海豚",
+          "image": "images/lab/lab-mys4-dolphin.webp",
+          "bucket": "survival-masters"
+        }
+      ]
+    },
+    {
+      "id": "stage-2",
+      "type": "classify",
+      "title": "第二关：科学“破案官”辨真假",
+      "instruction": "现代生物学揭开了许多旧传闻！判断下面哪些是真实存在的科学现象，哪些是被现代科学澄清的误解或传说？",
+      "audio": "audio/lab-mys-04-st2.mp3",
+      "buckets": [
+        {
+          "id": "science-fact",
+          "label": "真实科学现象",
+          "hint": "已被现代观测与实验证实的动物本领"
+        },
+        {
+          "id": "debunked-myth",
+          "label": "已澄清的旧误解",
+          "hint": "传闻夸大、摆拍或被现代证据推翻的说法"
+        }
+      ],
+      "items": [
+        {
+          "id": "j1",
+          "label": "海豚左右脑轮流睡觉",
+          "image": "images/lab/lab-mys4-dolphin.webp",
+          "bucket": "science-fact"
+        },
+        {
+          "id": "j2",
+          "label": "鲑鱼靠地磁和气味回家",
+          "image": "images/lab/lab-mys4-salmon.webp",
+          "bucket": "science-fact"
+        },
+        {
+          "id": "j3",
+          "label": "红鲷鱼无雄鱼时雌变雄",
+          "image": "images/lab/lab-mys4-fish.webp",
+          "bucket": "science-fact"
+        },
+        {
+          "id": "j4",
+          "label": "旅鼠集体跳海自杀",
+          "image": "images/lab/lab-mys4-lemming.webp",
+          "bucket": "debunked-myth"
+        },
+        {
+          "id": "j5",
+          "label": "藏满象牙的大象墓地",
+          "image": "images/lab/lab-mys4-elephant.webp",
+          "bucket": "debunked-myth"
+        },
+        {
+          "id": "j6",
+          "label": "石头里沉睡百万年活蛙",
+          "image": "images/lab/lab-mys4-frog.webp",
+          "bucket": "debunked-myth"
+        }
+      ]
+    }
+  ],
+  "victoryText": "太厉害了！你既掌握了动物们的神奇生存本领，又用现代科学识破了旧传闻，荣获「动物之谜小专家」徽章！",
+  "victoryAudio": "audio/lab-mys-04-victory.mp3"
+}
