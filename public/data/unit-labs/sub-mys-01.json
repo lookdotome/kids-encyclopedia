@@ -1,0 +1,106 @@
+{
+  "id": "sub-mys-01",
+  "volumeId": "nature",
+  "categoryId": "cat-mystery",
+  "title": "天体之谜小侦探工坊",
+  "subtitle": "先分清太阳系里的谜题和遥远深空的谜题，再辨认已有科学观测证实的真相与尚无证据的说法！",
+  "badgeName": "天体之谜小侦探",
+  "stages": [
+    {
+      "id": "st1",
+      "type": "classify",
+      "prompt": "第一关：把下面 4 张宇宙卡片分成“太阳系里的天体谜题”和“太阳系外的深空谜题”！",
+      "audio": "audio/lab-mys-01-st1.mp3",
+      "buckets": [
+        {
+          "id": "solar",
+          "label": "太阳系里的谜题",
+          "color": "#4D88B8"
+        },
+        {
+          "id": "deep",
+          "label": "太阳系外的深空谜题",
+          "color": "#7B68A6"
+        }
+      ],
+      "items": [
+        {
+          "id": "i-moon",
+          "label": "月背山地密布、正背面差异巨大",
+          "image": "images/lab/mys1-moon.webp",
+          "bucket": "solar"
+        },
+        {
+          "id": "i-jupiter",
+          "label": "木星南半球旋转数百年的大红斑",
+          "image": "images/lab/mys1-jupiter.webp",
+          "bucket": "solar"
+        },
+        {
+          "id": "i-blackhole",
+          "label": "引力极强、连光也逃不出的黑洞",
+          "image": "images/lab/mys1-blackhole.webp",
+          "bucket": "deep"
+        },
+        {
+          "id": "i-spiral",
+          "label": "转了二十多圈也没缠紧的星系旋臂",
+          "image": "images/lab/mys1-spiral.webp",
+          "bucket": "deep"
+        }
+      ],
+      "feedbackOk": "全对啦！月球背面和木星大红斑都在太阳系里，而黑洞和旋涡星系旋臂属于遥远的太阳系外深空！",
+      "audioOk": "audio/lab-mys-01-st1-ok.mp3",
+      "feedbackWrong": "再想想哦：月球和木星都是太阳系的邻居，黑洞和庞大的旋涡星系旋臂则在太阳系之外的深空！",
+      "audioWrong": "audio/lab-mys-01-st1-wrong.mp3"
+    },
+    {
+      "id": "st2",
+      "type": "classify",
+      "prompt": "第二关：面对天体之谜，哪些“已有现代科学观测证实”，哪些“至今没有确凿证据”？",
+      "audio": "audio/lab-mys-01-st2.mp3",
+      "buckets": [
+        {
+          "id": "fact",
+          "label": "已有科学观测证实",
+          "color": "#5B9A8B"
+        },
+        {
+          "id": "unproven",
+          "label": "尚无确凿证据",
+          "color": "#D96B52"
+        }
+      ],
+      "items": [
+        {
+          "id": "c2-eht",
+          "label": "黑洞真实存在并已拍到阴影图像",
+          "image": "images/lab/mys1-blackhole.webp",
+          "bucket": "fact"
+        },
+        {
+          "id": "c2-mol",
+          "label": "太空中已发现数百种星际分子",
+          "image": "images/lab/mys1-molecule.webp",
+          "bucket": "fact"
+        },
+        {
+          "id": "c2-ufo",
+          "label": "外星人驾驶飞碟造访地球",
+          "image": "images/lab/mys1-ufo.webp",
+          "bucket": "unproven"
+        },
+        {
+          "id": "c2-tunguska",
+          "label": "通古斯大爆炸是火星核能飞船造成的",
+          "image": "images/lab/mys1-tunguska.webp",
+          "bucket": "unproven"
+        }
+      ],
+      "feedbackOk": "判断太准啦！黑洞阴影图像和星际分子都有可靠科学观测证实；外星飞碟造访和火星核能飞船都缺乏确凿证据！",
+      "audioOk": "audio/lab-mys-01-st2-ok.mp3",
+      "feedbackWrong": "提示一下：黑洞和星际分子已被现代望远镜直接观测证实，而外星飞碟和火星飞船说法至今没有确凿证据！",
+      "audioWrong": "audio/lab-mys-01-st2-wrong.mp3"
+    }
+  ]
+}
