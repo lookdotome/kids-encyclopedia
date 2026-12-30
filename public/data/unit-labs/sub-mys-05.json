@@ -1,0 +1,106 @@
+{
+  "id": "sub-mys-05",
+  "volumeId": "nature",
+  "categoryId": "cat-mystery",
+  "title": "植物之谜与保护区工坊",
+  "subtitle": "先分辨哪些植物奇观已有科学解释、哪些是传闻或安全红线，再把奇妙植物本领与中国自然保护区准确分类！",
+  "badgeName": "植物奥秘小达人",
+  "stages": [
+    {
+      "id": "st1",
+      "type": "classify",
+      "prompt": "第一关：把下面 4 张卡片分成“真有科学机制”和“传闻夸大或安全红线”两类！",
+      "audio": "audio/lab-mys-05-st1.mp3",
+      "buckets": [
+        {
+          "id": "science",
+          "label": "真有科学机制",
+          "color": "#5B9A8B"
+        },
+        {
+          "id": "caution",
+          "label": "传闻或安全红线",
+          "color": "#D96B52"
+        }
+      ],
+      "items": [
+        {
+          "id": "i-defense",
+          "label": "橡树放气味提醒伙伴合成单宁",
+          "image": "images/lab/lab-mys5-defense.webp",
+          "bucket": "science"
+        },
+        {
+          "id": "i-cell",
+          "label": "胡萝卜细胞培养出完整植株",
+          "image": "images/lab/lab-mys5-cell.webp",
+          "bucket": "science"
+        },
+        {
+          "id": "i-electric",
+          "label": "“一碰就电伤人的高压发电树”",
+          "image": "images/lab/lab-mys5-electric.webp",
+          "bucket": "caution"
+        },
+        {
+          "id": "i-mushroom",
+          "label": "“野外不认识的毒蘑菇尝一尝”",
+          "image": "images/lab/lab-mys5-mushroom.webp",
+          "bucket": "caution"
+        }
+      ],
+      "feedbackOk": "全对啦！橡树挥发物报信和植物细胞全能性都是真实的科学机制；而高压发电树是夸大传闻，野外毒蘑菇更是绝对不能碰的安全红线！",
+      "audioOk": "audio/lab-mys-05-st1-ok.mp3",
+      "feedbackWrong": "再想想哦：橡树化学自卫和胡萝卜组培是真科学；高压发电树并不存在，野外未知蘑菇千万不能尝！",
+      "audioWrong": "audio/lab-mys-05-st1-wrong.mp3"
+    },
+    {
+      "id": "st2",
+      "type": "classify",
+      "prompt": "第二关：分一分，哪些是“奇妙植物本领”，哪些是“中国国家级自然保护区”？",
+      "audio": "audio/lab-mys-05-st2.mp3",
+      "buckets": [
+        {
+          "id": "plant",
+          "label": "奇妙植物本领",
+          "color": "#4D88B8"
+        },
+        {
+          "id": "reserve",
+          "label": "中国国家级自然保护区",
+          "color": "#7B68A6"
+        }
+      ],
+      "items": [
+        {
+          "id": "i-dance",
+          "label": "叶枕水分变化让舞草含羞草摆动",
+          "image": "images/lab/lab-mys5-dance.webp",
+          "bucket": "plant"
+        },
+        {
+          "id": "i-jack",
+          "label": "印度天南星按养分切换雌雄花",
+          "image": "images/lab/lab-mys5-jack.webp",
+          "bucket": "plant"
+        },
+        {
+          "id": "i-wolong",
+          "label": "四川卧龙守护大熊猫与森林",
+          "image": "images/lab/lab-mys5-wolong.webp",
+          "bucket": "reserve"
+        },
+        {
+          "id": "i-poyang",
+          "label": "江西鄱阳湖与吉林向海护候鸟",
+          "image": "images/lab/lab-mys5-poyang.webp",
+          "bucket": "reserve"
+        }
+      ],
+      "feedbackOk": "太棒了！你既掌握了植物叶枕运动和节能性变的奥秘，也认识了卧龙、鄱阳湖等守护国宝动植物的自然保护区！",
+      "audioOk": "audio/lab-mys-05-st2-ok.mp3",
+      "feedbackWrong": "再仔细看看卡片：舞草摆动和天南星变性是植物本领，四川卧龙和江西鄱阳湖是我国著名的国家级自然保护区！",
+      "audioWrong": "audio/lab-mys-05-st2-wrong.mp3"
+    }
+  ]
+}

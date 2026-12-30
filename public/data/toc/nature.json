@@ -8676,81 +8676,108 @@
               "id": "nature-mys1-01",
               "title": "飞碟之谜",
               "page": 567,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 567,
+              "articleFile": "data/articles/nature-mys1-01.json"
             },
             {
               "id": "nature-mys1-02",
               "title": "“外星人”之谜",
               "page": 568,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 568,
+              "articleFile": "data/articles/nature-mys1-02.json"
             },
             {
               "id": "nature-mys1-03",
               "title": "地外文明之谜",
               "page": 569,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 569,
+              "articleFile": "data/articles/nature-mys1-03.json"
             },
             {
               "id": "nature-mys1-04",
               "title": "通古斯大爆炸之谜",
               "page": 570,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 570,
+              "articleFile": "data/articles/nature-mys1-04.json"
             },
             {
               "id": "nature-mys1-05",
               "title": "太阳系第十个兄弟之谜",
               "page": 571,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 571,
+              "articleFile": "data/articles/nature-mys1-05.json"
             },
             {
               "id": "nature-mys1-06",
               "title": "SS433 之谜",
               "page": 571,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 571,
+              "articleFile": "data/articles/nature-mys1-06.json"
             },
             {
               "id": "nature-mys1-07",
               "title": "月背之谜",
               "page": 572,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 572,
+              "articleFile": "data/articles/nature-mys1-07.json"
             },
             {
               "id": "nature-mys1-08",
               "title": "木星上的大红斑之谜",
               "page": 572,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 572,
+              "articleFile": "data/articles/nature-mys1-08.json"
             },
             {
               "id": "nature-mys1-09",
               "title": "旋涡星系的旋臂之谜",
               "page": 573,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 573,
+              "articleFile": "data/articles/nature-mys1-09.json"
             },
             {
               "id": "nature-mys1-10",
               "title": "星系核爆发之谜",
               "page": 573,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 573,
+              "articleFile": "data/articles/nature-mys1-10.json"
             },
             {
               "id": "nature-mys1-11",
               "title": "黑洞之谜",
               "page": 574,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 574,
+              "articleFile": "data/articles/nature-mys1-11.json"
             },
             {
               "id": "nature-mys1-12",
               "title": "星际分子之谜",
               "page": 575,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 575,
+              "articleFile": "data/articles/nature-mys1-12.json"
             },
             {
               "id": "nature-mys1-13",
               "title": "“万物生长靠月亮”",
               "page": 575,
-              "status": "planned"
+              "status": "ready",
+              "originalPage": 575,
+              "articleFile": "data/articles/nature-mys1-13.json"
             }
-          ]
+          ],
+          "labFile": "data/unit-labs/sub-mys-01.json"
         },
         {
           "id": "sub-mys-02",
@@ -8760,103 +8787,103 @@
               "id": "nature-mys2-01",
               "title": "胡夫大金字塔之谜",
               "page": 576,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-mys2-02",
               "title": "“大西洲”之谜",
               "page": 577,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-mys2-03",
               "title": "“魔鬼三角”之谜",
               "page": 577,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-mys2-04",
               "title": "复活节岛石像之谜",
               "page": 578,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-mys2-05",
               "title": "高原黄土之谜",
               "page": 579,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-mys2-06",
               "title": "石油成因之谜",
               "page": 580,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-mys2-07",
               "title": "“怪火”之谜",
               "page": 581,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-mys2-08",
               "title": "明末北京奇灾之谜",
               "page": 581,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-mys2-09",
               "title": "“楼兰”衰落之谜",
               "page": 582,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-mys2-10",
               "title": "撒哈拉大沙漠之谜",
               "page": 583,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-mys2-11",
               "title": "“幽灵岛”之谜",
               "page": 583,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-mys2-12",
               "title": "湖泊生灭之谜",
               "page": 584,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-mys2-13",
               "title": "“魔海”之谜",
               "page": 585,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-mys2-14",
               "title": "火山喷冰之谜",
               "page": 585,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-mys2-15",
               "title": "喊水泉之谜",
               "page": 586,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-mys2-16",
               "title": "鸣沙之谜",
               "page": 586,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-mys2-17",
               "title": "海岛“走路”之谜",
               "page": 586,
-              "status": "planned"
+              "status": "ready"
             }
           ]
         },
@@ -8868,57 +8895,67 @@
               "id": "nature-mys3-01",
               "title": "“人类起源于大海”",
               "page": 587,
-              "status": "planned"
+              "status": "ready",
+              "articleFile": "data/articles/nature-mys3-01.json"
             },
             {
               "id": "nature-mys3-02",
               "title": "“野人”之谜",
               "page": 587,
-              "status": "planned"
+              "status": "ready",
+              "articleFile": "data/articles/nature-mys3-02.json"
             },
             {
               "id": "nature-mys3-03",
               "title": "玛雅文明消失之谜",
               "page": 588,
-              "status": "planned"
+              "status": "ready",
+              "articleFile": "data/articles/nature-mys3-03.json"
             },
             {
               "id": "nature-mys3-04",
               "title": "人体越长越高之谜",
               "page": 589,
-              "status": "planned"
+              "status": "ready",
+              "articleFile": "data/articles/nature-mys3-04.json"
             },
             {
               "id": "nature-mys3-05",
               "title": "智力超常之谜",
               "page": 590,
-              "status": "planned"
+              "status": "ready",
+              "articleFile": "data/articles/nature-mys3-05.json"
             },
             {
               "id": "nature-mys3-06",
               "title": "盲人复明之谜",
               "page": 591,
-              "status": "planned"
+              "status": "ready",
+              "articleFile": "data/articles/nature-mys3-06.json"
             },
             {
               "id": "nature-mys3-07",
               "title": "高速计算之谜",
               "page": 591,
-              "status": "planned"
+              "status": "ready",
+              "articleFile": "data/articles/nature-mys3-07.json"
             },
             {
               "id": "nature-mys3-08",
               "title": "多年不眠之谜",
               "page": 592,
-              "status": "planned"
+              "status": "ready",
+              "articleFile": "data/articles/nature-mys3-08.json"
             },
             {
               "id": "nature-mys3-09",
               "title": "人体生物钟之谜",
               "page": 592,
-              "status": "planned"
+              "status": "ready",
+              "articleFile": "data/articles/nature-mys3-09.json"
             }
-          ]
+          ],
+          "labFile": "data/unit-labs/sub-mys-03.json"
         },
         {
           "id": "sub-mys-04",
@@ -8928,91 +8965,91 @@
               "id": "nature-mys4-01",
               "title": "动物预报地震之谜",
               "page": 593,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-mys4-02",
               "title": "动物导航之谜",
               "page": 594,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-mys4-03",
               "title": "恐龙灭绝之谜",
               "page": 594,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-mys4-04",
               "title": "鲸类集体自杀之谜",
               "page": 595,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-mys4-05",
               "title": "旅鼠投海之谜",
               "page": 596,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-mys4-06",
               "title": "死而复活之谜",
               "page": 596,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-mys4-07",
               "title": "鱼的性变之谜",
               "page": 597,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-mys4-08",
               "title": "大象墓地之谜",
               "page": 597,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-mys4-09",
               "title": "动物冬眠之谜",
               "page": 598,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-mys4-10",
               "title": "群蛙大战之谜",
               "page": 598,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-mys4-11",
               "title": "海豚之谜",
               "page": 599,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-mys4-12",
               "title": "动物季节迁飞之谜",
               "page": 600,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-mys4-13",
               "title": "鲑鱼回游之谜",
               "page": 600,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-mys4-14",
               "title": "野兽抚养人孩之谜",
               "page": 601,
-              "status": "planned"
+              "status": "ready"
             },
             {
               "id": "nature-mys4-15",
               "title": "灭不尽的老鼠之谜",
               "page": 601,
-              "status": "planned"
+              "status": "ready"
             }
           ]
         },
@@ -9024,75 +9061,88 @@
               "id": "nature-mys5-01",
               "title": "植物感觉功能之谜",
               "page": 602,
-              "status": "planned"
+              "status": "ready",
+              "articleFile": "data/articles/nature-mys5-01.json"
             },
             {
               "id": "nature-mys5-02",
               "title": "植物性变之谜",
               "page": 602,
-              "status": "planned"
+              "status": "ready",
+              "articleFile": "data/articles/nature-mys5-02.json"
             },
             {
               "id": "nature-mys5-03",
               "title": "植物血型之谜",
               "page": 603,
-              "status": "planned"
+              "status": "ready",
+              "articleFile": "data/articles/nature-mys5-03.json"
             },
             {
               "id": "nature-mys5-04",
               "title": "植物“自卫”之谜",
               "page": 604,
-              "status": "planned"
+              "status": "ready",
+              "articleFile": "data/articles/nature-mys5-04.json"
             },
             {
               "id": "nature-mys5-05",
               "title": "植物返老还童之谜",
               "page": 604,
-              "status": "planned"
+              "status": "ready",
+              "articleFile": "data/articles/nature-mys5-05.json"
             },
             {
               "id": "nature-mys5-06",
               "title": "高原植物奇迹",
               "page": 605,
-              "status": "planned"
+              "status": "ready",
+              "articleFile": "data/articles/nature-mys5-06.json"
             },
             {
               "id": "nature-mys5-07",
               "title": "植物“舞蹈”之谜",
               "page": 605,
-              "status": "planned"
+              "status": "ready",
+              "articleFile": "data/articles/nature-mys5-07.json"
             },
             {
               "id": "nature-mys5-08",
               "title": "植物听音乐之谜",
               "page": 606,
-              "status": "planned"
+              "status": "ready",
+              "articleFile": "data/articles/nature-mys5-08.json"
             },
             {
               "id": "nature-mys5-09",
               "title": "痒痒树之谜",
               "page": 606,
-              "status": "planned"
+              "status": "ready",
+              "articleFile": "data/articles/nature-mys5-09.json"
             },
             {
               "id": "nature-mys5-10",
               "title": "发电树之谜",
               "page": 606,
-              "status": "planned"
+              "status": "ready",
+              "articleFile": "data/articles/nature-mys5-10.json"
             },
             {
               "id": "nature-mys5-11",
               "title": "致幻植物之谜",
               "page": 607,
-              "status": "planned"
+              "status": "ready",
+              "articleFile": "data/articles/nature-mys5-11.json"
             },
             {
               "id": "nature-mys5-12",
               "title": "附录：中国的自然保护区",
               "page": 609,
-              "status": "planned"
+              "status": "ready",
+              "articleFile": "data/articles/nature-mys5-12.json"
             }
-          ]
+          ],
+          "labFile": "data/unit-labs/sub-mys-05.json"
         }
       ]
     }
