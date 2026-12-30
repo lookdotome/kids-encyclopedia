@@ -10,7 +10,7 @@
       "id": "st1",
       "type": "classify",
       "prompt": "第一关：把下面 4 张卡片分成“帮助医生看清身体的检查”和“用来治病或替代器官的办法”！",
-      "audio": "audio/lab-bh-05-st1.mp3",
+      "audio": "audio/lab-bh-05-st1.m4a",
       "buckets": [
         {
           "id": "check",
@@ -50,15 +50,15 @@
         }
       ],
       "feedbackOk": "全对啦！B 超和 CT 是帮助医生看清身体的检查，抗生素和人造器官则用来治病或替代失去功能的器官！",
-      "audioOk": "audio/lab-bh-05-st1-ok.mp3",
+      "audioOk": "audio/lab-bh-05-st1-ok.m4a",
       "feedbackWrong": "再看看哦：B 超和 CT 属于检查，抗生素杀菌和人造器官替代才是治病或替代的办法！",
-      "audioWrong": "audio/lab-bh-05-st1-wrong.mp3"
+      "audioWrong": "audio/lab-bh-05-st1-wrong.m4a"
     },
     {
       "id": "st2",
       "type": "classify",
       "prompt": "第二关：下面 4 项分别属于“科学的健康做法”还是“需要避免的做法”？",
-      "audio": "audio/lab-bh-05-st2.mp3",
+      "audio": "audio/lab-bh-05-st2.m4a",
       "buckets": [
         {
           "id": "good",
@@ -98,9 +98,9 @@
         }
       ],
       "feedbackOk": "答得太棒了！按医嘱用药、主动预防、请医生检查都是科学做法；普通感冒自己乱吃抗生素应当避免！",
-      "audioOk": "audio/lab-bh-05-st2-ok.mp3",
+      "audioOk": "audio/lab-bh-05-st2-ok.m4a",
       "feedbackWrong": "提示一下：按医嘱服用抗生素、主动预防和请医生检查是科学做法，普通感冒自己乱吃抗生素需要避免！",
-      "audioWrong": "audio/lab-bh-05-st2-wrong.mp3"
+      "audioWrong": "audio/lab-bh-05-st2-wrong.m4a"
     }
   ]
 }

@@ -10,7 +10,7 @@
       "type": "sequence",
       "title": "第 1 关：八大行星由近及远排排站",
       "instruction": "从离太阳最近的行星出发一路飞向太阳系外缘，按顺序点亮下面 4 颗代表行星！",
-      "audio": "audio/lab-uni-05-st1.mp3",
+      "audio": "audio/lab-uni-05-st1.m4a",
       "steps": [
         {
           "id": "o1",
@@ -34,16 +34,16 @@
         }
       ],
       "successText": "完美起航！记住八大行星顺序：水、金、地、火、木、土、天、海，你已经是太阳系小船长啦！",
-      "successAudio": "audio/lab-uni-05-st1-ok.mp3",
+      "successAudio": "audio/lab-uni-05-st1-ok.m4a",
       "wrongHint": "按离太阳由近到远的顺序点亮哦：水星 → 地球 → 木星 → 海王星！",
-      "wrongAudio": "audio/lab-uni-05-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-uni-05-st1-wrong.m4a"
     },
     {
       "id": "st-planet-type",
       "type": "classify",
       "title": "第 2 关：岩石行星、巨行星与小天体大分类",
       "instruction": "把下面 6 位太阳系成员分别送进「岩石行星（类地）」「气态/冰巨行星」和「矮行星与彗星」三个停泊港！",
-      "audio": "audio/lab-uni-05-st2.mp3",
+      "audio": "audio/lab-uni-05-st2.m4a",
       "buckets": [
         {
           "id": "rocky",
@@ -106,9 +106,9 @@
         }
       ],
       "successText": "全对通关！你对太阳大家庭里的每一位明星成员都了如指掌啦！",
-      "successAudio": "audio/lab-uni-05-st2-ok.mp3",
+      "successAudio": "audio/lab-uni-05-st2-ok.m4a",
       "wrongHint": "再想想：金星和火星是岩石行星，土星和天王星是巨行星，冥王星是矮行星、哈雷是彗星！",
-      "wrongAudio": "audio/lab-uni-05-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-uni-05-st2-wrong.m4a"
     }
   ]
 }

@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第 1 关：名山，还是江河湖瀑？",
       "instruction": "把下面 6 处风光送进「名山」和「江河湖瀑」两个档案盒。",
-      "audio": "audio/lab-geo-08-st1.mp3",
+      "audio": "audio/lab-geo-08-st1.m4a",
       "buckets": [
         {
           "id": "mountain",
@@ -68,16 +68,16 @@
         }
       ],
       "successText": "分对了！五岳、黄山和庐山是名山；长江三峡、黄果树瀑布和日月潭是江河湖瀑。",
-      "successAudio": "audio/lab-geo-08-st1-ok.mp3",
+      "successAudio": "audio/lab-geo-08-st1-ok.m4a",
       "wrongHint": "名山是五岳、黄山和庐山；长江三峡、黄果树瀑布和日月潭属于江河湖瀑。",
-      "wrongAudio": "audio/lab-geo-08-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-geo-08-st1-wrong.m4a"
     },
     {
       "id": "st-stone-or-gorge",
       "type": "classify",
       "title": "第 2 关：石头的森林，还是峡谷和瀑布？",
       "instruction": "把下面 4 处风光送进「喀斯特石林与溶洞」和「峡谷与瀑布」两个档案盒。",
-      "audio": "audio/lab-geo-08-st2.mp3",
+      "audio": "audio/lab-geo-08-st2.m4a",
       "buckets": [
         {
           "id": "karst",
@@ -121,9 +121,9 @@
         }
       ],
       "successText": "分对了！路南石林和桂林山水是喀斯特石林与溶洞；长江三峡和黄果树瀑布是峡谷与瀑布。",
-      "successAudio": "audio/lab-geo-08-st2-ok.mp3",
+      "successAudio": "audio/lab-geo-08-st2-ok.m4a",
       "wrongHint": "喀斯特石林与溶洞是路南石林和桂林山水；长江三峡和黄果树瀑布属于峡谷与瀑布。",
-      "wrongAudio": "audio/lab-geo-08-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-geo-08-st2-wrong.m4a"
     }
   ]
 }

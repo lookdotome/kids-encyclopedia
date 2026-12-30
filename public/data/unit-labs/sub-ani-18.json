@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第一关：海陆空赛场——它们在哪片天地称王？",
       "instruction": "把这些动物界的超级冠军分别送进“陆地赛场”和“天空与海洋赛场”吧！",
-      "audio": "audio/lab-ani-18-st1.mp3",
+      "audio": "audio/lab-ani-18-st1.m4a",
       "buckets": [
         {
           "id": "land",
@@ -79,7 +79,7 @@
       "type": "classify",
       "title": "第二关：体型之最 vs 速度与奇技之最",
       "instruction": "分辨一下：哪几位是以“最高、最大、最小、脚最多”夺冠，哪几位是以“飞得远、跑得快、游得猛”称霸？",
-      "audio": "audio/lab-ani-18-st2.mp3",
+      "audio": "audio/lab-ani-18-st2.m4a",
       "buckets": [
         {
           "id": "body",

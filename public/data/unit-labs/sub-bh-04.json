@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第一关：安全的现场处理 vs 会加重危险的做法",
       "instruction": "烫伤先用流动凉水冲洗，煤气中毒要离开到空气新鲜的地方；往伤口涂牙膏、吞饭团送异物、用嘴吸毒都会加重危险。快来分一分吧！",
-      "audio": "audio/lab-bh-04-st1.mp3",
+      "audio": "audio/lab-bh-04-st1.m4a",
       "buckets": [
         {
           "id": "safe",
@@ -67,7 +67,7 @@
       "type": "classify",
       "title": "第二关：要尽快送医院的情况 vs 可以先休息降温的较轻情况",
       "instruction": "严重烧伤、神志不清的中暑、气管被异物堵住，都要尽快送医院。轻度中暑可以先到阴凉处休息、喝水。把它们分开吧！",
-      "audio": "audio/lab-bh-04-st2.mp3",
+      "audio": "audio/lab-bh-04-st2.m4a",
       "buckets": [
         {
           "id": "hospital",
@@ -109,5 +109,5 @@
     }
   ],
   "victoryText": "太棒了！你已经分清了烧伤、中暑、煤气中毒、吞入异物和毒蛇咬伤时的安全做法，获得急救小卫士徽章！",
-  "victoryAudio": "audio/lab-bh-04-victory.mp3"
+  "victoryAudio": "audio/lab-bh-04-victory.m4a"
 }

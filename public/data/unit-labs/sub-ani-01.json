@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第 1 关：恒温动物，还是变温动物？",
       "instruction": "把下面 4 种动物送进「恒温动物」和「变温动物」两个档案盒。",
-      "audio": "audio/lab-ani-01-st1.mp3",
+      "audio": "audio/lab-ani-01-st1.m4a",
       "buckets": [
         {
           "id": "warm",
@@ -54,16 +54,16 @@
         }
       ],
       "successText": "分对了！企鹅和狗是恒温动物；蛇和青蛙是体温随环境变化的变温动物。",
-      "successAudio": "audio/lab-ani-01-st1-ok.mp3",
+      "successAudio": "audio/lab-ani-01-st1-ok.m4a",
       "wrongHint": "记住：鸟类（企鹅）和哺乳动物（狗）是恒温动物；爬行动物（蛇）和两栖动物（青蛙）是变温动物。",
-      "wrongAudio": "audio/lab-ani-01-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-ani-01-st1-wrong.m4a"
     },
     {
       "id": "st-sense-or-limb",
       "type": "classify",
       "title": "第 2 关：奇妙的感官，还是特化的嘴和爪？",
       "instruction": "把下面 4 个动物绝活送进「奇妙的感官」和「特化的嘴与爪」两个档案盒。",
-      "audio": "audio/lab-ani-01-st2.mp3",
+      "audio": "audio/lab-ani-01-st2.m4a",
       "buckets": [
         {
           "id": "sense",
@@ -107,9 +107,9 @@
         }
       ],
       "successText": "分对了！鹰眼和蝙蝠的超声波听觉属于奇妙感官；蝴蝶的虹吸口器和穿山甲的挖土爪属于特化的嘴与爪。",
-      "successAudio": "audio/lab-ani-01-st2-ok.mp3",
+      "successAudio": "audio/lab-ani-01-st2-ok.m4a",
       "wrongHint": "鹰的视力和蝙蝠的听觉属于奇妙感官；蝴蝶的口器和穿山甲的爪子属于特化的嘴与爪。",
-      "wrongAudio": "audio/lab-ani-01-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-ani-01-st2-wrong.m4a"
     }
   ]
 }

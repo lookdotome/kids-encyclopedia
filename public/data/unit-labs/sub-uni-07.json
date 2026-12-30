@@ -10,7 +10,7 @@
       "type": "sequence",
       "title": "第 1 关：给宇宙大尺子排排座",
       "instruction": "把下面 4 种长度单位从**最小到最大**依次点亮，看看天文学家怎样丈量宇宙！",
-      "audio": "audio/lab-uni-07-st1.mp3",
+      "audio": "audio/lab-uni-07-st1.m4a",
       "steps": [
         {
           "id": "r1",
@@ -34,16 +34,16 @@
         }
       ],
       "successText": "全对啦！公里 → 天文单位 → 光年 → 秒差距，尺子一把比一把宏大！",
-      "successAudio": "audio/lab-uni-07-st1-ok.mp3",
+      "successAudio": "audio/lab-uni-07-st1-ok.m4a",
       "wrongHint": "按从小到大排哦：公里最小 → 太阳系用天文单位 → 恒星间用光年 → 更大的秒差距（3.26 光年）！",
-      "wrongAudio": "audio/lab-uni-07-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-uni-07-st1-wrong.m4a"
     },
     {
       "id": "st-ancient-vs-modern",
       "type": "classify",
       "title": "第 2 关：古代观天神器 vs 现代探测千里眼",
       "instruction": "把下面 6 件观星法宝分进「中国古代观天仪器」和「现代天文望远镜与基地」两个博物馆展柜！",
-      "audio": "audio/lab-uni-07-st2.mp3",
+      "audio": "audio/lab-uni-07-st2.m4a",
       "buckets": [
         {
           "id": "ancient",
@@ -101,9 +101,9 @@
         }
       ],
       "successText": "太棒了！从古代圭表简仪到现代射电天眼，你已经成为小小星空观测专家啦！",
-      "successAudio": "audio/lab-uni-07-st2-ok.mp3",
+      "successAudio": "audio/lab-uni-07-st2-ok.m4a",
       "wrongHint": "想想看：日晷、圭表、简仪是古代智慧结晶；反射望远镜、射电望远镜、高山圆顶是现代装备！",
-      "wrongAudio": "audio/lab-uni-07-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-uni-07-st2-wrong.m4a"
     }
   ]
 }

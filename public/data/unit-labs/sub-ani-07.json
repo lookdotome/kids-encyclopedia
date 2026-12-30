@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第 1 关：水中捕食高手，还是陆地与空中猎手？",
       "instruction": "把下面 4 位动物猎手送进「水中捕食高手」和「陆地与空中猎手」两个档案盒。",
-      "audio": "audio/lab-ani-07-st1.mp3",
+      "audio": "audio/lab-ani-07-st1.m4a",
       "buckets": [
         {
           "id": "water",
@@ -54,16 +54,16 @@
         }
       ],
       "successText": "分对了！盲鳗和虎鲸是海洋里的捕食高手；游隼和大食蚁兽分别称霸高空和美洲草原。",
-      "successAudio": "audio/lab-ani-07-st1-ok.mp3",
+      "successAudio": "audio/lab-ani-07-st1-ok.m4a",
       "wrongHint": "盲鳗和虎鲸生活在海里；游隼在天空俯冲捕鸟，大食蚁兽在陆地草原吃白蚁。",
-      "wrongAudio": "audio/lab-ani-07-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-ani-07-st1-wrong.m4a"
     },
     {
       "id": "st-tool-or-body",
       "type": "classify",
       "title": "第 2 关：巧用工具与水柱，还是靠天生捕食利器？",
       "instruction": "把下面 4 种动物送进「巧用工具与水柱」和「天生捕食利器」两个档案盒。",
-      "audio": "audio/lab-ani-07-st2.mp3",
+      "audio": "audio/lab-ani-07-st2.m4a",
       "buckets": [
         {
           "id": "clever",
@@ -107,9 +107,9 @@
         }
       ],
       "successText": "太棒了！海獭用石块、射水鱼射水柱，都是巧妙的取食绝活；鹈鹕的大喉囊和蝎的毒尾刺则是天生利器。",
-      "successAudio": "audio/lab-ani-07-st2-ok.mp3",
+      "successAudio": "audio/lab-ani-07-st2-ok.m4a",
       "wrongHint": "海獭拿石头砸贝壳、射水鱼喷水打虫属于巧用工具与水柱；鹈鹕的喉囊和蝎的大螯毒刺属于天生利器。",
-      "wrongAudio": "audio/lab-ani-07-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-ani-07-st2-wrong.m4a"
     }
   ]
 }

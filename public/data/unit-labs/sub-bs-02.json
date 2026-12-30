@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第一关：消化道生产线 vs 消化腺车间",
       "instruction": "胃、小肠和大肠是食物依次经过的消化道器官；唾液腺、肝脏和胰腺是专门分泌消化液的消化腺。把它们分到对应的篮子里吧！",
-      "audio": "audio/lab-bs-02-st1.mp3",
+      "audio": "audio/lab-bs-02-st1.m4a",
       "buckets": [
         {
           "id": "tract",
@@ -67,7 +67,7 @@
       "type": "classify",
       "title": "第二关：前端切磨与初步消化 vs 后端主要吸收与收尾",
       "instruction": "牙齿、唾液腺和胃负责切磨食物、初步分解淀粉和蛋白质；小肠绒毛、胆汁和大肠负责在肠道完成主要消化吸收与残渣水分回收。来分一分吧！",
-      "audio": "audio/lab-bs-02-st2.mp3",
+      "audio": "audio/lab-bs-02-st2.m4a",
       "buckets": [
         {
           "id": "front",
@@ -121,5 +121,5 @@
     }
   ],
   "victoryText": "太棒了！你已经摸清了人体食物加工厂里消化道和消化腺的分工，获得消化系统小专家徽章！",
-  "victoryAudio": "audio/lab-bs-02-victory.mp3"
+  "victoryAudio": "audio/lab-bs-02-victory.m4a"
 }

@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第一关：古代遗迹 vs 自然奇观",
       "instruction": "把下面这些地球谜团分一分：哪些是古人留下的建筑或文明遗迹？哪些是大自然自己造就的地理奇观？",
-      "audio": "audio/lab-mys-02-st1.mp3",
+      "audio": "audio/lab-mys-02-st1.m4a",
       "buckets": [
         {
           "id": "ancient-ruins",
@@ -67,7 +67,7 @@
       "type": "classify",
       "title": "第二关：科学“破案”实验室",
       "instruction": "科学家是如何揭开这些谜团的？按背后的主要自然力量把它们送进对应的科学实验室吧！",
-      "audio": "audio/lab-mys-02-st2.mp3",
+      "audio": "audio/lab-mys-02-st2.m4a",
       "buckets": [
         {
           "id": "volcano-water",
@@ -133,5 +133,5 @@
     }
   ],
   "victoryText": "太棒了！你用现代地质学和海洋科学拆解了地球上的奇闻谜团，荣获「地球之谜探秘家」徽章！",
-  "victoryAudio": "audio/lab-mys-02-victory.mp3"
+  "victoryAudio": "audio/lab-mys-02-victory.m4a"
 }

@@ -10,7 +10,7 @@
       "type": "sequence",
       "title": "第 1 关：世界名峰比个头！（从最高到最矮）",
       "instruction": "把下面 4 座声名远扬的名山，按照**主峰海拔高度从最高到最矮**的顺序依次点亮吧！",
-      "audio": "audio/lab-geo-05-st1.mp3",
+      "audio": "audio/lab-geo-05-st1.m4a",
       "steps": [
         {
           "id": "mt1",
@@ -34,16 +34,16 @@
         }
       ],
       "successText": "太稳了！珠穆朗玛峰（8848.86 米）→ 乞力马扎罗山（5895 米）→ 富士山（3776 米）→ 火焰山（500 米），身高顺序一眼看穿！",
-      "successAudio": "audio/lab-geo-05-st1-ok.mp3",
+      "successAudio": "audio/lab-geo-05-st1-ok.m4a",
       "wrongHint": "记住海拔高度：珠穆朗玛峰（8848.86 米）→ 乞力马扎罗山（5895 米）→ 富士山（3776 米）→ 赤石山火焰山（约 500 米）！",
-      "wrongAudio": "audio/lab-geo-05-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-geo-05-st1-wrong.m4a"
     },
     {
       "id": "st-mountain-vs-volcano",
       "type": "classify",
       "title": "第 2 关：绵延雄伟山脉 vs 性格火爆的著名火山！",
       "instruction": "把下面 6 座地球名山，准确送进「绵延山脉与褶皱名峰」和「大名鼎鼎的著名火山」两个探险档案盒！",
-      "audio": "audio/lab-geo-05-st2.mp3",
+      "audio": "audio/lab-geo-05-st2.m4a",
       "buckets": [
         {
           "id": "range",
@@ -101,9 +101,9 @@
         }
       ],
       "successText": "满分通关！绵延山脉和著名火山你全都明察秋毫，恭喜荣获“群峰探险大队长”勋章！",
-      "successAudio": "audio/lab-geo-05-st2-ok.mp3",
+      "successAudio": "audio/lab-geo-05-st2-ok.m4a",
       "wrongHint": "分一分：阿尔卑斯山、乌拉尔山和金刚山是连绵山脉/花岗岩名山；埃里伯斯、塔尔和维苏威都是著名火山！",
-      "wrongAudio": "audio/lab-geo-05-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-geo-05-st2-wrong.m4a"
     }
   ]
 }

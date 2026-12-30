@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第 1 关：秋天落叶，还是四季常绿？",
       "instruction": "把下面 4 种庭园树木送进「秋天落叶」和「四季常绿」两个档案盒。",
-      "audio": "audio/lab-pl-11-st1.mp3",
+      "audio": "audio/lab-pl-11-st1.m4a",
       "buckets": [
         {
           "id": "deciduous",
@@ -54,16 +54,16 @@
         }
       ],
       "successText": "分对了！金钱松秋天落叶；雪松、巨杉和金松四季常绿。",
-      "successAudio": "audio/lab-pl-11-st1-ok.mp3",
+      "successAudio": "audio/lab-pl-11-st1-ok.m4a",
       "wrongHint": "金钱松是落叶乔木；雪松、巨杉和金松都是常绿乔木。",
-      "wrongAudio": "audio/lab-pl-11-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-pl-11-st1-wrong.m4a"
     },
     {
       "id": "st-home",
       "type": "classify",
       "title": "第 2 关：中国特产，还是原产外国？",
       "instruction": "把下面 4 种庭园树木送进「中国特产」和「原产外国」两个档案盒。",
-      "audio": "audio/lab-pl-11-st2.mp3",
+      "audio": "audio/lab-pl-11-st2.m4a",
       "buckets": [
         {
           "id": "china",
@@ -107,9 +107,9 @@
         }
       ],
       "successText": "太棒了！金钱松是中国特产；雪松、巨杉和南洋杉原产外国。",
-      "successAudio": "audio/lab-pl-11-st2-ok.mp3",
+      "successAudio": "audio/lab-pl-11-st2-ok.m4a",
       "wrongHint": "金钱松是我国特产；雪松来自喜马拉雅一带，巨杉留在美国，南洋杉原产大洋洲。",
-      "wrongAudio": "audio/lab-pl-11-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-pl-11-st2-wrong.m4a"
     }
   ]
 }

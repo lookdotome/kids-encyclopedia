@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第一关：中医“四诊”诊断法 vs 中医特色调理与治疗法",
       "instruction": "望舌苔、三指把脉属于“四诊”诊断法；中草药、针灸、推拿、拔罐和药膳属于调理与治疗方法。快来把它们分一分吧！",
-      "audio": "audio/lab-bh-06-st1.mp3",
+      "audio": "audio/lab-bh-06-st1.m4a",
       "buckets": [
         {
           "id": "diagnose",
@@ -67,7 +67,7 @@
       "type": "classify",
       "title": "第二关：科学理性的好做法 vs 容易伤身的误区",
       "instruction": "服中药遵医嘱、把八段锦当作日常锻炼、生病及时看医生都是科学好做法；自己玩明火拔罐、盲目大力按揉急性扭伤、轻信喝醋防流感则是误区。把它们分开吧！",
-      "audio": "audio/lab-bh-06-st2.mp3",
+      "audio": "audio/lab-bh-06-st2.m4a",
       "buckets": [
         {
           "id": "scientific",
@@ -109,5 +109,5 @@
     }
   ],
   "victoryText": "太棒了！你已经认识了中医四诊、经络穴位、中草药、针灸、推拿、拔罐、传统健身功法和食疗药膳，还学会了用科学态度守护健康，获得中医小行家徽章！",
-  "victoryAudio": "audio/lab-bh-06-victory.mp3"
+  "victoryAudio": "audio/lab-bh-06-victory.m4a"
 }

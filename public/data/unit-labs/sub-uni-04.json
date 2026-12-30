@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第 1 关：四季王牌星座归位赛",
       "instruction": "把下面 6 个著名星座放进它们最闪耀的季节篮子里（春夏 / 秋 / 冬）！",
-      "audio": "audio/lab-uni-04-st1.mp3",
+      "audio": "audio/lab-uni-04-st1.m4a",
       "buckets": [
         {
           "id": "sprsum",
@@ -73,16 +73,16 @@
         }
       ],
       "successText": "太厉害了！春夏秋冬的王牌星座全都让你一眼认出、稳稳归位啦！",
-      "successAudio": "audio/lab-uni-04-st1-ok.mp3",
+      "successAudio": "audio/lab-uni-04-st1-ok.m4a",
       "wrongHint": "想想看：狮子与天蝎属于春夏，仙后与飞马属于秋夜王族，猎户与金牛是冬夜大主角！",
-      "wrongAudio": "audio/lab-uni-04-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-uni-04-st1-wrong.m4a"
     },
     {
       "id": "st-north-path",
       "type": "sequence",
       "title": "第 2 关：跟着北斗找遍春夜大明星",
       "instruction": "春夜观星大接力！按从北到南的寻星路线，依次点亮这 4 个步骤！",
-      "audio": "audio/lab-uni-04-st2.mp3",
+      "audio": "audio/lab-uni-04-st2.m4a",
       "steps": [
         {
           "id": "p1",
@@ -106,9 +106,9 @@
         }
       ],
       "successText": "完美通关！用北斗七星一头定正北、一头连出春季大曲线，你已经是认星小专家啦！",
-      "successAudio": "audio/lab-uni-04-st2-ok.mp3",
+      "successAudio": "audio/lab-uni-04-st2-ok.m4a",
       "wrongHint": "按顺序来：先找北斗七星 → 定北极星 → 顺斗柄找大角星 → 再往前找角宿一！",
-      "wrongAudio": "audio/lab-uni-04-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-uni-04-st2-wrong.m4a"
     }
   ]
 }

@@ -10,7 +10,7 @@
       "id": "st1",
       "type": "classify",
       "prompt": "第一关：把下面 4 张卡片分成“真有科学机制”和“传闻夸大或安全红线”两类！",
-      "audio": "audio/lab-mys-05-st1.mp3",
+      "audio": "audio/lab-mys-05-st1.m4a",
       "buckets": [
         {
           "id": "science",
@@ -50,15 +50,15 @@
         }
       ],
       "feedbackOk": "全对啦！橡树挥发物报信和植物细胞全能性都是真实的科学机制；而高压发电树是夸大传闻，野外毒蘑菇更是绝对不能碰的安全红线！",
-      "audioOk": "audio/lab-mys-05-st1-ok.mp3",
+      "audioOk": "audio/lab-mys-05-st1-ok.m4a",
       "feedbackWrong": "再想想哦：橡树化学自卫和胡萝卜组培是真科学；高压发电树并不存在，野外未知蘑菇千万不能尝！",
-      "audioWrong": "audio/lab-mys-05-st1-wrong.mp3"
+      "audioWrong": "audio/lab-mys-05-st1-wrong.m4a"
     },
     {
       "id": "st2",
       "type": "classify",
       "prompt": "第二关：分一分，哪些是“奇妙植物本领”，哪些是“中国国家级自然保护区”？",
-      "audio": "audio/lab-mys-05-st2.mp3",
+      "audio": "audio/lab-mys-05-st2.m4a",
       "buckets": [
         {
           "id": "plant",
@@ -98,9 +98,9 @@
         }
       ],
       "feedbackOk": "太棒了！你既掌握了植物叶枕运动和节能性变的奥秘，也认识了卧龙、鄱阳湖等守护国宝动植物的自然保护区！",
-      "audioOk": "audio/lab-mys-05-st2-ok.mp3",
+      "audioOk": "audio/lab-mys-05-st2-ok.m4a",
       "feedbackWrong": "再仔细看看卡片：舞草摆动和天南星变性是植物本领，四川卧龙和江西鄱阳湖是我国著名的国家级自然保护区！",
-      "audioWrong": "audio/lab-mys-05-st2-wrong.mp3"
+      "audioWrong": "audio/lab-mys-05-st2-wrong.m4a"
     }
   ]
 }

@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第一关：吃叶吃茎，还是吃果吃根？",
       "instruction": "想一想这些餐桌常客，我们主要吃的是它的“叶片与叶柄/嫩茎”，还是它的“果实、肉质根或地下鳞茎”？",
-      "audio": "audio/lab-plant-04-st1.mp3",
+      "audio": "audio/lab-plant-04-st1.m4a",
       "buckets": [
         {
           "id": "leafstem",
@@ -79,7 +79,7 @@
       "type": "classify",
       "title": "第二关：中国本土名菜 vs 丝路远洋来客",
       "instruction": "分辨一下：哪些是原产我国的传统当家菜，哪些是从波斯、中亚、地中海或南美洲远道而来的“国际蔬菜”？",
-      "audio": "audio/lab-plant-04-st2.mp3",
+      "audio": "audio/lab-plant-04-st2.m4a",
       "buckets": [
         {
           "id": "china",

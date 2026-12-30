@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第一关：木本的国花 vs 草本的国花",
       "instruction": "梅花、樱花、金合欢是乔木，玫瑰、茉莉、石榴是灌木或小乔木；郁金香、矢车菊、睡莲、鸢尾、雏菊和虞美人是草本。把它们分别送进对应的篮子吧！",
-      "audio": "audio/lab-plant-10-st1.mp3",
+      "audio": "audio/lab-plant-10-st1.m4a",
       "buckets": [
         {
           "id": "woody",
@@ -103,7 +103,7 @@
       "type": "classify",
       "title": "第二关：亚洲的国花 vs 欧洲的国花",
       "instruction": "梅花是中华民族的象征，樱花是日本国花，茉莉是菲律宾国花，睡莲是泰国国花。郁金香、石榴花、矢车菊、鸢尾、雏菊和虞美人分别是荷兰、西班牙、德国、法国、意大利和比利时的国花。把它们分开吧！",
-      "audio": "audio/lab-plant-10-st2.mp3",
+      "audio": "audio/lab-plant-10-st2.m4a",
       "buckets": [
         {
           "id": "asia",

@@ -10,7 +10,7 @@
       "id": "st1",
       "type": "classify",
       "prompt": "第一关：分清“动力站与交通管道”和“在血管里奔跑的血液成员”！",
-      "audio": "audio/lab-bs-03-st1.mp3",
+      "audio": "audio/lab-bs-03-st1.m4a",
       "buckets": [
         {
           "id": "pipe",
@@ -62,15 +62,15 @@
         }
       ],
       "feedbackOk": "分得太准啦！心脏、动静脉和毛细血管网组成动力与管道系统；红细胞、白细胞和血小板都是在血管里日夜奔忙的血液成员！",
-      "audioOk": "audio/lab-bs-03-st1-ok.mp3",
+      "audioOk": "audio/lab-bs-03-st1-ok.m4a",
       "feedbackWrong": "再想想：心脏和各种血管负责推动和输送；红细胞、白细胞和血小板都住在血液里哦！",
-      "audioWrong": "audio/lab-bs-03-st1-wrong.mp3"
+      "audioWrong": "audio/lab-bs-03-st1-wrong.m4a"
     },
     {
       "id": "st2",
       "type": "classify",
       "prompt": "第二关：按拿手绝活分组！谁负责“送氧与物质交换”，谁负责“防病与伤口止血”？",
-      "audio": "audio/lab-bs-03-st2.mp3",
+      "audio": "audio/lab-bs-03-st2.m4a",
       "buckets": [
         {
           "id": "transport",
@@ -122,9 +122,9 @@
         }
       ],
       "feedbackOk": "全对啦！心脏、血管、毛细血管和红细胞默契配合运送氧气和养分，白细胞和血小板则随时防病治伤，共同守护生命之河！",
-      "audioOk": "audio/lab-bs-03-st2-ok.mp3",
+      "audioOk": "audio/lab-bs-03-st2-ok.m4a",
       "feedbackWrong": "再检查一下：白细胞捉拿病菌、血小板封堵伤口，它们俩专门负责防病和止血哦！",
-      "audioWrong": "audio/lab-bs-03-st2-wrong.mp3"
+      "audioWrong": "audio/lab-bs-03-st2-wrong.m4a"
     }
   ]
 }

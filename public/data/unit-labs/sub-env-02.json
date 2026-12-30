@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第 1 关：分辨城市好帮手与环境小麻烦",
       "instruction": "先点选一张卡片，再点下面对应的篮子，看看哪些能让城市更舒适，哪些会带来环境困扰！",
-      "audio": "audio/lab-env-02-st1.mp3",
+      "audio": "audio/lab-env-02-st1.m4a",
       "buckets": [
         {
           "id": "helper",
@@ -68,16 +68,16 @@
         }
       ],
       "successText": "全部分类正确！多建绿地、勤通风、绿色出行，就能把现代城市变得更宜居。",
-      "successAudio": "audio/lab-env-02-st1-ok.mp3",
+      "successAudio": "audio/lab-env-02-st1-ok.m4a",
       "wrongHint": "再想一想：这件事是让空气、水源和身体更健康，还是会带来污染和伤害？",
-      "wrongAudio": "audio/lab-env-02-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-env-02-st1-wrong.m4a"
     },
     {
       "id": "st-sound",
       "type": "sequence",
       "title": "第 2 关：给声音分贝排排队",
       "instruction": "对照原书第 10 页的声音等级图，按从最轻到最响的顺序，依次点选下面 5 张卡片！",
-      "audio": "audio/lab-env-02-st2.mp3",
+      "audio": "audio/lab-env-02-st2.m4a",
       "steps": [
         {
           "id": "s20",
@@ -106,16 +106,16 @@
         }
       ],
       "successText": "太准了！从 20 分贝树叶沙沙到 120 分贝痛阈，保护耳朵一定要远离长期强噪声。",
-      "successAudio": "audio/lab-env-02-st2-ok.mp3",
+      "successAudio": "audio/lab-env-02-st2-ok.m4a",
       "wrongHint": "再检查一下声音大小哦：树叶沙沙最轻，球磨机 120 分贝最响。",
-      "wrongAudio": "audio/lab-env-02-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-env-02-st2-wrong.m4a"
     },
     {
       "id": "st-fuel",
       "type": "slider",
       "title": "第 3 关：汽车耗气与尾气小实验",
       "instruction": "拖动滑块改变汽油燃烧的公斤数，观察原书第 10 页统计的新鲜空气消耗量与废气排放量！",
-      "audio": "audio/lab-env-02-st3.mp3",
+      "audio": "audio/lab-env-02-st3.m4a",
       "unit": "公斤",
       "min": 1,
       "max": 10,
@@ -148,9 +148,9 @@
         }
       ],
       "conclusion": "燃油车每烧 1 公斤汽油，就要消耗 15 公斤新鲜空气，还会排出 150 到 200 克一氧化碳和多种废气！少开燃油车、多坐公交或新能源车，能帮城市省下大量新鲜空气。",
-      "conclusionAudio": "audio/lab-env-02-st3-ok.mp3"
+      "conclusionAudio": "audio/lab-env-02-st3-ok.m4a"
     }
   ],
   "victoryText": "太棒了！你已经掌握了现代生活环境的全部秘密，获得绿色城市小设计师徽章！",
-  "victoryAudio": "audio/lab-env-02-victory.mp3"
+  "victoryAudio": "audio/lab-env-02-victory.m4a"
 }

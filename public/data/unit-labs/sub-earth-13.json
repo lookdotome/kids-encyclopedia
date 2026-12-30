@@ -10,7 +10,7 @@
       "type": "sequence",
       "title": "第 1 关：坐飞船从北极点一路飞往赤道！按纬度从北到南排一排",
       "instruction": "把下面 4 条地球仪上的重要纬线和极点，按**从最北端到地球正中央（赤道）**的顺序依次点亮吧！",
-      "audio": "audio/lab-earth-13-st1.mp3",
+      "audio": "audio/lab-earth-13-st1.m4a",
       "steps": [
         {
           "id": "lt1",
@@ -34,16 +34,16 @@
         }
       ],
       "successText": "全对啦！90° 北极点 → 66°34′ 北极圈 → 23°26′ 北回归线 → 0° 赤道，地球仪上的重要纬线你全记牢了！",
-      "successAudio": "audio/lab-earth-13-st1-ok.mp3",
+      "successAudio": "audio/lab-earth-13-st1-ok.m4a",
       "wrongHint": "按从最北到中央排序：北极点（90°）→ 北极圈（66°34′）→ 北回归线（23°26′）→ 赤道（0°）！",
-      "wrongAudio": "audio/lab-earth-13-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-earth-13-st1-wrong.m4a"
     },
     {
       "id": "st-rotation-vs-revolution",
       "type": "classify",
       "title": "第 2 关：谁是“地球自转”的功劳？谁是“地球斜轴公转”的杰作？",
       "instruction": "把下面 6 个神奇的地球时空现象，准确放进「地球自转造成的现象」和「地球斜轴公转造成的现象」两个档案盒吧！",
-      "audio": "audio/lab-earth-13-st2.mp3",
+      "audio": "audio/lab-earth-13-st2.m4a",
       "buckets": [
         {
           "id": "rotation",
@@ -101,9 +101,9 @@
         }
       ],
       "successText": "太棒了！你彻底分清了地球自转和公转带来的全部时空大奥秘，恭喜成为环球时空小船长！",
-      "successAudio": "audio/lab-earth-13-st2-ok.mp3",
+      "successAudio": "audio/lab-earth-13-st2-ok.m4a",
       "wrongHint": "分一分：昼夜更替、时差时区、地转偏向力是自转造成的；四季更替、极昼极夜、地球五带是斜轴公转造成的！",
-      "wrongAudio": "audio/lab-earth-13-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-earth-13-st2-wrong.m4a"
     }
   ]
 }

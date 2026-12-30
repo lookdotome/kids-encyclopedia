@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第 1 关：天上的光，还是地上的奇观？",
       "instruction": "把下面 6 个奇观送进「天空中的光」和「大地上的奇观」两个档案盒。",
-      "audio": "audio/lab-geo-07-st1.mp3",
+      "audio": "audio/lab-geo-07-st1.m4a",
       "buckets": [
         {
           "id": "sky",
@@ -68,16 +68,16 @@
         }
       ],
       "successText": "分对了！极光、海市蜃楼和峨眉佛光是天空中的光；大峡谷、化石林和东非大裂谷是大地上的奇观。",
-      "successAudio": "audio/lab-geo-07-st1-ok.mp3",
+      "successAudio": "audio/lab-geo-07-st1-ok.m4a",
       "wrongHint": "天空中的光是极光、海市蜃楼和峨眉佛光；大峡谷、化石林和东非大裂谷在大地上。",
-      "wrongAudio": "audio/lab-geo-07-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-geo-07-st1-wrong.m4a"
     },
     {
       "id": "st-fire-or-water",
       "type": "classify",
       "title": "第 2 关：火熔成的，还是流水做成的？",
       "instruction": "把下面 4 个奇观送进「火山与熔岩」和「流水切割或溶蚀」两个档案盒。",
-      "audio": "audio/lab-geo-07-st2.mp3",
+      "audio": "audio/lab-geo-07-st2.m4a",
       "buckets": [
         {
           "id": "fire",
@@ -121,9 +121,9 @@
         }
       ],
       "successText": "分对了！斯特龙博利火山和霹雷摩芝窟与火山熔岩有关；猛犸洞穴和虹桥是流水溶蚀或掏空形成的。",
-      "successAudio": "audio/lab-geo-07-st2-ok.mp3",
+      "successAudio": "audio/lab-geo-07-st2-ok.m4a",
       "wrongHint": "火山与熔岩是斯特龙博利火山和霹雷摩芝窟；猛犸洞穴和虹桥属于流水切割或溶蚀。",
-      "wrongAudio": "audio/lab-geo-07-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-geo-07-st2-wrong.m4a"
     }
   ]
 }

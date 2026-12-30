@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第 1 关：大地松土清道夫，还是捉虫灭鼠大将？",
       "instruction": "把下面 4 位人类帮手送进「大地松土与清道夫」和「捉虫灭鼠大将」两个档案盒。",
-      "audio": "audio/lab-ani-15-st1.mp3",
+      "audio": "audio/lab-ani-15-st1.m4a",
       "buckets": [
         {
           "id": "cleaner",
@@ -54,16 +54,16 @@
         }
       ],
       "successText": "分对了！蚯蚓和蜣螂是改善土壤、清理环境的清道夫；七星瓢虫和猫头鹰是灭蚜捕鼠大将。",
-      "successAudio": "audio/lab-ani-15-st1-ok.mp3",
+      "successAudio": "audio/lab-ani-15-st1-ok.m4a",
       "wrongHint": "蚯蚓松土、蜣螂清粪属于大地清道夫；七星瓢虫吃蚜虫、猫头鹰捕野鼠属于捉虫灭鼠大将。",
-      "wrongAudio": "audio/lab-ani-15-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-ani-15-st1-wrong.m4a"
     },
     {
       "id": "st-day-or-night",
       "type": "classify",
       "title": "第 2 关：白班勤劳帮手，还是夜班悄悄守护者？",
       "instruction": "把下面 4 位帮手送进「白班勤劳小帮手」和「夜班悄悄守护者」两个档案盒。",
-      "audio": "audio/lab-ani-15-st2.mp3",
+      "audio": "audio/lab-ani-15-st2.m4a",
       "buckets": [
         {
           "id": "day",
@@ -107,9 +107,9 @@
         }
       ],
       "successText": "太棒了！蜻蜓和啄木鸟是勤劳的白班帮手；壁虎和黄鼠狼则是夜晚默默守护家园的夜班卫士。",
-      "successAudio": "audio/lab-ani-15-st2-ok.mp3",
+      "successAudio": "audio/lab-ani-15-st2-ok.m4a",
       "wrongHint": "蜻蜓和啄木鸟主要在白天除害；壁虎和黄鼠狼都是夜晚出来捕蚊灭鼠的夜班卫士。",
-      "wrongAudio": "audio/lab-ani-15-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-ani-15-st2-wrong.m4a"
     }
   ]
 }

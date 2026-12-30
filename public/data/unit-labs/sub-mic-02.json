@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第一关：认清身份——病毒 vs 细菌与真菌",
       "instruction": "流感病毒、肝炎病毒、人类免疫缺陷病毒和噬菌体都属于病毒；麦角菌是真菌，肉毒梭菌和腐败菌是细菌。把它们分到对应的篮子里吧！",
-      "audio": "audio/lab-mic-02-st1.mp3",
+      "audio": "audio/lab-mic-02-st1.m4a",
       "buckets": [
         {
           "id": "virus",
@@ -73,7 +73,7 @@
       "type": "classify",
       "title": "第二关：选对武器——灭菌消毒 vs 抑制防腐",
       "instruction": "高压蒸汽灭菌和巴氏消毒直接杀灭微生物；冰箱冷藏和把鱼肉晒干盐腌则是抑制微生物繁殖的防腐法。来分一分吧！",
-      "audio": "audio/lab-mic-02-st2.mp3",
+      "audio": "audio/lab-mic-02-st2.m4a",
       "buckets": [
         {
           "id": "kill",
@@ -115,5 +115,5 @@
     }
   ],
   "victoryText": "太棒了！你已经分清了常见有害微生物的身份，也掌握了灭菌、消毒和防腐的科学方法，获得微生物防护小卫士徽章！",
-  "victoryAudio": "audio/lab-mic-02-victory.mp3"
+  "victoryAudio": "audio/lab-mic-02-victory.m4a"
 }

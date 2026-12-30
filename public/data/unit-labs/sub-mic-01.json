@@ -10,7 +10,7 @@
       "id": "st1",
       "type": "classify",
       "prompt": "第一关：分清“有细胞结构的微生物”和“没有细胞、必须住进活细胞的病毒”！",
-      "audio": "audio/lab-mic-01-st1.mp3",
+      "audio": "audio/lab-mic-01-st1.m4a",
       "buckets": [
         {
           "id": "cell",
@@ -56,15 +56,15 @@
         }
       ],
       "feedbackOk": "分得真准！细菌、放线菌和真菌都有细胞结构；病毒和噬菌体没有细胞，必须寄生在活细胞里！",
-      "audioOk": "audio/lab-mic-01-st1-ok.mp3",
+      "audioOk": "audio/lab-mic-01-st1-ok.m4a",
       "feedbackWrong": "再想想：病毒和专门寄生细菌的噬菌体都没有细胞壁和细胞结构哦！",
-      "audioWrong": "audio/lab-mic-01-st1-wrong.mp3"
+      "audioWrong": "audio/lab-mic-01-st1-wrong.m4a"
     },
     {
       "id": "st2",
       "type": "classify",
       "prompt": "第二关：认清敌友！哪些是帮人类大忙的好帮手，哪些需要我们防备小心？",
-      "audio": "audio/lab-mic-01-st2.mp3",
+      "audio": "audio/lab-mic-01-st2.m4a",
       "buckets": [
         {
           "id": "helper",
@@ -104,9 +104,9 @@
         }
       ],
       "feedbackOk": "太棒了！放线菌帮我们生产一半以上的抗生素，酵母菌帮我们发面酿酒；发霉产毒的黄曲霉菌和致病病毒就要提高警惕！",
-      "audioOk": "audio/lab-mic-01-st2-ok.mp3",
+      "audioOk": "audio/lab-mic-01-st2-ok.m4a",
       "feedbackWrong": "再检查一下：放线菌和酵母菌是人类的好帮手，黄曲霉菌和病毒则需要小心防备哦！",
-      "audioWrong": "audio/lab-mic-01-st2-wrong.mp3"
+      "audioWrong": "audio/lab-mic-01-st2-wrong.m4a"
     }
   ]
 }

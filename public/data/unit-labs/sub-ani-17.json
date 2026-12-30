@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第 1 关：温和吃草吃菜，还是凶猛吃肉？",
       "instruction": "把下面 4 位生肖动物送进「温和吃草吃菜族」和「猛兽与食肉猎手」两个档案盒。",
-      "audio": "audio/lab-ani-17-st1.mp3",
+      "audio": "audio/lab-ani-17-st1.m4a",
       "buckets": [
         {
           "id": "herb",
@@ -54,16 +54,16 @@
         }
       ],
       "successText": "分对了！牛和兔是温和的食草动物；虎和蛇则是地道的食肉猎手。",
-      "successAudio": "audio/lab-ani-17-st1-ok.mp3",
+      "successAudio": "audio/lab-ani-17-st1-ok.m4a",
       "wrongHint": "牛和兔都以青草植物为食；虎和蛇都是捕食其他动物的食肉动物。",
-      "wrongAudio": "audio/lab-ani-17-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-ani-17-st1-wrong.m4a"
     },
     {
       "id": "st-domestic-or-wild",
       "type": "classify",
       "title": "第 2 关：人类驯养的家畜家禽，还是野生与神话代表？",
       "instruction": "把下面 4 位生肖动物送进「人类驯养的好伙伴」和「野生动物与神话象征」两个档案盒。",
-      "audio": "audio/lab-ani-17-st2.mp3",
+      "audio": "audio/lab-ani-17-st2.m4a",
       "buckets": [
         {
           "id": "domestic",
@@ -107,9 +107,9 @@
         }
       ],
       "successText": "太厉害了！狗和鸡是人类驯养的忠实伙伴与家禽；猴生活在山林，龙则是独一无二的中华神话图腾。",
-      "successAudio": "audio/lab-ani-17-st2-ok.mp3",
+      "successAudio": "audio/lab-ani-17-st2-ok.m4a",
       "wrongHint": "狗和鸡是人类长期驯养的家畜家禽；猴是野生灵长类，龙是古代神话传说中的象征。",
-      "wrongAudio": "audio/lab-ani-17-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-ani-17-st2-wrong.m4a"
     }
   ]
 }

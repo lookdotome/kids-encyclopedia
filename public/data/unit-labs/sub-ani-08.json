@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第 1 关：歌舞羽屏派，还是送礼气味派？",
       "instruction": "把下面 4 位动物选手送进「歌舞与羽屏展示」和「送礼与气味传情」两个档案盒。",
-      "audio": "audio/lab-ani-08-st1.mp3",
+      "audio": "audio/lab-ani-08-st1.m4a",
       "buckets": [
         {
           "id": "display",
@@ -59,7 +59,7 @@
       "type": "classify",
       "title": "第 2 关：陆地冰滩派，还是深海溪流派？",
       "instruction": "分辨下面 4 位求偶高手的活跃天地，送进对应档案盒！",
-      "audio": "audio/lab-ani-08-st2.mp3",
+      "audio": "audio/lab-ani-08-st2.m4a",
       "buckets": [
         {
           "id": "land",

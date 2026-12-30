@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第一关：上呼吸道 vs 下呼吸道与换气站",
       "instruction": "鼻、咽、喉属于上呼吸道；气管、支气管和肺泡属于下呼吸道与气体交换站。把它们分到对应的篮子里吧！",
-      "audio": "audio/lab-bs-04-st1.mp3",
+      "audio": "audio/lab-bs-04-st1.m4a",
       "buckets": [
         {
           "id": "upper",
@@ -61,7 +61,7 @@
       "type": "classify",
       "title": "第二关：空气预处理与发声 vs 气体交换与通气动力",
       "instruction": "鼻腔预处理空气、喉部声带振动发声；肺泡负责氧气与二氧化碳交换，膈肌收缩舒张带动胸廓吸气呼气。来分一分吧！",
-      "audio": "audio/lab-bs-04-st2.mp3",
+      "audio": "audio/lab-bs-04-st2.m4a",
       "buckets": [
         {
           "id": "prep_voice",
@@ -103,5 +103,5 @@
     }
   ],
   "victoryText": "太棒了！你已经摸清了从鼻腔到肺泡的整条呼吸路线和换气原理，获得呼吸健康小卫士徽章！",
-  "victoryAudio": "audio/lab-bs-04-victory.mp3"
+  "victoryAudio": "audio/lab-bs-04-victory.m4a"
 }

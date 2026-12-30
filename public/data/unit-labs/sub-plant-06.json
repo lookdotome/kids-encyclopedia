@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第一关：热带亚热带果园 vs 温带经典果园",
       "instruction": "把喜暖怕冷的热带亚热带水果，和我国北方及温带广泛栽培的经典名果分别送进对应的果篮吧！",
-      "audio": "audio/lab-plant-06-st1.mp3",
+      "audio": "audio/lab-plant-06-st1.m4a",
       "buckets": [
         {
           "id": "tropical",
@@ -79,7 +79,7 @@
       "type": "classify",
       "title": "第二关：高大果树 vs 攀援藤蔓与草本大果",
       "instruction": "猜猜这些水果长在什么样的植株上？把长在高大乔木/灌木树上的，和长在爬架藤蔓或草本假干上的分开归队！",
-      "audio": "audio/lab-plant-06-st2.mp3",
+      "audio": "audio/lab-plant-06-st2.m4a",
       "buckets": [
         {
           "id": "tree",

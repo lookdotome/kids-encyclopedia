@@ -10,7 +10,7 @@
       "type": "sequence",
       "title": "第 1 关：把宇宙家园从小到大排排队",
       "instruction": "从我们脚下的地球出发，按范围从小到大依次点亮这 5 个宇宙层次！",
-      "audio": "audio/lab-uni-01-st1.mp3",
+      "audio": "audio/lab-uni-01-st1.m4a",
       "steps": [
         {
           "id": "u1",
@@ -39,16 +39,16 @@
         }
       ],
       "successText": "太棒了！地球、太阳系、银河系、星系团、总星系，你把宇宙的宏伟阶梯记牢啦！",
-      "successAudio": "audio/lab-uni-01-st1-ok.mp3",
+      "successAudio": "audio/lab-uni-01-st1-ok.m4a",
       "wrongHint": "按从小到大的顺序来点：地球 → 太阳系 → 银河系 → 星系团 → 总星系。",
-      "wrongAudio": "audio/lab-uni-01-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-uni-01-st1-wrong.m4a"
     },
     {
       "id": "st-galaxy",
       "type": "classify",
       "title": "第 2 关：星系与星云连连分",
       "instruction": "把下面 6 位太空成员分进「星系家族」或「星团与星云」两个篮子里！",
-      "audio": "audio/lab-uni-01-st2.mp3",
+      "audio": "audio/lab-uni-01-st2.m4a",
       "buckets": [
         {
           "id": "galaxy",
@@ -106,11 +106,11 @@
         }
       ],
       "successText": "全部分对啦！你已经能一眼分清宇宙巨岛般的星系和璀璨的星团星云了！",
-      "successAudio": "audio/lab-uni-01-st2-ok.mp3",
+      "successAudio": "audio/lab-uni-01-st2-ok.m4a",
       "wrongHint": "想一想：它是拥有上千亿颗星的独立星系，还是银河系内部的星团或气体星云呢？",
-      "wrongAudio": "audio/lab-uni-01-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-uni-01-st2-wrong.m4a"
     }
   ],
   "victoryText": "恭喜通关！你成功解锁深空星系领航员徽章，正式启航第二篇《宇宙繁星》！",
-  "victoryAudio": "audio/lab-uni-01-victory.mp3"
+  "victoryAudio": "audio/lab-uni-01-victory.m4a"
 }

@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第 1 关：找准公害事件的真正元凶",
       "instruction": "先点选一场历史公害事件，再点下方对应的污染元凶篮子，看看你记住了多少！",
-      "audio": "audio/lab-env-04-st1.mp3",
+      "audio": "audio/lab-env-04-st1.m4a",
       "buckets": [
         {
           "id": "air-gas",
@@ -80,16 +80,16 @@
         }
       ],
       "successText": "全部找准了！记住每起公害的真正元凶，才能防止历史悲剧重演。",
-      "successAudio": "audio/lab-env-04-st1-ok.mp3",
+      "successAudio": "audio/lab-env-04-st1-ok.m4a",
       "wrongHint": "再想一想：这起事件是大气毒雾、重金属污染水土食物，还是化工有机物与核辐射？",
-      "wrongAudio": "audio/lab-env-04-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-env-04-st1-wrong.m4a"
     },
     {
       "id": "st-timeline",
       "type": "sequence",
       "title": "第 2 关：按年份排好历史警示时间线",
       "instruction": "按发生时间从早到晚，依次点选下面 5 起震惊世界的重大公害事件！",
-      "audio": "audio/lab-env-04-st2.mp3",
+      "audio": "audio/lab-env-04-st2.m4a",
       "steps": [
         {
           "id": "t1952",
@@ -118,11 +118,11 @@
         }
       ],
       "successText": "时间线完全正确！正是这一串沉痛的历史警钟，推动全人类走上了严格立法保护环境的道路。",
-      "successAudio": "audio/lab-env-04-st2-ok.mp3",
+      "successAudio": "audio/lab-env-04-st2-ok.m4a",
       "wrongHint": "按年份从小到大排哦：1952 → 1953 → 1968 → 1984 → 1986。",
-      "wrongAudio": "audio/lab-env-04-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-env-04-st2-wrong.m4a"
     }
   ],
   "victoryText": "太棒了！你已经牢记了震惊世界的公害事件教训，获得环保历史小侦探徽章！",
-  "victoryAudio": "audio/lab-env-04-victory.mp3"
+  "victoryAudio": "audio/lab-env-04-victory.m4a"
 }

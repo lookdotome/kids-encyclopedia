@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第一关：食品与新能源 vs 环保与采矿",
       "instruction": "单细胞蛋白、绿色汽油乙醇和微生物电池负责提供食品和新能源；假单孢杆菌和海洋微生物负责净化含汞污水和海水采矿。把它们分到对应的岗位吧！",
-      "audio": "audio/lab-mic-04-st1.mp3",
+      "audio": "audio/lab-mic-04-st1.m4a",
       "buckets": [
         {
           "id": "food_energy",
@@ -61,7 +61,7 @@
       "type": "classify",
       "title": "第二关：医药基因工程 vs 日化与农业植保",
       "instruction": "干扰素和基因工程大肠杆菌负责医疗制药与创造新性状；蛋白酶用于加酶洗衣粉和制革脱毛，白僵菌是守护农田的微生物农药。来分一分吧！",
-      "audio": "audio/lab-mic-04-st2.mp3",
+      "audio": "audio/lab-mic-04-st2.m4a",
       "buckets": [
         {
           "id": "med_gene",
@@ -103,5 +103,5 @@
     }
   ],
   "victoryText": "太棒了！你已经认识了微生物在食品、新能源、环保采矿、基因医药和绿色农业中的神奇本领，获得未来生物科技小达人徽章！",
-  "victoryAudio": "audio/lab-mic-04-victory.mp3"
+  "victoryAudio": "audio/lab-mic-04-victory.m4a"
 }

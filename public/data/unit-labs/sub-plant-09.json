@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第 1 关：冬天和早春开，还是秋天开？",
       "instruction": "把下面 4 种名花送进「冬天和早春开放」和「秋天开放」两个档案盒。",
-      "audio": "audio/lab-pl-09-st1.mp3",
+      "audio": "audio/lab-pl-09-st1.m4a",
       "buckets": [
         {
           "id": "winter",
@@ -54,16 +54,16 @@
         }
       ],
       "successText": "分对了！梅花和水仙在寒冷时节开放；菊花和桂花是秋天的名花。",
-      "successAudio": "audio/lab-pl-09-st1-ok.mp3",
+      "successAudio": "audio/lab-pl-09-st1-ok.m4a",
       "wrongHint": "梅花先叶开放、水仙在寒冬清水里开花；菊花和桂花都在秋天最有名。",
-      "wrongAudio": "audio/lab-pl-09-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-pl-09-st1-wrong.m4a"
     },
     {
       "id": "st-place",
       "type": "classify",
       "title": "第 2 关：长在水里，还是长在陆地枝头？",
       "instruction": "把下面 4 种名花送进「水中开放」和「陆地枝头开放」两个档案盒。",
-      "audio": "audio/lab-pl-09-st2.mp3",
+      "audio": "audio/lab-pl-09-st2.m4a",
       "buckets": [
         {
           "id": "water",
@@ -107,9 +107,9 @@
         }
       ],
       "successText": "太棒了！荷花挺出水面开放；牡丹、月季和山茶都开在陆地的枝头。",
-      "successAudio": "audio/lab-pl-09-st2-ok.mp3",
+      "successAudio": "audio/lab-pl-09-st2-ok.m4a",
       "wrongHint": "荷花长在湖塘里；牡丹、月季和山茶都是陆地上的木本花卉。",
-      "wrongAudio": "audio/lab-pl-09-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-pl-09-st2-wrong.m4a"
     }
   ]
 }

@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第 1 关：水中洄游健将，还是空中与雪原远征队？",
       "instruction": "把下面 4 位迁徙选手送进「水中洄游健将」和「空中与雪原远征队」两个档案盒。",
-      "audio": "audio/lab-ani-10-st1.mp3",
+      "audio": "audio/lab-ani-10-st1.m4a",
       "buckets": [
         {
           "id": "water",
@@ -59,7 +59,7 @@
       "type": "classify",
       "title": "第 2 关：人字雁阵大鸟，还是灵巧报春与逆流勇士？",
       "instruction": "把下面 4 位远行大师按迁徙本领送进对应档案盒！",
-      "audio": "audio/lab-ani-10-st2.mp3",
+      "audio": "audio/lab-ani-10-st2.m4a",
       "buckets": [
         {
           "id": "vformation",

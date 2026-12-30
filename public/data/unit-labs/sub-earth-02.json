@@ -10,7 +10,7 @@
       "type": "sequence",
       "title": "第 1 关：穿越 46 亿年地质年代阶梯",
       "instruction": "按从最古老到最近的地质时间顺序，依次点亮地球生命演化的 4 个大时代吧！",
-      "audio": "audio/lab-earth-02-st1.mp3",
+      "audio": "audio/lab-earth-02-st1.m4a",
       "steps": [
         {
           "id": "e1",
@@ -34,16 +34,16 @@
         }
       ],
       "successText": "太厉害了！太古代 → 古生代 → 中生代 → 新生代，你已经把 46 亿年地球史串成一条清晰时间线啦！",
-      "successAudio": "audio/lab-earth-02-st1-ok.mp3",
+      "successAudio": "audio/lab-earth-02-st1-ok.m4a",
       "wrongHint": "按生命从简单到高级排哦：太古代原始细菌 → 古生代三叶虫鱼类 → 中生代恐龙 → 新生代哺乳动物与人类！",
-      "wrongAudio": "audio/lab-earth-02-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-earth-02-st1-wrong.m4a"
     },
     {
       "id": "st-plate-actions",
       "type": "classify",
       "title": "第 2 关：板块“张裂分离” vs “碰撞俯冲”",
       "instruction": "把下面 6 个震撼的地球奇观，分进「板块分离/海底扩张」和「板块碰撞/挤压冰雕」两个动力车间！",
-      "audio": "audio/lab-earth-02-st2.mp3",
+      "audio": "audio/lab-earth-02-st2.m4a",
       "buckets": [
         {
           "id": "spread",
@@ -101,9 +101,9 @@
         }
       ],
       "successText": "全对通关！你已经掌握了地球大陆漂移、海底扩张和板块运动的全部动力密码！",
-      "successAudio": "audio/lab-earth-02-st2-ok.mp3",
+      "successAudio": "audio/lab-earth-02-st2-ok.m4a",
       "wrongHint": "想想看：洋中脊、大西洋、东非大裂谷是板块拉开；喜马拉雅山、深海沟、燕山造山是板块相撞挤压！",
-      "wrongAudio": "audio/lab-earth-02-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-earth-02-st2-wrong.m4a"
     }
   ]
 }

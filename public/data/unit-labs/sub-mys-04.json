@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第一关：超级导航员 vs 生存变形计",
       "instruction": "把下面这些奇妙动物送进对应的观察室：哪些擅长跨越千里的超级导航？哪些拥有冬眠、休眠或变性等神奇生存绝技？",
-      "audio": "audio/lab-mys-04-st1.mp3",
+      "audio": "audio/lab-mys-04-st1.m4a",
       "buckets": [
         {
           "id": "navigators",
@@ -73,7 +73,7 @@
       "type": "classify",
       "title": "第二关：科学“破案官”辨真假",
       "instruction": "现代生物学揭开了许多旧传闻！判断下面哪些是真实存在的科学现象，哪些是被现代科学澄清的误解或传说？",
-      "audio": "audio/lab-mys-04-st2.mp3",
+      "audio": "audio/lab-mys-04-st2.m4a",
       "buckets": [
         {
           "id": "science-fact",
@@ -127,5 +127,5 @@
     }
   ],
   "victoryText": "太厉害了！你既掌握了动物们的神奇生存本领，又用现代科学识破了旧传闻，荣获「动物之谜小专家」徽章！",
-  "victoryAudio": "audio/lab-mys-04-victory.mp3"
+  "victoryAudio": "audio/lab-mys-04-victory.m4a"
 }

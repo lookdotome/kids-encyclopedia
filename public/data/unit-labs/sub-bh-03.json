@@ -10,7 +10,7 @@
       "id": "st1",
       "type": "classify",
       "prompt": "第一关：把下面 4 张卡片分成“青春期科学保健好做法”和“影响发育的误区”！",
-      "audio": "audio/lab-bh-03-st1.mp3",
+      "audio": "audio/lab-bh-03-st1.m4a",
       "buckets": [
         {
           "id": "good",
@@ -50,15 +50,15 @@
         }
       ],
       "feedbackOk": "全对啦！均衡饮食、规律作息、热爱运动和学习是青春期最棒的护身符，盲目节食、束胸和拔胡须都会伤害发育哦！",
-      "audioOk": "audio/lab-bh-03-st1-ok.mp3",
+      "audioOk": "audio/lab-bh-03-st1-ok.m4a",
       "feedbackWrong": "再仔细看看哦：过分节食、束胸束腰和手拔胡须都会损害健康，其余三项都是科学的青春期好习惯！",
-      "audioWrong": "audio/lab-bh-03-st1-wrong.mp3"
+      "audioWrong": "audio/lab-bh-03-st1-wrong.m4a"
     },
     {
       "id": "st2",
       "type": "classify",
       "prompt": "第二关：对应一下！下面 4 项分别属于“青春期自然发育变化”还是“日常自我管理行动”？",
-      "audio": "audio/lab-bh-03-st2.mp3",
+      "audio": "audio/lab-bh-03-st2.m4a",
       "buckets": [
         {
           "id": "body",
@@ -98,9 +98,9 @@
         }
       ],
       "feedbackOk": "答得太棒了！身高猛蹿和第二性征是身体自然成长的美好信号，配合营养、作息和兴趣管理，就能阳光度过青春期！",
-      "audioOk": "audio/lab-bh-03-st2-ok.mp3",
+      "audioOk": "audio/lab-bh-03-st2-ok.m4a",
       "feedbackWrong": "提示一下：身高猛蹿与第二性征属于身体的自然发育变化，吃好、睡好、培养兴趣都是我们可以主动做到的好行动！",
-      "audioWrong": "audio/lab-bh-03-st2-wrong.mp3"
+      "audioWrong": "audio/lab-bh-03-st2-wrong.m4a"
     }
   ]
 }

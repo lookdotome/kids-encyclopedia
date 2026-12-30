@@ -10,7 +10,7 @@
       "type": "sequence",
       "title": "第 1 关：一天历经四季！按海拔从高到低排好“阿坝下山之旅”",
       "instruction": "把 6 月份从四川阿坝下山到川西平原的 4 个海拔站点按**从高到低（从冬到夏）**依次点亮，感受神奇的山地小气候吧！",
-      "audio": "audio/lab-earth-09-st1.mp3",
+      "audio": "audio/lab-earth-09-st1.m4a",
       "steps": [
         {
           "id": "mt1",
@@ -34,16 +34,16 @@
         }
       ],
       "successText": "全对啦！海拔每降一截温度就升高一截，从 3600 米雪沟走到 780 米平原，真是一天走过春夏秋冬！",
-      "successAudio": "audio/lab-earth-09-st1-ok.mp3",
+      "successAudio": "audio/lab-earth-09-st1-ok.m4a",
       "wrongHint": "按海拔从高到低排：3600 米积雪 → 2700 米小麦返青 → 1500 米小麦将熟 → 780 米平原收割完毕！",
-      "wrongAudio": "audio/lab-earth-09-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-earth-09-st1-wrong.m4a"
     },
     {
       "id": "st-climate-traits",
       "type": "classify",
       "title": "第 2 关：温暖多雨调节型 vs 干旱/严寒极端型大分类",
       "instruction": "把下面 6 张全球气候与洋流卡片，准确分进「温暖多雨/海洋调节型」和「干旱/严寒极端型」两个气候档案盒吧！",
-      "audio": "audio/lab-earth-09-st2.mp3",
+      "audio": "audio/lab-earth-09-st2.m4a",
       "buckets": [
         {
           "id": "wet",
@@ -101,9 +101,9 @@
         }
       ],
       "successText": "太棒了！你已经一眼认出地球从赤道到极地、从海洋到沙漠的形形色色气候奥秘啦！",
-      "successAudio": "audio/lab-earth-09-st2-ok.mp3",
+      "successAudio": "audio/lab-earth-09-st2-ok.m4a",
       "wrongHint": "分一分：赤道雨林、东亚季风、海洋/暖流属于温暖多雨调节型；极地冰盖、沙漠、半干旱草原属于干旱/严寒型！",
-      "wrongAudio": "audio/lab-earth-09-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-earth-09-st2-wrong.m4a"
     }
   ]
 }

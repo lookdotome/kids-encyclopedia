@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第 1 关：营养器官，还是繁殖器官？",
       "instruction": "把下面 4 种植物器官送进「营养器官（吸水造粮）」和「繁殖器官（开花育苗）」两个档案盒。",
-      "audio": "audio/lab-pl-01-st1.mp3",
+      "audio": "audio/lab-pl-01-st1.m4a",
       "buckets": [
         {
           "id": "veg",
@@ -54,16 +54,16 @@
         }
       ],
       "successText": "全分对了！根、茎、叶负责吃喝生长是营养器官；花、果实、种子负责传宗接代是繁殖器官。",
-      "successAudio": "audio/lab-pl-01-st1-ok.mp3",
+      "successAudio": "audio/lab-pl-01-st1-ok.m4a",
       "wrongHint": "想想哪两个器官负责吸水、造营养，哪两个器官负责开花传粉、孕育新生命。",
-      "wrongAudio": "audio/lab-pl-01-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-pl-01-st1-wrong.m4a"
     },
     {
       "id": "st-stem-or-fruit",
       "type": "classify",
       "title": "第 2 关：火眼金睛——地下变态茎，还是真正的果实？",
       "instruction": "把下面 4 种常见植物部位送进「伪装大师：变态茎」和「植物的奉献：果实」两个档案盒。",
-      "audio": "audio/lab-pl-01-st2.mp3",
+      "audio": "audio/lab-pl-01-st2.m4a",
       "buckets": [
         {
           "id": "stem",
@@ -107,9 +107,9 @@
         }
       ],
       "successText": "火眼金睛！莲藕和洋葱都是变态茎；桃子和草莓才是开花结出的果实。",
-      "successAudio": "audio/lab-pl-01-st2-ok.mp3",
+      "successAudio": "audio/lab-pl-01-st2-ok.m4a",
       "wrongHint": "莲藕和洋葱都是长在地下的变态茎；桃子和草莓则是开花发育成的果实。",
-      "wrongAudio": "audio/lab-pl-01-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-pl-01-st2-wrong.m4a"
     }
   ]
 }

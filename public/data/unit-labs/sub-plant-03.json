@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第 1 关：香浓食用油料，还是禁止食用的工业油料？",
       "instruction": "把下面 4 种油料植物送进「美味食用油料」和「工业专用油料（不可食用）」两个档案盒。",
-      "audio": "audio/lab-pl-03-st1.mp3",
+      "audio": "audio/lab-pl-03-st1.m4a",
       "buckets": [
         {
           "id": "edible",
@@ -54,16 +54,16 @@
         }
       ],
       "successText": "分清啦！油菜和芝麻是美味食用油料；乌桕和油桐有毒不能吃，是宝贵的工业油料。",
-      "successAudio": "audio/lab-pl-03-st1-ok.mp3",
+      "successAudio": "audio/lab-pl-03-st1-ok.m4a",
       "wrongHint": "油菜和芝麻榨的油可以吃；乌桕和油桐的油都有毒，只能用来做工业涂装和日化用品。",
-      "wrongAudio": "audio/lab-pl-03-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-pl-03-st1-wrong.m4a"
     },
     {
       "id": "st-herb-or-tree",
       "type": "classify",
       "title": "第 2 关：田间草本油料，还是长寿木本油料树？",
       "instruction": "把下面 4 种植物送进「田间草本油料」和「长寿木本油料树」两个档案盒。",
-      "audio": "audio/lab-pl-03-st2.mp3",
+      "audio": "audio/lab-pl-03-st2.m4a",
       "buckets": [
         {
           "id": "herb",
@@ -107,9 +107,9 @@
         }
       ],
       "successText": "满分通关！大豆和花生是田间一年生草本；油棕和油茶都是长年结果的长寿木本油树。",
-      "successAudio": "audio/lab-pl-03-st2-ok.mp3",
+      "successAudio": "audio/lab-pl-03-st2-ok.m4a",
       "wrongHint": "大豆和花生都是农田里的草本作物；油棕和油茶都是能长多年的木本油树。",
-      "wrongAudio": "audio/lab-pl-03-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-pl-03-st2-wrong.m4a"
     }
   ]
 }

@@ -10,7 +10,7 @@
       "type": "sequence",
       "title": "第 1 关：高原比高度！（从平均高度最高到较低）",
       "instruction": "按照原书《世界十大高原》，把下面 4 座高原按**平均高度从高到低**依次点亮吧！",
-      "audio": "audio/lab-geo-06-st1.mp3",
+      "audio": "audio/lab-geo-06-st1.m4a",
       "steps": [
         {
           "id": "p1",
@@ -34,16 +34,16 @@
         }
       ],
       "successText": "排对了！青藏高原 4500 米，帕米尔高原 4000 米，南极冰雪高原 2500 米，云贵高原 2000 米。",
-      "successAudio": "audio/lab-geo-06-st1-ok.mp3",
+      "successAudio": "audio/lab-geo-06-st1-ok.m4a",
       "wrongHint": "按原书附表：青藏高原 4500 米，帕米尔高原 4000 米，南极冰雪高原 2500 米，云贵高原 2000 米。",
-      "wrongAudio": "audio/lab-geo-06-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-geo-06-st1-wrong.m4a"
     },
     {
       "id": "st-plain-plateau-desert",
       "type": "classify",
       "title": "第 2 关：高原和平原，还是沙漠？",
       "instruction": "把下面 6 片原野送进「高高的高原」和「低平的平原或沙漠」两个档案盒。沙漠和平原都比高原低平，放进第二盒。",
-      "audio": "audio/lab-geo-06-st2.mp3",
+      "audio": "audio/lab-geo-06-st2.m4a",
       "buckets": [
         {
           "id": "plateau",
@@ -101,9 +101,9 @@
         }
       ],
       "successText": "分对了！巴西高原、黄土高原和内蒙古高原是高原；亚马孙平原、长江中下游平原和撒哈拉沙漠放进低平的那一盒。",
-      "successAudio": "audio/lab-geo-06-st2-ok.mp3",
+      "successAudio": "audio/lab-geo-06-st2-ok.m4a",
       "wrongHint": "高原是巴西高原、黄土高原和内蒙古高原；亚马孙平原、长江中下游平原和撒哈拉沙漠不是高原。",
-      "wrongAudio": "audio/lab-geo-06-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-geo-06-st2-wrong.m4a"
     }
   ]
 }

@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第一关：蛋白质与能量主力 vs 维生素与纤维素主力",
       "instruction": "鱼蛋牛奶和主食主要提供蛋白质和能量；新鲜蔬果主要提供丰富维生素和膳食纤维。快来分一分吧！",
-      "audio": "audio/lab-bh-02-st1.mp3",
+      "audio": "audio/lab-bh-02-st1.m4a",
       "buckets": [
         {
           "id": "protein_energy",
@@ -55,7 +55,7 @@
       "type": "classify",
       "title": "第二关：健康好习惯 vs 饮食安全隐患",
       "instruction": "细嚼慢咽、定时定量是好习惯；吃发芽土豆、毒蘑菇或变质剩菜会引起食物中毒。把它们分开吧！",
-      "audio": "audio/lab-bh-02-st2.mp3",
+      "audio": "audio/lab-bh-02-st2.m4a",
       "buckets": [
         {
           "id": "good_habit",
@@ -91,5 +91,5 @@
     }
   ],
   "victoryText": "太棒了！你已经掌握了七大营养要素、良好饮食习惯和防食物中毒的本领，获得小小营养师徽章！",
-  "victoryAudio": "audio/lab-bh-02-victory.mp3"
+  "victoryAudio": "audio/lab-bh-02-victory.m4a"
 }

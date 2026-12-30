@@ -10,7 +10,7 @@
       "type": "sequence",
       "title": "第 1 关：世界四大洋比大小！按面积从大到小依次点亮",
       "instruction": "把地球上经典的四大洋，按**面积从最大到最小**的顺序排成一条蓝色队列吧！",
-      "audio": "audio/lab-earth-14-st1.mp3",
+      "audio": "audio/lab-earth-14-st1.m4a",
       "steps": [
         {
           "id": "oc1",
@@ -34,16 +34,16 @@
         }
       ],
       "successText": "太棒了！太大印北——太平洋 → 大西洋 → 印度洋 → 北冰洋，四大洋排名一字不差！（现代还新增了南冰洋合称五大洋哦！）",
-      "successAudio": "audio/lab-earth-14-st1-ok.mp3",
+      "successAudio": "audio/lab-earth-14-st1-ok.m4a",
       "wrongHint": "按面积从大到小记口诀“太大印北”：太平洋（1.8 亿）→ 大西洋（9337 万）→ 印度洋（7410 万）→ 北冰洋（1310 万）！",
-      "wrongAudio": "audio/lab-earth-14-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-earth-14-st1-wrong.m4a"
     },
     {
       "id": "st-east-vs-west-continents",
       "type": "classify",
       "title": "第 2 关：七大洲地理奇观大分类！谁住在“东半球为主”、谁住在“西半球或南极”？",
       "instruction": "把下面 6 个大洲的王牌名片，准确放进「东半球主力大洲（亚/非/欧/大洋）」和「西半球与南极大陆（北美/南美/南极）」两个地球档案盒！",
-      "audio": "audio/lab-earth-14-st2.mp3",
+      "audio": "audio/lab-earth-14-st2.m4a",
       "buckets": [
         {
           "id": "east",
@@ -101,9 +101,9 @@
         }
       ],
       "successText": "完美通关！恭喜你学完了整部第三篇《地球纵横》，荣获“环球大洲大洋总司令”勋章！",
-      "successAudio": "audio/lab-earth-14-st2-ok.mp3",
+      "successAudio": "audio/lab-earth-14-st2-ok.m4a",
       "wrongHint": "记住：亚洲、非洲、大洋洲主要在东半球；北美洲、南美洲在西半球，南极洲在地球最南端！",
-      "wrongAudio": "audio/lab-earth-14-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-earth-14-st2-wrong.m4a"
     }
   ]
 }

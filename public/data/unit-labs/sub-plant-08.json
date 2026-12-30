@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第一关：种子上的绒毛 vs 茎皮里的纤维",
       "instruction": "棉花的纤维长在种子外面，大麻和苎麻的纤维长在茎的韧皮里。把它们分别送进对应的篮子吧！",
-      "audio": "audio/lab-plant-08-st1.mp3",
+      "audio": "audio/lab-plant-08-st1.m4a",
       "buckets": [
         {
           "id": "seed",
@@ -79,7 +79,7 @@
       "type": "classify",
       "title": "第二关：直接取纤维的植物 vs 喂蚕吐丝的树",
       "instruction": "棉花、大麻和苎麻可以直接取出纤维来纺线；桑树和柞树是给蚕吃叶子的，丝是蚕吐出来的。把它们分开吧！",
-      "audio": "audio/lab-plant-08-st2.mp3",
+      "audio": "audio/lab-plant-08-st2.m4a",
       "buckets": [
         {
           "id": "fiber",

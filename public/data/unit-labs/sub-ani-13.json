@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第 1 关：会发光的“小灯笼”，还是会放电的“活电站”？",
       "instruction": "把下面 4 种奇特动物送进「夜间发光小灯笼」和「水下放电活电站」两个档案盒。",
-      "audio": "audio/lab-ani-13-st1.mp3",
+      "audio": "audio/lab-ani-13-st1.m4a",
       "buckets": [
         {
           "id": "light",
@@ -54,16 +54,16 @@
         }
       ],
       "successText": "分对了！萤火虫和光睑鲷是夜里的生物小灯笼；电鳐和电鳗则是水里自带电池的放电高手。",
-      "successAudio": "audio/lab-ani-13-st1-ok.mp3",
+      "successAudio": "audio/lab-ani-13-st1-ok.m4a",
       "wrongHint": "萤火虫和光睑鲷靠发光照明求偶；电鳐和电鳗靠发电器放电捕猎自卫。",
-      "wrongAudio": "audio/lab-ani-13-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-ani-13-st1-wrong.m4a"
     },
     {
       "id": "st-water-or-land",
       "type": "classify",
       "title": "第 2 关：江河深海居民，还是草丛森林夜行客？",
       "instruction": "把下面 4 种动物送进「江河深海居民」和「草丛与森林夜行客」两个档案盒。",
-      "audio": "audio/lab-ani-13-st2.mp3",
+      "audio": "audio/lab-ani-13-st2.m4a",
       "buckets": [
         {
           "id": "water",
@@ -107,9 +107,9 @@
         }
       ],
       "successText": "太棒了！灯笼鱼和电鳗生活在水下世界；萤火虫在夏夜草丛飞舞，大袋鼯在澳洲树冠间滑翔。",
-      "successAudio": "audio/lab-ani-13-st2-ok.mp3",
+      "successAudio": "audio/lab-ani-13-st2-ok.m4a",
       "wrongHint": "灯笼鱼在深海、电鳗在南美河流；萤火虫生活在草丛，大袋鼯生活在澳大利亚森林里。",
-      "wrongAudio": "audio/lab-ani-13-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-ani-13-st2-wrong.m4a"
     }
   ]
 }

@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第 1 关：四季夜空与南天亮星大分类",
       "instruction": "把下面 6 颗著名亮星分别放进「夏夜明星」「冬夜明星」和「偏居南天」三个星空篮子里！",
-      "audio": "audio/lab-uni-03-st1.mp3",
+      "audio": "audio/lab-uni-03-st1.m4a",
       "buckets": [
         {
           "id": "summer",
@@ -73,16 +73,16 @@
         }
       ],
       "successText": "太棒了！你已经把夏夜、冬夜和南天的超级亮星全都稳稳归位啦！",
-      "successAudio": "audio/lab-uni-03-st1-ok.mp3",
+      "successAudio": "audio/lab-uni-03-st1-ok.m4a",
       "wrongHint": "想想看：织女和心宿二在夏天，天狼和参宿四在冬天，老人星和十字架二偏居南天哦！",
-      "wrongAudio": "audio/lab-uni-03-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-uni-03-st1-wrong.m4a"
     },
     {
       "id": "st-top4",
       "type": "sequence",
       "title": "第 2 关：全天最亮恒星 Top 4 排排座",
       "instruction": "按肉眼看到的亮度（视星等），从第 1 亮到第 4 亮依次点亮这四颗超级明星！",
-      "audio": "audio/lab-uni-03-st2.mp3",
+      "audio": "audio/lab-uni-03-st2.m4a",
       "steps": [
         {
           "id": "r1",
@@ -106,9 +106,9 @@
         }
       ],
       "successText": "全对啦！天狼星、老人星、南门二、大角星就是全天 21 颗一等亮星的前四强！",
-      "successAudio": "audio/lab-uni-03-st2-ok.mp3",
+      "successAudio": "audio/lab-uni-03-st2-ok.m4a",
       "wrongHint": "记住全天亮星前四名口诀：一天狼、二老人、三南门二、四大角！",
-      "wrongAudio": "audio/lab-uni-03-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-uni-03-st2-wrong.m4a"
     }
   ]
 }

@@ -10,7 +10,7 @@
       "id": "st1",
       "type": "classify",
       "prompt": "第一关：分清“守在体表的第一道天然防线”和“藏在体内的免疫防御部队”！",
-      "audio": "audio/lab-bs-01-st1.mp3",
+      "audio": "audio/lab-bs-01-st1.m4a",
       "buckets": [
         {
           "id": "surface",
@@ -62,15 +62,15 @@
         }
       ],
       "feedbackOk": "分得太准啦！皮肤、毛发和皮脂是守在身体最外面的第一道防线；抗体、扁桃体和胸腺则是体内的免疫防御精锐！",
-      "audioOk": "audio/lab-bs-01-st1-ok.mp3",
+      "audioOk": "audio/lab-bs-01-st1-ok.m4a",
       "feedbackWrong": "再想想：皮肤、毛发和皮脂长在身体表面；抗体、扁桃体和胸腺都在体内守护健康哦！",
-      "audioWrong": "audio/lab-bs-01-st1-wrong.mp3"
+      "audioWrong": "audio/lab-bs-01-st1-wrong.m4a"
     },
     {
       "id": "st2",
       "type": "classify",
       "prompt": "第二关：对号入座！谁是“咽喉与体表的物理屏障”，谁负责“生产抗体或培育 T 细胞”？",
-      "audio": "audio/lab-bs-01-st2.mp3",
+      "audio": "audio/lab-bs-01-st2.m4a",
       "buckets": [
         {
           "id": "barrier",
@@ -116,9 +116,9 @@
         }
       ],
       "feedbackOk": "全对啦！外有皮肤、毛发和皮脂挡风遮雨，内有扁桃体、胸腺和抗体精准作战，人体防卫系统真是严密又默契！",
-      "audioOk": "audio/lab-bs-01-st2-ok.mp3",
+      "audioOk": "audio/lab-bs-01-st2-ok.m4a",
       "feedbackWrong": "再检查一下：皮肤和皮脂构成体表屏障，胸腺、抗体和扁桃体都是免疫作战主力哦！",
-      "audioWrong": "audio/lab-bs-01-st2-wrong.mp3"
+      "audioWrong": "audio/lab-bs-01-st2-wrong.m4a"
     }
   ]
 }

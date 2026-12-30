@@ -10,7 +10,7 @@
       "id": "st1",
       "type": "classify",
       "prompt": "第一关：把下面 6 张习惯卡片分到“爱护身体好习惯”和“伤身坏习惯”两个阵营吧！",
-      "audio": "audio/lab-bh-01-st1.mp3",
+      "audio": "audio/lab-bh-01-st1.m4a",
       "buckets": [
         {
           "id": "good",
@@ -62,15 +62,15 @@
         }
       ],
       "feedbackOk": "全对啦！坚持运动、按时接种、早晚护牙和充足睡眠是四大护体法宝，不良用眼和烟酒一定要坚决说不！",
-      "audioOk": "audio/lab-bh-01-st1-ok.mp3",
+      "audioOk": "audio/lab-bh-01-st1-ok.m4a",
       "feedbackWrong": "再仔细看看卡片上的做法：躺着看书和吸烟饮酒都会伤害身体，其余四项都是超棒的健康好习惯哦！",
-      "audioWrong": "audio/lab-bh-01-st1-wrong.mp3"
+      "audioWrong": "audio/lab-bh-01-st1-wrong.m4a"
     },
     {
       "id": "st2",
       "type": "classify",
       "prompt": "第二关：对号入座！下面 4 个好习惯主要在保护哪类身体功能？",
-      "audio": "audio/lab-bh-01-st2.mp3",
+      "audio": "audio/lab-bh-01-st2.m4a",
       "buckets": [
         {
           "id": "grow",
@@ -110,9 +110,9 @@
         }
       ],
       "feedbackOk": "太棒了！运动加充足睡眠让你长得更高更挺拔，接种疫苗和认真刷牙帮身体和牙齿挡住病菌侵袭！",
-      "audioOk": "audio/lab-bh-01-st2-ok.mp3",
+      "audioOk": "audio/lab-bh-01-st2-ok.m4a",
       "feedbackWrong": "提示一下：跳绳锻炼和熟睡分泌生长激素最能帮我们长高，接种疫苗和刷牙主要是防病护牙哦！",
-      "audioWrong": "audio/lab-bh-01-st2-wrong.mp3"
+      "audioWrong": "audio/lab-bh-01-st2-wrong.m4a"
     }
   ]
 }

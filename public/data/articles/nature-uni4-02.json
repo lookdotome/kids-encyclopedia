@@ -20,7 +20,7 @@
         "全天虽有 88 个星座，但在地球上某一个固定地点通常只能看到其中一部分。",
         "不论地球怎样自转，北极的观测者永远只能看到北极星所在的北半星空；南极的观测者正相反，只能看到南半星空；而赤道上的观测者在随地球自转的过程中，原则上可以看到所有方向的星星！"
       ],
-      "audio": "audio/nature-uni4-02-s1.mp3"
+      "audio": "audio/nature-uni4-02-s1.m4a"
     },
     {
       "id": "s2",
@@ -30,7 +30,7 @@
         "南极上空一部分恒星则始终在地平线之下、永不升起、永不可见，称为当地的“恒隐星”。",
         "夹在恒显区与恒隐区之间、每天在当地地平线东升西落的星星，就称为“出没星”。"
       ],
-      "audio": "audio/nature-uni4-02-s2.mp3"
+      "audio": "audio/nature-uni4-02-s2.m4a"
     }
   ],
   "scienceUpdates": [],
@@ -47,7 +47,7 @@
       ],
       "answerIndex": 0,
       "explanation": "永不没入地平线之下的恒星称为当地的“恒显星”。",
-      "audio": "audio/nature-uni4-02-q1.mp3"
+      "audio": "audio/nature-uni4-02-q1.m4a"
     }
   ],
   "relatedIds": [

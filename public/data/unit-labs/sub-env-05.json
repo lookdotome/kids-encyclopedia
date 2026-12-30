@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第 1 关：给自然资源分分类",
       "instruction": "把下面 6 种自然资源放进「生态与生物资源」或「不可再生矿产资源」两个篮子里吧！",
-      "audio": "audio/lab-env-05-st1.mp3",
+      "audio": "audio/lab-env-05-st1.m4a",
       "buckets": [
         {
           "id": "renew",
@@ -68,16 +68,16 @@
         }
       ],
       "successText": "全部分对啦！分清哪些资源可再生、哪些不可再生，才能合理开发保护地球。",
-      "successAudio": "audio/lab-env-05-st1-ok.mp3",
+      "successAudio": "audio/lab-env-05-st1-ok.m4a",
       "wrongHint": "想一想：它是阳光水流森林，还是地下挖出来的煤、石油和矿渣呢？",
-      "wrongAudio": "audio/lab-env-05-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-env-05-st1-wrong.m4a"
     },
     {
       "id": "st-mulberry",
       "type": "sequence",
       "title": "第 2 关：桑基鱼塘生态大循环",
       "instruction": "按珠江三角洲“桑基鱼塘”的能量循环顺序，依次点亮下面 4 个步骤！",
-      "audio": "audio/lab-env-05-st2.mp3",
+      "audio": "audio/lab-env-05-st2.m4a",
       "steps": [
         {
           "id": "m1",
@@ -101,16 +101,16 @@
         }
       ],
       "successText": "太棒了！“种桑养蚕、蚕砂喂鱼、鱼粪肥塘、塘泥肥桑”就是零浪费的中国传统生态农业奇迹！",
-      "successAudio": "audio/lab-env-05-st2-ok.mp3",
+      "successAudio": "audio/lab-env-05-st2-ok.m4a",
       "wrongHint": "顺着吃和滋养的链条来排：桑叶养蚕 → 蚕砂喂鱼 → 鱼粪肥塘 → 塘泥肥桑。",
-      "wrongAudio": "audio/lab-env-05-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-env-05-st2-wrong.m4a"
     },
     {
       "id": "st-foursteps",
       "type": "sequence",
       "title": "第 3 关：世界环保四部曲排排看",
       "instruction": "人类保护地球经历了哪四个由浅入深的阶段？按历史顺序依次点出来吧！",
-      "audio": "audio/lab-env-05-st3.mp3",
+      "audio": "audio/lab-env-05-st3.m4a",
       "steps": [
         {
           "id": "p1",
@@ -134,11 +134,11 @@
         }
       ],
       "successText": "顺序完全正确！人类环保正一步步从被动限制，走向预防与人与自然和谐共生的整体规划！",
-      "successAudio": "audio/lab-env-05-st3-ok.mp3",
+      "successAudio": "audio/lab-env-05-st3-ok.m4a",
       "wrongHint": "记住原书总结的四部曲口诀：限制 → 治理 → 预防 → 规划。",
-      "wrongAudio": "audio/lab-env-05-st3-wrong.mp3"
+      "wrongAudio": "audio/lab-env-05-st3-wrong.m4a"
     }
   ],
   "victoryText": "恭喜通关！你成功拿到了地球终极守护官徽章，正式学完第一篇《人类与环境》全部 57 篇百科知识！",
-  "victoryAudio": "audio/lab-env-05-victory.mp3"
+  "victoryAudio": "audio/lab-env-05-victory.m4a"
 }

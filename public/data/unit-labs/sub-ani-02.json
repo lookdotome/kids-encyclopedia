@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第 1 关：自我防御，还是互惠互助？",
       "instruction": "把下面 4 个动物故事送进「伪装与防御」和「互惠互助」两个档案盒。",
-      "audio": "audio/lab-ani-02-st1.mp3",
+      "audio": "audio/lab-ani-02-st1.m4a",
       "buckets": [
         {
           "id": "defense",
@@ -54,16 +54,16 @@
         }
       ],
       "successText": "分对了！竹节虫和刺猬靠拟态与利刺自我防御；海葵虾与红海葵、白蚁与超鞭毛虫是互惠互助的好搭档。",
-      "successAudio": "audio/lab-ani-02-st1-ok.mp3",
+      "successAudio": "audio/lab-ani-02-st1-ok.m4a",
       "wrongHint": "竹节虫和刺猬属于伪装与防御；海葵虾与红海葵、白蚁与超鞭毛虫属于互惠互助。",
-      "wrongAudio": "audio/lab-ani-02-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-ani-02-st1-wrong.m4a"
     },
     {
       "id": "st-comm-or-endure",
       "type": "classify",
       "title": "第 2 关：通讯与智慧，还是忍饥耐渴？",
       "instruction": "把下面 4 个动物绝活送进「通讯与智慧」和「忍饥耐渴」两个档案盒。",
-      "audio": "audio/lab-ani-02-st2.mp3",
+      "audio": "audio/lab-ani-02-st2.m4a",
       "buckets": [
         {
           "id": "comm",
@@ -107,9 +107,9 @@
         }
       ],
       "successText": "分对了！蜜蜂跳舞和黑猩猩叠木箱属于通讯与智慧；骆驼和大蟒蛇是忍饥耐渴的生存高手。",
-      "successAudio": "audio/lab-ani-02-st2-ok.mp3",
+      "successAudio": "audio/lab-ani-02-st2-ok.m4a",
       "wrongHint": "蜜蜂和黑猩猩展示的是通讯与智慧；骆驼和大蟒蛇展示的是忍饥耐渴。",
-      "wrongAudio": "audio/lab-ani-02-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-ani-02-st2-wrong.m4a"
     }
   ]
 }

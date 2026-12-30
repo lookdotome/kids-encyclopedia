@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第一关：生长与代谢调节 vs 应急与血糖调节",
       "instruction": "脑垂体与甲状腺主要管生长发育和全身代谢，肾上腺管应急冲刺，胰岛管血糖平衡。把它们分到对应的篮子里吧！",
-      "audio": "audio/lab-bs-08-st1.mp3",
+      "audio": "audio/lab-bs-08-st1.m4a",
       "buckets": [
         {
           "id": "growth_meta",
@@ -55,7 +55,7 @@
       "type": "classify",
       "title": "第二关：内分泌腺（无管腺） vs 外分泌腺（有管腺）",
       "instruction": "内分泌腺没有导管，激素直接进血液；外分泌腺有导管，把分泌物排到特定部位。快来分一分吧！",
-      "audio": "audio/lab-bs-08-st2.mp3",
+      "audio": "audio/lab-bs-08-st2.m4a",
       "buckets": [
         {
           "id": "endocrine",
@@ -91,5 +91,5 @@
     }
   ],
   "victoryText": "太棒了！你已经分清了无管腺与有管腺，认识了神奇的激素信使家族，获得激素平衡小专家徽章！",
-  "victoryAudio": "audio/lab-bs-08-victory.mp3"
+  "victoryAudio": "audio/lab-bs-08-victory.m4a"
 }

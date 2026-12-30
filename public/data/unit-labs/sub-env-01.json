@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第 1 关：给生态系统成员分分工",
       "instruction": "先点选一个自然界成员，再点下面对应的角色篮子，看看谁是生产者、谁是消费者、谁是分解者！",
-      "audio": "audio/lab-env-01-st1.mp3",
+      "audio": "audio/lab-env-01-st1.m4a",
       "buckets": [
         {
           "id": "producer",
@@ -73,16 +73,16 @@
         }
       ],
       "successText": "全部分类正确！生产者、消费者和分解者缺一不可，手拉手让大自然生生不息。",
-      "successAudio": "audio/lab-env-01-st1-ok.mp3",
+      "successAudio": "audio/lab-env-01-st1-ok.m4a",
       "wrongHint": "想想它是靠阳光自己造养料、吃别人长大，还是把落叶分解回土壤？",
-      "wrongAudio": "audio/lab-env-01-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-env-01-st1-wrong.m4a"
     },
     {
       "id": "st-chain",
       "type": "sequence",
       "title": "第 2 关：拼出一条完整生态食物链",
       "instruction": "按「被吃 → 吃它」的顺序，依次点选下面 5 张卡片，从阳光下的绿色植物开始拼到顶端捕食者！",
-      "audio": "audio/lab-env-01-st2.mp3",
+      "audio": "audio/lab-env-01-st2.m4a",
       "steps": [
         {
           "id": "grass",
@@ -111,16 +111,16 @@
         }
       ],
       "successText": "太棒了！青草 → 蚱蜢 → 青蛙 → 蛇 → 猫头鹰，能量就这样一环扣一环向上传递。",
-      "successAudio": "audio/lab-env-01-st2-ok.mp3",
+      "successAudio": "audio/lab-env-01-st2-ok.m4a",
       "wrongHint": "再检查一下顺序哦：食物链一定要从绿色植物（青草）出发，逐级指向吃它的动物。",
-      "wrongAudio": "audio/lab-env-01-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-env-01-st2-wrong.m4a"
     },
     {
       "id": "st-pyramid",
       "type": "slider",
       "title": "第 3 关：生物能量金字塔小实验",
       "instruction": "拖动滑块改变底层水草的重量，观察原书第 6 页经典的「十分之一」能量传递规律！",
-      "audio": "audio/lab-env-01-st3.mp3",
+      "audio": "audio/lab-env-01-st3.m4a",
       "unit": "公斤",
       "min": 100,
       "max": 1000,
@@ -153,9 +153,9 @@
         }
       ],
       "conclusion": "每往上一层，大约只有 10% 的能量能传给下一级：500 公斤水草养活 50 公斤浮游小动物、5 公斤小鱼，最后只能长出 0.5 公斤大鱼！所以越往食物链顶端，动物数量越稀少。",
-      "conclusionAudio": "audio/lab-env-01-st3-ok.mp3"
+      "conclusionAudio": "audio/lab-env-01-st3-ok.m4a"
     }
   ],
   "victoryText": "你已经掌握了《生命与自然环境》的核心秘密：四大圈层、生态角色分工、食物链和能量金字塔！",
-  "victoryAudio": "audio/lab-env-01-victory.mp3"
+  "victoryAudio": "audio/lab-env-01-victory.m4a"
 }

@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第 1 关：水里的奇才，还是陆地上的怪杰？",
       "instruction": "把下面 4 种奇特动物送进「水中奇才」和「陆地怪杰」两个档案盒。",
-      "audio": "audio/lab-ani-05-st1.mp3",
+      "audio": "audio/lab-ani-05-st1.m4a",
       "buckets": [
         {
           "id": "water",
@@ -54,16 +54,16 @@
         }
       ],
       "successText": "分对了！四眼鱼和䲟鱼是水里的奇才；避役和吼猴是森林树冠上的陆地怪杰。",
-      "successAudio": "audio/lab-ani-05-st1-ok.mp3",
+      "successAudio": "audio/lab-ani-05-st1-ok.m4a",
       "wrongHint": "四眼鱼和䲟鱼生活在水里；避役和吼猴生活在陆地森林中。",
-      "wrongAudio": "audio/lab-ani-05-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-ani-05-st1-wrong.m4a"
     },
     {
       "id": "st-shape-or-skill",
       "type": "classify",
       "title": "第 2 关：外形古怪，还是绝招惊人？",
       "instruction": "把下面 4 种动物送进「奇特的身体外形」和「惊人的生存绝招」两个档案盒。",
-      "audio": "audio/lab-ani-05-st2.mp3",
+      "audio": "audio/lab-ani-05-st2.m4a",
       "buckets": [
         {
           "id": "shape",
@@ -107,9 +107,9 @@
         }
       ],
       "successText": "分对了！海鞘和蝠鲼的外形最让人过目难忘；弹涂鱼离水爬树和角蟾眼睛喷血是令人惊叹的绝招。",
-      "successAudio": "audio/lab-ani-05-st2-ok.mp3",
+      "successAudio": "audio/lab-ani-05-st2-ok.m4a",
       "wrongHint": "海鞘像茶壶、蝠鲼像蝙蝠，属于奇特的身体外形；弹涂鱼爬树和角蟾喷血属于惊人的生存绝招。",
-      "wrongAudio": "audio/lab-ani-05-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-ani-05-st2-wrong.m4a"
     }
   ]
 }

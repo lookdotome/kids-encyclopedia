@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第一关：室内病媒 vs 户外田野海疆麻烦制造者",
       "instruction": "把常在家庭和人体传播疾病的“健康隐患”与在山林、农田、海船制造麻烦的“户外破坏者”分别归队吧！",
-      "audio": "audio/lab-ani-16-st1.mp3",
+      "audio": "audio/lab-ani-16-st1.m4a",
       "buckets": [
         {
           "id": "health",
@@ -79,7 +79,7 @@
       "type": "classify",
       "title": "第二关：科学防身——它们最怕哪一招？",
       "instruction": "想想每种小麻烦最核心的防治或科学认识，把它们送进对应的防身策略箱！",
-      "audio": "audio/lab-ani-16-st2.mp3",
+      "audio": "audio/lab-ani-16-st2.m4a",
       "buckets": [
         {
           "id": "hygiene",

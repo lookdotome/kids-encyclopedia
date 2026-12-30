@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第 1 关：超级奶爸当主力，还是细心妈妈挑大梁？",
       "instruction": "把下面 4 位动物家长送进「超级奶爸当主力」和「细心妈妈挑大梁」两个档案盒。",
-      "audio": "audio/lab-ani-09-st1.mp3",
+      "audio": "audio/lab-ani-09-st1.m4a",
       "buckets": [
         {
           "id": "dad",
@@ -54,16 +54,16 @@
         }
       ],
       "successText": "分对了！海马和产婆蛙都是出了名的超级奶爸；狼蛛和儒艮则是细心守护宝宝的模范妈妈。",
-      "successAudio": "audio/lab-ani-09-st1-ok.mp3",
+      "successAudio": "audio/lab-ani-09-st1-ok.m4a",
       "wrongHint": "海马和产婆蛙是由爸爸孵卵生娃的；狼蛛背幼蛛、儒艮抱仔喂奶都是由妈妈负责。",
-      "wrongAudio": "audio/lab-ani-09-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-ani-09-st1-wrong.m4a"
     },
     {
       "id": "st-body-or-outside",
       "type": "classify",
       "title": "第 2 关：用身体当摇篮，还是封巢借巢出奇招？",
       "instruction": "把下面 4 种动物送进「把身体变成移动摇篮」和「封巢或借巢的巧办法」两个档案盒。",
-      "audio": "audio/lab-ani-09-st2.mp3",
+      "audio": "audio/lab-ani-09-st2.m4a",
       "buckets": [
         {
           "id": "body",
@@ -107,9 +107,9 @@
         }
       ],
       "successText": "太厉害了！负子蟾和丽鱼把身体变成安全摇篮；双角犀鸟封洞育雏、杜鹃借巢下蛋，各有各的奇招。",
-      "successAudio": "audio/lab-ani-09-st2-ok.mp3",
+      "successAudio": "audio/lab-ani-09-st2-ok.m4a",
       "wrongHint": "负子蟾用背、丽鱼用嘴直接孵育宝宝；双角犀鸟封树洞、杜鹃借别人鸟巢属于外部巢穴奇招。",
-      "wrongAudio": "audio/lab-ani-09-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-ani-09-st2-wrong.m4a"
     }
   ]
 }

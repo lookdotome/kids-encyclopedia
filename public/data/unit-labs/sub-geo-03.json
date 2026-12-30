@@ -10,7 +10,7 @@
       "type": "sequence",
       "title": "第 1 关：名岛半岛身材排排座！（从最大到最小）",
       "instruction": "把下面 4 个大名鼎鼎的半岛与海岛，按照**陆地面积从最大到最小**的顺序依次点亮吧！",
-      "audio": "audio/lab-geo-03-st1.mp3",
+      "audio": "audio/lab-geo-03-st1.m4a",
       "steps": [
         {
           "id": "ar1",
@@ -34,16 +34,16 @@
         }
       ],
       "successText": "太稳了！阿拉伯半岛（322 万）→ 格陵兰岛（217.6 万）→ 台湾岛（3.58 万）→ 礁腊蛇岛（不到 1 平方公里），大小悬殊超三百万倍全记牢！",
-      "successAudio": "audio/lab-geo-03-st1-ok.mp3",
+      "successAudio": "audio/lab-geo-03-st1-ok.m4a",
       "wrongHint": "记住面积顺序：阿拉伯半岛（322 万）→ 格陵兰岛（217.6 万）→ 台湾岛（3.58 万）→ 礁腊蛇岛（不到 1 平方公里）！",
-      "wrongAudio": "audio/lab-geo-03-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-geo-03-st1-wrong.m4a"
     },
     {
       "id": "st-island-vs-peninsula",
       "type": "classify",
       "title": "第 2 关：四面环海的海岛 vs 三面环海的半岛大分类！",
       "instruction": "把下面 6 个地理明星，准确送进「四面环海·海岛」和「三面环海·半岛」两座探险港口！",
-      "audio": "audio/lab-geo-03-st2.mp3",
+      "audio": "audio/lab-geo-03-st2.m4a",
       "buckets": [
         {
           "id": "island",
@@ -101,9 +101,9 @@
         }
       ],
       "successText": "满分通关！海岛和半岛你一眼就能分得清清楚楚，恭喜荣获“星岛航海大船长”勋章！",
-      "successAudio": "audio/lab-geo-03-st2-ok.mp3",
+      "successAudio": "audio/lab-geo-03-st2-ok.m4a",
       "wrongHint": "看一看它们是不是四面环海：海南岛、冰岛、科隆群岛是海岛；索马里、佛罗里达、堪察加是一面连着大陆的半岛！",
-      "wrongAudio": "audio/lab-geo-03-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-geo-03-st2-wrong.m4a"
     }
   ]
 }

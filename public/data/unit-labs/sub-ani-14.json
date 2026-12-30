@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第 1 关：水中水利建房派，还是树梢编织筑巢派？",
       "instruction": "把下面 4 位动物建筑师送进「水中建设与水利派」和「树梢编织与泥炉派」两个档案盒。",
-      "audio": "audio/lab-ani-14-st1.mp3",
+      "audio": "audio/lab-ani-14-st1.m4a",
       "buckets": [
         {
           "id": "water",
@@ -59,7 +59,7 @@
       "type": "classify",
       "title": "第 2 关：自带分泌建材派，还是巧用工具装饰派？",
       "instruction": "分辨下面 4 位建筑大师的独门绝技，送进对应的档案盒！",
-      "audio": "audio/lab-ani-14-st2.mp3",
+      "audio": "audio/lab-ani-14-st2.m4a",
       "buckets": [
         {
           "id": "secrete",

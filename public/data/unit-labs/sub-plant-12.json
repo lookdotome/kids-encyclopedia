@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第一关：针叶树 vs 阔叶常青树",
       "instruction": "松、柏、杉的叶子细长或成鳞片，是针叶树；樟、楠、冬青、檀香树和菩提树的叶子宽阔，是阔叶常青树。把它们分别送进对应的篮子吧！",
-      "audio": "audio/lab-plant-12-st1.mp3",
+      "audio": "audio/lab-plant-12-st1.m4a",
       "buckets": [
         {
           "id": "needle",
@@ -79,7 +79,7 @@
       "type": "classify",
       "title": "第二关：木材有香气 vs 主要用来造林或做绿篱",
       "instruction": "樟树和檀香树的木材有香气；松是造林先锋，冬青常被排成绿篱。把它们分开吧！",
-      "audio": "audio/lab-plant-12-st2.mp3",
+      "audio": "audio/lab-plant-12-st2.m4a",
       "buckets": [
         {
           "id": "scent",

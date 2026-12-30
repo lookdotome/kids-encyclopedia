@@ -10,7 +10,7 @@
       "type": "sequence",
       "title": "第 1 关：人类宇宙观的进化阶梯",
       "instruction": "按从古到今的科学演进顺序，依次点亮人类对宇宙的 4 次大飞跃吧！",
-      "audio": "audio/lab-uni-08-st1.mp3",
+      "audio": "audio/lab-uni-08-st1.m4a",
       "steps": [
         {
           "id": "c1",
@@ -34,16 +34,16 @@
         }
       ],
       "successText": "太棒了！从天圆地方到地心说、日心说，再到现代大爆炸说，人类一步步揭开了宇宙真相！",
-      "successAudio": "audio/lab-uni-08-st1-ok.mp3",
+      "successAudio": "audio/lab-uni-08-st1-ok.m4a",
       "wrongHint": "按时间先后排：上古盖天说 → 古代欧洲地心说 → 1543 哥白尼日心说 → 20 世纪大爆炸说！",
-      "wrongAudio": "audio/lab-uni-08-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-uni-08-st1-wrong.m4a"
     },
     {
       "id": "st-east-vs-modern",
       "type": "classify",
       "title": "第 2 关：中国古代三大宇宙说 vs 近现代宇宙起源学说",
       "instruction": "把下面 6 个著名宇宙学说分进「中国古代三大宇宙学说」和「近现代天文学重大突破」两个知识殿堂！",
-      "audio": "audio/lab-uni-08-st2.mp3",
+      "audio": "audio/lab-uni-08-st2.m4a",
       "buckets": [
         {
           "id": "cn_ancient",
@@ -101,9 +101,9 @@
         }
       ],
       "successText": "恭喜通关！你已经读完并征服了整整第二篇《宇宙繁星》全部 8 个单元！",
-      "successAudio": "audio/lab-uni-08-st2-ok.mp3",
+      "successAudio": "audio/lab-uni-08-st2-ok.m4a",
       "wrongHint": "记住中国古代三大宇宙学说是盖天、浑天、宣夜；日心说、星云说、大爆炸说是近现代天文学突破！",
-      "wrongAudio": "audio/lab-uni-08-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-uni-08-st2-wrong.m4a"
     }
   ]
 }

@@ -10,7 +10,7 @@
       "id": "st1",
       "type": "classify",
       "prompt": "第一关：把下面 4 张宇宙卡片分成“太阳系里的天体谜题”和“太阳系外的深空谜题”！",
-      "audio": "audio/lab-mys-01-st1.mp3",
+      "audio": "audio/lab-mys-01-st1.m4a",
       "buckets": [
         {
           "id": "solar",
@@ -50,15 +50,15 @@
         }
       ],
       "feedbackOk": "全对啦！月球背面和木星大红斑都在太阳系里，而黑洞和旋涡星系旋臂属于遥远的太阳系外深空！",
-      "audioOk": "audio/lab-mys-01-st1-ok.mp3",
+      "audioOk": "audio/lab-mys-01-st1-ok.m4a",
       "feedbackWrong": "再想想哦：月球和木星都是太阳系的邻居，黑洞和庞大的旋涡星系旋臂则在太阳系之外的深空！",
-      "audioWrong": "audio/lab-mys-01-st1-wrong.mp3"
+      "audioWrong": "audio/lab-mys-01-st1-wrong.m4a"
     },
     {
       "id": "st2",
       "type": "classify",
       "prompt": "第二关：面对天体之谜，哪些“已有现代科学观测证实”，哪些“至今没有确凿证据”？",
-      "audio": "audio/lab-mys-01-st2.mp3",
+      "audio": "audio/lab-mys-01-st2.m4a",
       "buckets": [
         {
           "id": "fact",
@@ -98,9 +98,9 @@
         }
       ],
       "feedbackOk": "判断太准啦！黑洞阴影图像和星际分子都有可靠科学观测证实；外星飞碟造访和火星核能飞船都缺乏确凿证据！",
-      "audioOk": "audio/lab-mys-01-st2-ok.mp3",
+      "audioOk": "audio/lab-mys-01-st2-ok.m4a",
       "feedbackWrong": "提示一下：黑洞和星际分子已被现代望远镜直接观测证实，而外星飞碟和火星飞船说法至今没有确凿证据！",
-      "audioWrong": "audio/lab-mys-01-st2-wrong.mp3"
+      "audioWrong": "audio/lab-mys-01-st2-wrong.m4a"
     }
   ]
 }

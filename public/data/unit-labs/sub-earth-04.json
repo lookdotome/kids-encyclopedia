@@ -10,7 +10,7 @@
       "type": "sequence",
       "title": "第 1 关：汉白玉大理岩“亿年变身记”",
       "instruction": "把下面 4 个阶段按先后顺序依次点亮，看看远古海底泥沙是怎么变成洁白华贵的天安门华表的！",
-      "audio": "audio/lab-earth-04-st1.mp3",
+      "audio": "audio/lab-earth-04-st1.m4a",
       "steps": [
         {
           "id": "mb1",
@@ -34,16 +34,16 @@
         }
       ],
       "successText": "全对啦！古海底沉积 → 石灰岩 → 高温高压变质成大理岩 → 雕成洁白华表，一块美玉历经亿万年！",
-      "successAudio": "audio/lab-earth-04-st1-ok.mp3",
+      "successAudio": "audio/lab-earth-04-st1-ok.m4a",
       "wrongHint": "按时间先后排：古海沉积 → 变成石灰岩 → 岩浆烘烤重结晶成大理岩 → 雕成汉白玉华表！",
-      "wrongAudio": "audio/lab-earth-04-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-earth-04-st1-wrong.m4a"
     },
     {
       "id": "st-helper-vs-hazard",
       "type": "classify",
       "title": "第 2 关：生活好帮手 vs 严防剧毒危险矿",
       "instruction": "把下面 6 种非金属矿石分别放进「居家与农业好帮手」和「含毒或致癌须严防」两个展柜吧！",
-      "audio": "audio/lab-earth-04-st2.mp3",
+      "audio": "audio/lab-earth-04-st2.m4a",
       "buckets": [
         {
           "id": "helper",
@@ -101,9 +101,9 @@
         }
       ],
       "successText": "太棒了！既认识了帮人类造福的宝藏矿石，也牢记了远离有毒致癌矿物的安全红线！",
-      "successAudio": "audio/lab-earth-04-st2-ok.mp3",
+      "successAudio": "audio/lab-earth-04-st2-ok.m4a",
       "wrongHint": "分一分：石盐、石膏、凹凸棒石是生活农业好帮手；石棉（粉尘致癌）、雄黄和砷华（含砷剧毒）必须严防！",
-      "wrongAudio": "audio/lab-earth-04-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-earth-04-st2-wrong.m4a"
     }
   ]
 }

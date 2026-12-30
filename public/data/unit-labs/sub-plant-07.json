@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第 1 关：地下根茎植物，还是神奇真菌类药材？",
       "instruction": "把下面 4 味中药瑰宝送进「地下根茎植物」和「神奇真菌类药材」两个档案盒。",
-      "audio": "audio/lab-pl-07-st1.mp3",
+      "audio": "audio/lab-pl-07-st1.m4a",
       "buckets": [
         {
           "id": "root-stem",
@@ -54,16 +54,16 @@
         }
       ],
       "successText": "全分对了！人参和黄连是植物根茎；灵芝和冬虫夏草都不是植物，而是奇妙的真菌类药材。",
-      "successAudio": "audio/lab-pl-07-st1-ok.mp3",
+      "successAudio": "audio/lab-pl-07-st1-ok.m4a",
       "wrongHint": "人参和黄连都是长绿叶的草本植物；灵芝和冬虫夏草都属于真菌家族。",
-      "wrongAudio": "audio/lab-pl-07-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-pl-07-st1-wrong.m4a"
     },
     {
       "id": "st-part-used",
       "type": "classify",
       "title": "第 2 关：辨识入药部位——用地下根茎，还是用树皮或果壳？",
       "instruction": "把下面 4 味中药送进「用地下根或块茎入药」和「用树皮或果壳入药」两个档案盒。",
-      "audio": "audio/lab-pl-07-st2.mp3",
+      "audio": "audio/lab-pl-07-st2.m4a",
       "buckets": [
         {
           "id": "underground",
@@ -107,9 +107,9 @@
         }
       ],
       "successText": "太棒了！甘草和天麻用地下根或块茎入药；杜仲用树皮，罂粟果壳则是严格管控的药材。",
-      "successAudio": "audio/lab-pl-07-st2-ok.mp3",
+      "successAudio": "audio/lab-pl-07-st2-ok.m4a",
       "wrongHint": "甘草和天麻入药都在地下；杜仲用能拉白丝的树皮，罂粟用球形蒴果壳。",
-      "wrongAudio": "audio/lab-pl-07-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-pl-07-st2-wrong.m4a"
     }
   ]
 }

@@ -10,7 +10,7 @@
       "type": "sequence",
       "title": "第 1 关：从“世界屋脊”下到“水下平原”！按海拔从高到低排一排",
       "instruction": "把下面 4 种地球经典地形按**海拔高度从最高到最低**依次点亮，走完一趟海陆海拔大阶梯吧！",
-      "audio": "audio/lab-earth-12-st1.mp3",
+      "audio": "audio/lab-earth-12-st1.m4a",
       "steps": [
         {
           "id": "el1",
@@ -34,16 +34,16 @@
         }
       ],
       "successText": "全对啦！高原高山 → 200–500 米丘陵 → 200 米以下平原 → 水下 200 米内大陆架，地球立体阶梯门儿清！",
-      "successAudio": "audio/lab-earth-12-st1-ok.mp3",
+      "successAudio": "audio/lab-earth-12-st1-ok.m4a",
       "wrongHint": "按海拔从高到低排：高原高山（>3500米）→ 丘陵（200–500米）→ 平原（<200米）→ 水下大陆架（海面下0–200米）！",
-      "wrongAudio": "audio/lab-earth-12-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-earth-12-st1-wrong.m4a"
     },
     {
       "id": "st-land-vs-sea-forms",
       "type": "classify",
       "title": "第 2 关：火眼金睛分清“陆地地貌家族”和“海陆交界地貌家族”",
       "instruction": "把下面 6 种容易混淆的地貌卡片，分别放进「内陆奇观地貌」和「海洋与海陆交界地貌」两个地理档案盒吧！",
-      "audio": "audio/lab-earth-12-st2.mp3",
+      "audio": "audio/lab-earth-12-st2.m4a",
       "buckets": [
         {
           "id": "inland",
@@ -101,9 +101,9 @@
         }
       ],
       "successText": "太棒了！地峡对海峡、沙漠对绿洲、盆地对海湾，你已经是名副其实的小小地理学家啦！",
-      "successAudio": "audio/lab-earth-12-st2-ok.mp3",
+      "successAudio": "audio/lab-earth-12-st2-ok.m4a",
       "wrongHint": "分一分：盆地、绿洲、沼泽在内陆；地峡、海峡、海湾都紧贴海洋与海陆交界！",
-      "wrongAudio": "audio/lab-earth-12-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-earth-12-st2-wrong.m4a"
     }
   ]
 }

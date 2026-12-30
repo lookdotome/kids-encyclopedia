@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第 1 关：产食物和糖浆，还是存水报天气？",
       "instruction": "把下面 4 种奇特的树送进「产食物或糖浆」和「存水塔或气象树」两个档案盒。",
-      "audio": "audio/lab-pl-17-st1.mp3",
+      "audio": "audio/lab-pl-17-st1.m4a",
       "buckets": [
         {
           "id": "food",
@@ -54,16 +54,16 @@
         }
       ],
       "successText": "分对了！面包树和糖槭能提供食物和枫糖；纺锤树像绿色水塔，青冈栎会随天气变色。",
-      "successAudio": "audio/lab-pl-17-st1-ok.mp3",
+      "successAudio": "audio/lab-pl-17-st1-ok.m4a",
       "wrongHint": "面包树烤熟像面包，糖槭能熬枫糖；纺锤树能存水，青冈栎的叶子会随天气变色。",
-      "wrongAudio": "audio/lab-pl-17-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-pl-17-st1-wrong.m4a"
     },
     {
       "id": "st-action",
       "type": "classify",
       "title": "第 2 关：会自己翻身钻土，还是请蚂蚁守卫或披白纱？",
       "instruction": "把下面 4 种奇异生物送进「会自己翻身或钻土」和「请蚂蚁守卫或披上白纱」两个档案盒。",
-      "audio": "audio/lab-pl-17-st2.mp3",
+      "audio": "audio/lab-pl-17-st2.m4a",
       "buckets": [
         {
           "id": "move",
@@ -107,9 +107,9 @@
         }
       ],
       "successText": "太棒了！长生草会翻身，钻草会自己钻土；蚁栖树和益蚁共生，钟状菌披着漂亮的白色网状罩纱。",
-      "successAudio": "audio/lab-pl-17-st2-ok.mp3",
+      "successAudio": "audio/lab-pl-17-st2-ok.m4a",
       "wrongHint": "长生草会自己翻身，钻草会自己钻土；蚁栖树请益蚁当保镖，钟状菌会抖落白色罩纱。",
-      "wrongAudio": "audio/lab-pl-17-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-pl-17-st2-wrong.m4a"
     }
   ]
 }

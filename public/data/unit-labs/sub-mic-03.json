@@ -10,7 +10,7 @@
       "id": "st1",
       "type": "classify",
       "prompt": "第一关：分清“餐桌与农田帮手”和“能源与健康卫士”！",
-      "audio": "audio/lab-mic-03-st1.mp3",
+      "audio": "audio/lab-mic-03-st1.m4a",
       "buckets": [
         {
           "id": "food_farm",
@@ -50,15 +50,15 @@
         }
       ],
       "feedbackOk": "分得真准！酵母菌帮我们蒸出松软馒头，固氮菌为豆科植物制作天然氮肥；甲烷菌生产清洁沼气，疫苗则帮人体筑起免疫防线！",
-      "audioOk": "audio/lab-mic-03-st1-ok.mp3",
+      "audioOk": "audio/lab-mic-03-st1-ok.m4a",
       "feedbackWrong": "再想想：发面和肥田属于餐桌与农田，沼气和防病抗体属于能源与健康哦！",
-      "audioWrong": "audio/lab-mic-03-st1-wrong.mp3"
+      "audioWrong": "audio/lab-mic-03-st1-wrong.m4a"
     },
     {
       "id": "st2",
       "type": "classify",
       "prompt": "第二关：按绝招配对！谁擅长“吐气体”，谁擅长“变养分或造防线”？",
-      "audio": "audio/lab-mic-03-st2.mp3",
+      "audio": "audio/lab-mic-03-st2.m4a",
       "buckets": [
         {
           "id": "gas",
@@ -98,9 +98,9 @@
         }
       ],
       "feedbackOk": "全对啦！酵母菌和甲烷菌都是爱“吹气泡”的产气高手；固氮菌和疫苗则分别守护庄稼营养与人类健康，都是了不起的小生命！",
-      "audioOk": "audio/lab-mic-03-st2-ok.mp3",
+      "audioOk": "audio/lab-mic-03-st2-ok.m4a",
       "feedbackWrong": "再对照一下：酵母菌产二氧化碳、甲烷菌产沼气，它们俩都是产气小能手哦！",
-      "audioWrong": "audio/lab-mic-03-st2-wrong.mp3"
+      "audioWrong": "audio/lab-mic-03-st2-wrong.m4a"
     }
   ]
 }

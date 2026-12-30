@@ -10,7 +10,7 @@
       "type": "sequence",
       "title": "第 1 关：地心探险号——从外到内剥开地球！",
       "instruction": "驾驶地心探险号从高空一路往地球最中心钻探，按**由外到内**顺序依次点亮 4 个地球大圈层吧！",
-      "audio": "audio/lab-earth-01-st1.mp3",
+      "audio": "audio/lab-earth-01-st1.m4a",
       "steps": [
         {
           "id": "l1",
@@ -34,16 +34,16 @@
         }
       ],
       "successText": "完美钻探成功！大气圈 → 地壳 → 地幔 → 地核，你已经摸清地球由外到内的全套结构啦！",
-      "successAudio": "audio/lab-earth-01-st1-ok.mp3",
+      "successAudio": "audio/lab-earth-01-st1-ok.m4a",
       "wrongHint": "记住由外往里钻：先穿过高空的大气圈 → 踩上薄薄的地壳 → 钻进厚厚的地幔 → 到达最中心的地核！",
-      "wrongAudio": "audio/lab-earth-01-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-earth-01-st1-wrong.m4a"
     },
     {
       "id": "st-surface-vs-deep",
       "type": "classify",
       "title": "第 2 关：地球外部圈层 vs 岩石构造与内部奥秘",
       "instruction": "把下面 6 位地球成员分别送回「外部生命圈层（气/水/生物）」和「岩石与地下构造」两个基地！",
-      "audio": "audio/lab-earth-01-st2.mp3",
+      "audio": "audio/lab-earth-01-st2.m4a",
       "buckets": [
         {
           "id": "outer",
@@ -101,9 +101,9 @@
         }
       ],
       "successText": "全对通关！你已经成为能一眼看穿地球内外结构的小小地质学家啦！",
-      "successAudio": "audio/lab-earth-01-st2-ok.mp3",
+      "successAudio": "audio/lab-earth-01-st2-ok.m4a",
       "wrongHint": "分一分哦：对流层、水循环、动植物属于外部圈层；岩浆、化石、褶皱断层属于岩石与地下构造！",
-      "wrongAudio": "audio/lab-earth-01-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-earth-01-st2-wrong.m4a"
     }
   ]
 }

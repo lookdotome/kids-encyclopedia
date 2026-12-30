@@ -10,7 +10,7 @@
       "id": "st1",
       "type": "classify",
       "prompt": "第一关：分清“负责清洁血液与排尿的器官”和“负责生命延续与成长信号的器官”！",
-      "audio": "audio/lab-bs-05-st1.mp3",
+      "audio": "audio/lab-bs-05-st1.m4a",
       "buckets": [
         {
           "id": "urinary",
@@ -50,15 +50,15 @@
         }
       ],
       "feedbackOk": "分得真准确！肾脏和膀胱组成泌尿系统清洁血液、排出废物；性腺和青春期生理周期守护着生命的延续与成长！",
-      "audioOk": "audio/lab-bs-05-st1-ok.mp3",
+      "audioOk": "audio/lab-bs-05-st1-ok.m4a",
       "feedbackWrong": "再想想：肾脏和膀胱负责过滤血液与储尿排尿；性腺和生理周期属于生殖与青春期成长哦！",
-      "audioWrong": "audio/lab-bs-05-st1-wrong.mp3"
+      "audioWrong": "audio/lab-bs-05-st1-wrong.m4a"
     },
     {
       "id": "st2",
       "type": "classify",
       "prompt": "第二关：健康好习惯大考验！哪些做法保护泌尿与经期健康，哪些做法会伤害身体？",
-      "audio": "audio/lab-bs-05-st2.mp3",
+      "audio": "audio/lab-bs-05-st2.m4a",
       "buckets": [
         {
           "id": "good",
@@ -98,9 +98,9 @@
         }
       ],
       "feedbackOk": "全对啦！多喝水不憋尿、注意清洁卫生与劳逸结合，就能把身体的清洁机和成长节奏照顾得妥妥当当！",
-      "audioOk": "audio/lab-bs-05-st2-ok.mp3",
+      "audioOk": "audio/lab-bs-05-st2-ok.m4a",
       "feedbackWrong": "再对照一下：故意憋尿、熬夜和经期剧烈运动都会加重身体负担，是不好的习惯哦！",
-      "audioWrong": "audio/lab-bs-05-st2-wrong.mp3"
+      "audioWrong": "audio/lab-bs-05-st2-wrong.m4a"
     }
   ]
 }

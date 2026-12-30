@@ -10,7 +10,7 @@
       "type": "sequence",
       "title": "第 1 关：金属熔点“从最怕热到最耐烤”排排座",
       "instruction": "把下面 4 种金属按熔点**从最低到最高**依次点亮，看看谁最容易融化、谁是耐热之王！",
-      "audio": "audio/lab-earth-03-st1.mp3",
+      "audio": "audio/lab-earth-03-st1.m4a",
       "steps": [
         {
           "id": "mp1",
@@ -34,16 +34,16 @@
         }
       ],
       "successText": "全对啦！汞(-39℃) → 锡(232℃) → 铁(1535℃) → 钨(3410℃)，熔点整整差了三千多度！",
-      "successAudio": "audio/lab-earth-03-st1-ok.mp3",
+      "successAudio": "audio/lab-earth-03-st1-ok.m4a",
       "wrongHint": "按熔点从低到高排：常温液态的汞最低 → 232℃ 的锡 → 1535℃ 的铁 → 3410℃ 的耐热王钨！",
-      "wrongAudio": "audio/lab-earth-03-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-earth-03-st1-wrong.m4a"
     },
     {
       "id": "st-precious-vs-industry",
       "type": "classify",
       "title": "第 2 关：贵金属贵族 vs 大国工业脊梁",
       "instruction": "把下面 6 种金属宝藏分别放进「金银铂贵金属展柜」和「大国工业与航天脊梁展柜」吧！",
-      "audio": "audio/lab-earth-03-st2.mp3",
+      "audio": "audio/lab-earth-03-st2.m4a",
       "buckets": [
         {
           "id": "precious",
@@ -101,9 +101,9 @@
         }
       ],
       "successText": "太棒了！你已经认全了地球深处和海底最酷的金属宝藏，成为小小寻矿达人！",
-      "successAudio": "audio/lab-earth-03-st2-ok.mp3",
+      "successAudio": "audio/lab-earth-03-st2-ok.m4a",
       "wrongHint": "分一分：金、银、铂是贵金属贵族；钛、稀土和深海锰结核属于大国工业与航天宝藏！",
-      "wrongAudio": "audio/lab-earth-03-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-earth-03-st2-wrong.m4a"
     }
   ]
 }

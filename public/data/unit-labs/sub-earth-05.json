@@ -10,7 +10,7 @@
       "type": "sequence",
       "title": "第 1 关：“黑色金子”煤炭的四级进化阶梯",
       "instruction": "把煤炭按**含碳量从低到高**（从刚埋入地下的泥炭到最纯净耐烧的无烟煤）依次点亮吧！",
-      "audio": "audio/lab-earth-05-st1.mp3",
+      "audio": "audio/lab-earth-05-st1.m4a",
       "steps": [
         {
           "id": "c1",
@@ -34,16 +34,16 @@
         }
       ],
       "successText": "全对啦！泥炭 → 褐煤 → 烟煤 → 无烟煤，远古大森林历经亿万年变身“黑色金子”！",
-      "successAudio": "audio/lab-earth-05-st1-ok.mp3",
+      "successAudio": "audio/lab-earth-05-st1-ok.m4a",
       "wrongHint": "按含碳量由低到高排：泥炭 → 褐煤 → 烟煤 → 含碳最高的无烟煤！",
-      "wrongAudio": "audio/lab-earth-05-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-earth-05-st1-wrong.m4a"
     },
     {
       "id": "st-renewable-vs-fossil",
       "type": "classify",
       "title": "第 2 关：取之不尽清洁能源 vs 地下化石能源",
       "instruction": "把下面 6 种地球能量资源分别放进「可再生清洁能源」和「亿年形成的地下化石能源」两个展柜吧！",
-      "audio": "audio/lab-earth-05-st2.mp3",
+      "audio": "audio/lab-earth-05-st2.m4a",
       "buckets": [
         {
           "id": "renewable",
@@ -101,9 +101,9 @@
         }
       ],
       "successText": "太棒了！分清清洁可再生能源和宝贵的化石能源，做小小绿色节能卫士！",
-      "successAudio": "audio/lab-earth-05-st2-ok.mp3",
+      "successAudio": "audio/lab-earth-05-st2-ok.m4a",
       "wrongHint": "想一想：太阳能、风能和地热是可再生清洁能源；石油、天然气和油页岩都是远古生物变来的地下化石能源！",
-      "wrongAudio": "audio/lab-earth-05-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-earth-05-st2-wrong.m4a"
     }
   ]
 }

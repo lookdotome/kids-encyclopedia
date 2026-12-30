@@ -19,6 +19,7 @@ export const App: React.FC = () => {
   const [toc, setToc] = useState<VolumeToc | null>(null);
   const [article, setArticle] = useState<ArticleData | null>(null);
   const [loading, setLoading] = useState(false);
+  const [loadError, setLoadError] = useState<string | null>(null);
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [labModalOpen, setLabModalOpen] = useState(false);
   const [unitLab, setUnitLab] = useState<UnitLabData | null>(null);
@@ -75,6 +76,7 @@ export const App: React.FC = () => {
     const file = entry.articleFile || (entry.status === 'ready' ? `data/articles/${entry.id}.json` : undefined);
     if (!file && !preloadedArticle) return;
     stopAudio();
+    setLoadError(null);
     if (preloadedArticle) {
       setRoute({ kind: 'article', volume: vol, entry });
       setArticle(preloadedArticle);
@@ -84,15 +86,19 @@ export const App: React.FC = () => {
     }
     const keepMounted = route.kind === 'article' && !!article;
     if (!keepMounted) setLoading(true);
-    setRoute({ kind: 'article', volume: vol, entry });
     try {
       const res = await fetch(`./${file}`);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data: ArticleData = await res.json();
+      if (!data || !Array.isArray(data.sections)) throw new Error('Invalid article payload');
+      setRoute({ kind: 'article', volume: vol, entry });
       setArticle(data);
       setProgress(markArticleRead(entry.id));
+      window.scrollTo({ top: 0 });
+    } catch {
+      setLoadError(`《${entry.title}》加载失败，请确认本地预览服务仍在运行后重试`);
     } finally {
       if (!keepMounted) setLoading(false);
-      window.scrollTo({ top: 0 });
     }
   };
 
@@ -100,6 +106,7 @@ export const App: React.FC = () => {
     stopAudio();
     try {
       const res = await fetch(`./data/unit-labs/${subcatId}.json`);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data: UnitLabData = await res.json();
       setUnitLab(data);
       setLabModalOpen(true);
@@ -208,6 +215,45 @@ export const App: React.FC = () => {
         onSelectCategory={(catId) => activeNatureVol && openVolume(activeNatureVol, catId)}
         onSelectEntry={(entry) => activeNatureVol && openEntry(activeNatureVol, entry)}
       />
+
+      {loadError && (
+        <div
+          role="alert"
+          style={{
+            position: 'fixed',
+            bottom: 24,
+            left: '50%',
+            transform: 'translateX(-50%)',
+            zIndex: 9999,
+            background: '#2c3e50',
+            color: '#fff',
+            padding: '10px 16px',
+            borderRadius: 10,
+            boxShadow: '0 6px 20px rgba(0,0,0,0.22)',
+            display: 'flex',
+            alignItems: 'center',
+            gap: 12,
+            fontSize: 14,
+            maxWidth: '90vw'
+          }}
+        >
+          <span>{loadError}</span>
+          <button
+            type="button"
+            onClick={() => setLoadError(null)}
+            style={{
+              background: 'rgba(255,255,255,0.18)',
+              color: '#fff',
+              border: 'none',
+              borderRadius: 6,
+              padding: '2px 8px',
+              cursor: 'pointer'
+            }}
+          >
+            知道了
+          </button>
+        </div>
+      )}
 
       <UnitLabModal
         open={labModalOpen}

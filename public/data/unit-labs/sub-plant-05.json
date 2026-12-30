@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第 1 关：找找四大饮料植物的故乡",
       "instruction": "把下面 4 种饮料植物送进「来自中国与非洲高原」和「来自南美雨林与欧洲酿酒」两个档案盒。",
-      "audio": "audio/lab-pl-05-st1.mp3",
+      "audio": "audio/lab-pl-05-st1.m4a",
       "buckets": [
         {
           "id": "asia-africa",
@@ -54,16 +54,16 @@
         }
       ],
       "successText": "太棒了！茶来自中国、咖啡来自非洲高原；可可来自南美雨林、啤酒花是酿酒界的后起之秀。",
-      "successAudio": "audio/lab-pl-05-st1-ok.mp3",
+      "successAudio": "audio/lab-pl-05-st1-ok.m4a",
       "wrongHint": "茶起源中国，咖啡起源非洲埃塞俄比亚；可可起源南美亚马孙，啤酒花用于酿造现代啤酒。",
-      "wrongAudio": "audio/lab-pl-05-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-pl-05-st1-wrong.m4a"
     },
     {
       "id": "st-part-used",
       "type": "classify",
       "title": "第 2 关：用嫩叶和球果花序，还是用果实里的种子？",
       "instruction": "把下面 4 种植物送进「用嫩叶或球果花序」和「用果实里的种子」两个档案盒。",
-      "audio": "audio/lab-pl-05-st2.mp3",
+      "audio": "audio/lab-pl-05-st2.m4a",
       "buckets": [
         {
           "id": "leaf-flower",
@@ -107,9 +107,9 @@
         }
       ],
       "successText": "全答对了！茶用嫩叶、啤酒花用雌花球果；咖啡和可可都用的是果实里的种子。",
-      "successAudio": "audio/lab-pl-05-st2-ok.mp3",
+      "successAudio": "audio/lab-pl-05-st2-ok.m4a",
       "wrongHint": "想想哪两种是用叶子或花序，哪两种是用“豆子”（种子）烘焙研磨的。",
-      "wrongAudio": "audio/lab-pl-05-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-pl-05-st2-wrong.m4a"
     }
   ]
 }

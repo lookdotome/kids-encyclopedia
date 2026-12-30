@@ -9,7 +9,7 @@
       "id": "st1",
       "type": "classify",
       "prompt": "第一关：基因遗传现象 vs 生长发育阶段：把下面 4 张卡片分到正确阵营：哪些属于“遗传与基因的奥秘”，哪些属于“人生长发育的历程”？",
-      "audio": "audio/lab-bs-09-st1.mp3",
+      "audio": "audio/lab-bs-09-st1.m4a",
       "buckets": [
         {
           "id": "gene",
@@ -49,15 +49,15 @@
         }
       ],
       "feedbackOk": "答对啦！DNA 三联体密码和双胞胎形成是基因与遗传的奇妙规律，而从婴儿长到青年、科学优生优育则陪伴着我们每一步健康成长！",
-      "audioOk": "audio/lab-bs-09-st1-ok.mp3",
+      "audioOk": "audio/lab-bs-09-st1-ok.m4a",
       "feedbackWrong": "再仔细看看哦：DNA 密码和双胞胎来自基因与受精卵的奥秘，长高换牙和健康家庭则是生长发育的主题。",
-      "audioWrong": "audio/lab-bs-09-st1-wrong.mp3"
+      "audioWrong": "audio/lab-bs-09-st1-wrong.m4a"
     },
     {
       "id": "st2",
       "type": "classify",
       "prompt": "第二关：一定相同 vs 可能不同：检验一下你的遗传学小本领：下面哪种情况对应的遗传特点“基本一致”，哪种“各有差异”？",
-      "audio": "audio/lab-bs-09-st2.mp3",
+      "audio": "audio/lab-bs-09-st2.m4a",
       "buckets": [
         {
           "id": "same",
@@ -97,9 +97,9 @@
         }
       ],
       "feedbackOk": "太厉害了！单卵双胞胎来自同一个受精卵、DNA 密码几乎完全一致；而双卵双胎和不同成长阶段的身高体格都会展现丰富变化！",
-      "audioOk": "audio/lab-bs-09-st2-ok.mp3",
+      "audioOk": "audio/lab-bs-09-st2-ok.m4a",
       "feedbackWrong": "提示一下：同一个受精卵分裂出的单卵双胞胎基因相同，而两个卵子分别受精或不同成长阶段都会有很多差异哦！",
-      "audioWrong": "audio/lab-bs-09-st2-wrong.mp3"
+      "audioWrong": "audio/lab-bs-09-st2-wrong.m4a"
     }
   ],
   "categoryId": "cat-body-struct"

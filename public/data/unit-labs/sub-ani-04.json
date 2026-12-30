@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第 1 关：中国珍稀国宝，还是海外珍禽异兽？",
       "instruction": "把下面 6 种珍稀动物送进「中国珍稀代表」和「海外珍禽异兽」两个档案盒。",
-      "audio": "audio/lab-ani-04-st1.mp3",
+      "audio": "audio/lab-ani-04-st1.m4a",
       "buckets": [
         {
           "id": "china",
@@ -68,16 +68,16 @@
         }
       ],
       "successText": "太棒了！大熊猫、扬子鳄、朱鹮都是中国珍稀代表；树袋熊、几维鸟和象龟来自澳大利亚、新西兰和加拉帕戈斯群岛。",
-      "successAudio": "audio/lab-ani-04-st1-ok.mp3",
+      "successAudio": "audio/lab-ani-04-st1-ok.m4a",
       "wrongHint": "想想哪三种住在中国（大熊猫、扬子鳄、朱鹮），哪三种住在海外（树袋熊、几维鸟、象龟）。",
-      "wrongAudio": "audio/lab-ani-04-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-ani-04-st1-wrong.m4a"
     },
     {
       "id": "st-water-or-forest",
       "type": "classify",
       "title": "第 2 关：江河湿地精灵，还是山林密林居民？",
       "instruction": "把下面 4 种珍稀动物送进「江河与湿地精灵」和「山林与雨林居民」两个家园。",
-      "audio": "audio/lab-ani-04-st2.mp3",
+      "audio": "audio/lab-ani-04-st2.m4a",
       "buckets": [
         {
           "id": "water_wetland",
@@ -121,9 +121,9 @@
         }
       ],
       "successText": "全对啦！中华鲟和丹顶鹤依赖江河与湿地生存；东北虎和奥卡狓是珍贵的山林与雨林居民。",
-      "successAudio": "audio/lab-ani-04-st2-ok.mp3",
+      "successAudio": "audio/lab-ani-04-st2-ok.m4a",
       "wrongHint": "中华鲟和丹顶鹤离不开江河湿地；东北虎和奥卡狓生活在山林与雨林里。",
-      "wrongAudio": "audio/lab-ani-04-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-ani-04-st2-wrong.m4a"
     }
   ]
 }

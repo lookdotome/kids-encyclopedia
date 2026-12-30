@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第 1 关：住在干旱的地方，还是住在海边或高山石崖？",
       "instruction": "把下面 4 种植物送进「干旱的沙漠或盐碱地」和「海边、高山或石崖」两个档案盒。",
-      "audio": "audio/lab-pl-15-st1.mp3",
+      "audio": "audio/lab-pl-15-st1.m4a",
       "buckets": [
         {
           "id": "dry",
@@ -54,16 +54,16 @@
         }
       ],
       "successText": "分对了！仙人掌和短命菊住在干旱的沙漠里；红树住在海岸泥沼，卷柏住在峭壁石崖上。",
-      "successAudio": "audio/lab-pl-15-st1-ok.mp3",
+      "successAudio": "audio/lab-pl-15-st1-ok.m4a",
       "wrongHint": "仙人掌和短命菊生活在干旱的沙漠。红树长在海岸泥沼，卷柏长在峭壁石崖上。",
-      "wrongAudio": "audio/lab-pl-15-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-pl-15-st1-wrong.m4a"
     },
     {
       "id": "st-skill",
       "type": "classify",
       "title": "第 2 关：干旱时卷缩或落叶，还是叶子变得很小？",
       "instruction": "把下面 4 种植物送进「卷缩身体或舍掉枝叶」和「叶子变得很小」两个档案盒。",
-      "audio": "audio/lab-pl-15-st2.mp3",
+      "audio": "audio/lab-pl-15-st2.m4a",
       "buckets": [
         {
           "id": "save",
@@ -107,9 +107,9 @@
         }
       ],
       "successText": "太棒了！卷柏会卷缩身体，龟甲草会舍掉枝叶；仙人掌的叶退化成针状，柽柳的叶子小得像鳞片。",
-      "successAudio": "audio/lab-pl-15-st2-ok.mp3",
+      "successAudio": "audio/lab-pl-15-st2-ok.m4a",
       "wrongHint": "卷柏干旱时小枝卷缩如拳，龟甲草会落掉枝叶。仙人掌的叶退化成针状，柽柳的叶子只有 1—3 毫米长。",
-      "wrongAudio": "audio/lab-pl-15-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-pl-15-st2-wrong.m4a"
     }
   ]
 }

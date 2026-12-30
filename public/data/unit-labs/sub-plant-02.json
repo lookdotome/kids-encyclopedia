@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第一关：寻根问祖——谁是本土起源，谁是远洋来客？",
       "instruction": "把原产中国或亚非大陆的古老谷物，和从遥远美洲漂洋过海来到中国的主粮分别归仓吧！",
-      "audio": "audio/lab-plant-02-st1.mp3",
+      "audio": "audio/lab-plant-02-st1.m4a",
       "buckets": [
         {
           "id": "oldworld",
@@ -79,7 +79,7 @@
       "type": "classify",
       "title": "第二关：地上稻麦穗 vs 地下块茎与野草亲戚",
       "instruction": "分辨一下：哪些是我们收割地上金黄谷穗吃籽粒的禾本科主粮，哪些是吃地下块茎或还没驯化的野生亲戚？",
-      "audio": "audio/lab-plant-02-st2.mp3",
+      "audio": "audio/lab-plant-02-st2.m4a",
       "buckets": [
         {
           "id": "grain",

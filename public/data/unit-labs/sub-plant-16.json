@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第一关：食虫植物 vs 寄生植物",
       "instruction": "茅膏菜和猪笼草会捕捉小昆虫补充营养；槲寄生、菟丝子和野菰则靠寄生在别的植物身上吸收养料。把它们分别放进对应的篮子吧！",
-      "audio": "audio/lab-plant-16-st1.mp3",
+      "audio": "audio/lab-plant-16-st1.m4a",
       "buckets": [
         {
           "id": "carnivore",
@@ -61,7 +61,7 @@
       "type": "classify",
       "title": "第二关：真实有毒或有害物种 vs 科学证实不存在的传说",
       "instruction": "箭毒木、毒芹和红海束毛藻在自然界真实存在，需要远离或防范；原书记载的“吃人树奠柏”和“食人帮凶日轮花”已被现代植物学证实只是传说。把它们分开吧！",
-      "audio": "audio/lab-plant-16-st2.mp3",
+      "audio": "audio/lab-plant-16-st2.m4a",
       "buckets": [
         {
           "id": "real_hazard",

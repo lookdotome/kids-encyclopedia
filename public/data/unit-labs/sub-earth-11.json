@@ -10,7 +10,7 @@
       "type": "sequence",
       "title": "第 1 关：跟着一滴小水滴，按顺序走完“海陆水分大循环”！",
       "instruction": "把下面 4 个水循环核心驿站按**从大海出发再重返大海的先后顺序**依次点亮吧！",
-      "audio": "audio/lab-earth-11-st1.mp3",
+      "audio": "audio/lab-earth-11-st1.m4a",
       "steps": [
         {
           "id": "wc1",
@@ -34,16 +34,16 @@
         }
       ],
       "successText": "全对啦！太阳蒸发 → 大气输送 → 陆地降水 → 江河地下回流大海，这就是让地球生生不息的水循环！",
-      "successAudio": "audio/lab-earth-11-st1-ok.mp3",
+      "successAudio": "audio/lab-earth-11-st1-ok.m4a",
       "wrongHint": "跟着小水滴走：太阳照海蒸发 → 气流运水汽进陆地 → 遇冷凝结降落雨雪 → 顺着江河地下流回大海！",
-      "wrongAudio": "audio/lab-earth-11-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-earth-11-st1-wrong.m4a"
     },
     {
       "id": "st-water-types",
       "type": "classify",
       "title": "第 2 关：地球水世界分类！“海洋与冰雪水库” vs “陆地液态水宝藏”",
       "instruction": "把下面 6 种地球上的水，分别放进「咸水海洋 / 固体冰雪水库」和「陆地江河湖泉 / 地下水」两个档案盒吧！",
-      "audio": "audio/lab-earth-11-st2.mp3",
+      "audio": "audio/lab-earth-11-st2.m4a",
       "buckets": [
         {
           "id": "marine_ice",
@@ -101,9 +101,9 @@
         }
       ],
       "successText": "太棒了！你已经把地球上天上、陆地、地下、海洋和冰川里的水全部摸透啦！",
-      "successAudio": "audio/lab-earth-11-st2-ok.mp3",
+      "successAudio": "audio/lab-earth-11-st2-ok.m4a",
       "wrongHint": "分一分：海洋、冰川、冰山归入海洋与固体冰雪水库；长江河流、地下水、名泉归入陆地液态水宝藏！",
-      "wrongAudio": "audio/lab-earth-11-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-earth-11-st2-wrong.m4a"
     }
   ]
 }

@@ -10,7 +10,7 @@
       "type": "sequence",
       "title": "第 1 关：一滴小雨点的“百万倍成长旅行”",
       "instruction": "把下面 4 个自然步骤按**先后顺序**依次点亮，看看大海里的水是怎么变成雨滴落回大地的！",
-      "audio": "audio/lab-earth-07-st1.mp3",
+      "audio": "audio/lab-earth-07-st1.m4a",
       "steps": [
         {
           "id": "rc1",
@@ -34,16 +34,16 @@
         }
       ],
       "successText": "全对啦！蒸发升空 → 遇冷凝云 → 碰并长大百万倍 → 降落成雨，你已经完全掌握降雨密码！",
-      "successAudio": "audio/lab-earth-07-st1-ok.mp3",
+      "successAudio": "audio/lab-earth-07-st1-ok.m4a",
       "wrongHint": "按先后顺序排：阳光蒸发 → 高空成云 → 云滴碰撞合并长大百万倍 → 气流托不住下雨！",
-      "wrongAudio": "audio/lab-earth-07-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-earth-07-st1-wrong.m4a"
     },
     {
       "id": "st-pretty-vs-severe",
       "type": "classify",
       "title": "第 2 关：诗意温柔气象 vs 须严防的灾害天气",
       "instruction": "把下面 6 种天气现象分别放进「温柔诗意的天空奇观」和「需拉响预警的灾害天气」两个气象栏吧！",
-      "audio": "audio/lab-earth-07-st2.mp3",
+      "audio": "audio/lab-earth-07-st2.m4a",
       "buckets": [
         {
           "id": "pretty",
@@ -101,9 +101,9 @@
         }
       ],
       "successText": "太棒了！你既能欣赏天空的光学魔法，也牢记了灾害天气的科学防灾常识！",
-      "successAudio": "audio/lab-earth-07-st2-ok.mp3",
+      "successAudio": "audio/lab-earth-07-st2-ok.m4a",
       "wrongHint": "分一分：彩虹、晚霞、露珠是温柔诗意奇观；冰雹、龙卷风和台风是必须做好防护的灾害天气！",
-      "wrongAudio": "audio/lab-earth-07-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-earth-07-st2-wrong.m4a"
     }
   ]
 }

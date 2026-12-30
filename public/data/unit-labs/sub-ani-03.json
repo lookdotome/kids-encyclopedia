@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第 1 关：已灭绝化石明星，还是现存“活化石”？",
       "instruction": "把下面 6 种古老动物送进「已灭绝的古生物」和「活到今天的活化石」两个档案盒。",
-      "audio": "audio/lab-ani-03-st1.mp3",
+      "audio": "audio/lab-ani-03-st1.m4a",
       "buckets": [
         {
           "id": "extinct",
@@ -68,16 +68,16 @@
         }
       ],
       "successText": "分对了！三叶虫、大型恐龙和猛犸象早已灭绝；鲎、鹦鹉螺和矛尾鱼都是活到今天的珍贵“活化石”。",
-      "successAudio": "audio/lab-ani-03-st1-ok.mp3",
+      "successAudio": "audio/lab-ani-03-st1-ok.m4a",
       "wrongHint": "想想哪些只能从化石里见到（三叶虫、大型恐龙、猛犸象），哪些今天还在海里游（鲎、鹦鹉螺、矛尾鱼）。",
-      "wrongAudio": "audio/lab-ani-03-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-ani-03-st1-wrong.m4a"
     },
     {
       "id": "st-land-or-sky-water",
       "type": "classify",
       "title": "第 2 关：水中原始生物，还是陆空古老奇兽？",
       "instruction": "把下面 4 种古老动物送进「水中原始生物」和「陆地与天空奇兽」两个档案盒。",
-      "audio": "audio/lab-ani-03-st2.mp3",
+      "audio": "audio/lab-ani-03-st2.m4a",
       "buckets": [
         {
           "id": "water",
@@ -121,9 +121,9 @@
         }
       ],
       "successText": "太棒了！文昌鱼和甲胄鱼是水中原始生物；始祖鸟和鸭嘴兽是陆空奇特的古老动物代表。",
-      "successAudio": "audio/lab-ani-03-st2-ok.mp3",
+      "successAudio": "audio/lab-ani-03-st2-ok.m4a",
       "wrongHint": "文昌鱼和甲胄鱼生活在水里；始祖鸟和鸭嘴兽属于陆空奇兽。",
-      "wrongAudio": "audio/lab-ani-03-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-ani-03-st2-wrong.m4a"
     }
   ]
 }

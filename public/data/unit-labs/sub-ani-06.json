@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第 1 关：伪装隐身派，还是化学/烟幕反击派？",
       "instruction": "把下面 6 种动物送进「伪装隐身高手」和「烟幕与化学反击」两个档案盒。",
-      "audio": "audio/lab-ani-06-st1.mp3",
+      "audio": "audio/lab-ani-06-st1.m4a",
       "buckets": [
         {
           "id": "camo",
@@ -68,16 +68,16 @@
         }
       ],
       "successText": "太厉害了！比目鱼、竹节虫和雷鸟靠伪装隐身；乌贼、金凤蝶幼虫和臭鼬靠烟幕与化学气味退敌。",
-      "successAudio": "audio/lab-ani-06-st1-ok.mp3",
+      "successAudio": "audio/lab-ani-06-st1-ok.m4a",
       "wrongHint": "想想谁靠长得像环境来藏身（比目鱼、竹节虫、雷鸟），谁靠喷墨或放臭味击退敌人（乌贼、金凤蝶幼虫、臭鼬）。",
-      "wrongAudio": "audio/lab-ani-06-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-ani-06-st1-wrong.m4a"
     },
     {
       "id": "st-sea-or-land-def",
       "type": "classify",
       "title": "第 2 关：海洋分身滑翔派，还是陆地盔甲铁球派？",
       "instruction": "把下面 4 种动物送进「海洋奇招逃生」和「陆地缩团护身」两个档案盒。",
-      "audio": "audio/lab-ani-06-st2.mp3",
+      "audio": "audio/lab-ani-06-st2.m4a",
       "buckets": [
         {
           "id": "sea",
@@ -121,9 +121,9 @@
         }
       ],
       "successText": "全对啦！海参抛肠、飞鱼滑翔是海洋逃生绝招；穿山甲硬鳞、刺猬钢针是陆地缩团护身法宝。",
-      "successAudio": "audio/lab-ani-06-st2-ok.mp3",
+      "successAudio": "audio/lab-ani-06-st2-ok.m4a",
       "wrongHint": "海参和飞鱼生活在海洋里；穿山甲和刺猬生活在陆地上，遇险会缩成一团。",
-      "wrongAudio": "audio/lab-ani-06-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-ani-06-st2-wrong.m4a"
     }
   ]
 }

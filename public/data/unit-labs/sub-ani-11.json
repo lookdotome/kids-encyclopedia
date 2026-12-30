@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第 1 关：随季节冬眠夏眠，还是每天白天爱打盹？",
       "instruction": "把下面 4 种贪睡动物送进「随季节蛰伏冬眠」和「每天昼伏夜出爱打盹」两个档案盒。",
-      "audio": "audio/lab-ani-11-st1.mp3",
+      "audio": "audio/lab-ani-11-st1.m4a",
       "buckets": [
         {
           "id": "season",
@@ -54,16 +54,16 @@
         }
       ],
       "successText": "分对了！蜗牛和睡鼠靠漫长的冬眠或夏眠度过恶劣季节；树懒和懒猴则是每天白天都在树上睡大觉。",
-      "successAudio": "audio/lab-ani-11-st1-ok.mp3",
+      "successAudio": "audio/lab-ani-11-st1-ok.m4a",
       "wrongHint": "蜗牛和睡鼠是随季节长期冬眠或夏眠的；树懒和懒猴生活在温暖森林里，白天爱睡觉、夜里觅食。",
-      "wrongAudio": "audio/lab-ani-11-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-ani-11-st1-wrong.m4a"
     },
     {
       "id": "st-cave-or-hang",
       "type": "classify",
       "title": "第 2 关：钻洞潜泥过冬，还是倒挂高处、贴着树皮睡？",
       "instruction": "把下面 4 种动物送进「钻洞或潜入泥底」和「高处倒挂或贴树皮」两个档案盒。",
-      "audio": "audio/lab-ani-11-st2.mp3",
+      "audio": "audio/lab-ani-11-st2.m4a",
       "buckets": [
         {
           "id": "cave-mud",
@@ -107,9 +107,9 @@
         }
       ],
       "successText": "太棒了！黑熊钻树洞岩洞、泥鳅钻水底淤泥；蝙蝠倒挂高处、夜鹰伏贴树干，各有各的安心睡法。",
-      "successAudio": "audio/lab-ani-11-st2-ok.mp3",
+      "successAudio": "audio/lab-ani-11-st2-ok.m4a",
       "wrongHint": "黑熊躲树洞岩洞、泥鳅钻水底淤泥；蝙蝠倒挂屋檐树枝，夜鹰伏贴在树干上休息。",
-      "wrongAudio": "audio/lab-ani-11-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-ani-11-st2-wrong.m4a"
     }
   ]
 }

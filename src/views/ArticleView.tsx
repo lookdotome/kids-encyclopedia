@@ -60,6 +60,7 @@ export const ArticleView: React.FC<Props> = ({
   const [prefetched, setPrefetched] = useState<Record<string, ArticleData>>({});
   const touchStartX = useRef<number | null>(null);
   const flipTimerRef = useRef<number | null>(null);
+  const turningRef = useRef(false);
 
   // Pre-fetch adjacent articles so 3D dual-face realistic page flip starts on frame 1 with 0 delay!
   useEffect(() => {
@@ -69,9 +70,12 @@ export const ArticleView: React.FC<Props> = ({
       const file = e.articleFile || `data/articles/${e.id}.json`;
       if (prefetched[e.id]) return;
       fetch(`./${file}`)
-        .then((r) => r.json())
+        .then((r) => {
+          if (!r.ok) throw new Error(`HTTP ${r.status}`);
+          return r.json();
+        })
         .then((d: ArticleData) => {
-          if (!alive) return;
+          if (!alive || !d || !Array.isArray(d.sections)) return;
           setPrefetched((prev) => ({ ...prev, [e.id]: d }));
           const imgSrc = d.heroImage?.src || d.heroIllustration;
           if (imgSrc) {
@@ -111,14 +115,19 @@ export const ArticleView: React.FC<Props> = ({
 
   const triggerTurnPage = async (dir: 'next' | 'prev', target: TocEntry | null) => {
     const file = target?.articleFile || (target?.status === 'ready' ? `data/articles/${target.id}.json` : undefined);
-    if (!target || !file || flip) return;
+    if (!target || !file || flip || turningRef.current) return;
+    turningRef.current = true;
     stopAudio();
     let targetArt = prefetched[target.id];
     if (!targetArt) {
       try {
         const res = await fetch(`./${file}`);
-        targetArt = await res.json();
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const parsed: ArticleData = await res.json();
+        if (!parsed || !Array.isArray(parsed.sections)) throw new Error('Invalid article payload');
+        targetArt = parsed;
       } catch {
+        turningRef.current = false;
         onNavigateEntry(target);
         return;
       }
@@ -126,9 +135,11 @@ export const ArticleView: React.FC<Props> = ({
     const targetIdx = dir === 'next' ? entryIndex + 1 : entryIndex - 1;
     playPageRustle();
     setFlip({ dir, targetEntry: target, targetArticle: targetArt, targetIndex: targetIdx });
+    if (flipTimerRef.current) window.clearTimeout(flipTimerRef.current);
     flipTimerRef.current = window.setTimeout(() => {
       onNavigateEntry(target, targetArt);
       setFlip(null);
+      turningRef.current = false;
     }, 620);
   };
 

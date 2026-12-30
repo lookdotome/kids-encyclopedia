@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第 1 关：与水相伴的名城，还是布局独特的都城？",
       "instruction": "把下面 6 座名城送进「与水相伴的名城」和「布局独特的都城」两个档案盒。",
-      "audio": "audio/lab-geo-09-st1.mp3",
+      "audio": "audio/lab-geo-09-st1.m4a",
       "buckets": [
         {
           "id": "water",
@@ -68,16 +68,16 @@
         }
       ],
       "successText": "分对了！威尼斯、斯德哥尔摩和巴拿马城与水紧密相连；北京、巴西利亚和堪培拉都以独特的城市布局闻名。",
-      "successAudio": "audio/lab-geo-09-st1-ok.mp3",
+      "successAudio": "audio/lab-geo-09-st1-ok.m4a",
       "wrongHint": "威尼斯、斯德哥尔摩和巴拿马城属于与水相伴的名城；北京、巴西利亚和堪培拉属于布局独特的都城。",
-      "wrongAudio": "audio/lab-geo-09-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-geo-09-st1-wrong.m4a"
     },
     {
       "id": "st-art-or-ancient",
       "type": "classify",
       "title": "第 2 关：艺术文化名城，还是千年古迹之城？",
       "instruction": "把下面 4 座名城送进「艺术文化名城」和「千年古迹之城」两个档案盒。",
-      "audio": "audio/lab-geo-09-st2.mp3",
+      "audio": "audio/lab-geo-09-st2.m4a",
       "buckets": [
         {
           "id": "culture",
@@ -121,9 +121,9 @@
         }
       ],
       "successText": "分对了！巴黎和维也纳是艺术文化名城；开罗和罗马是千年古迹之城。",
-      "successAudio": "audio/lab-geo-09-st2-ok.mp3",
+      "successAudio": "audio/lab-geo-09-st2-ok.m4a",
       "wrongHint": "巴黎和维也纳属于艺术文化名城；开罗和罗马属于千年古迹之城。",
-      "wrongAudio": "audio/lab-geo-09-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-geo-09-st2-wrong.m4a"
     }
   ]
 }

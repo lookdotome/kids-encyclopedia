@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第一关：中国珍稀植物 vs 国外珍稀植物",
       "instruction": "水杉、望天树、珙桐和金花茶都是我国珍贵的代表植物；王莲来自南美洲，百岁兰来自非洲西南部，海椰子来自塞舌尔群岛。把它们送进对应的篮子吧！",
-      "audio": "audio/lab-plant-14-st1.mp3",
+      "audio": "audio/lab-plant-14-st1.m4a",
       "buckets": [
         {
           "id": "china",
@@ -73,7 +73,7 @@
       "type": "classify",
       "title": "第二关：以奇特叶片或花果闻名 vs 以古老或坚硬树干闻名",
       "instruction": "王莲巨叶浮水、百岁兰一生一对叶、海椰子巨果、珙桐像白鸽、金花茶开金花；水杉、桫椤是古老活化石，望天树高入云霄，蚬木硬如钢铁。把下面6种分分类吧！",
-      "audio": "audio/lab-plant-14-st2.mp3",
+      "audio": "audio/lab-plant-14-st2.m4a",
       "buckets": [
         {
           "id": "leaf_flower",

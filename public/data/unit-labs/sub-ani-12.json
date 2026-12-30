@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第 1 关：陆地河岸拍档，还是海洋湖沼拍档？",
       "instruction": "把下面 4 组动物好搭档送进「陆地与河岸拍档」和「海洋与淡水拍档」两个档案盒。",
-      "audio": "audio/lab-ani-12-st1.mp3",
+      "audio": "audio/lab-ani-12-st1.m4a",
       "buckets": [
         {
           "id": "land",
@@ -59,7 +59,7 @@
       "type": "classify",
       "title": "第 2 关：清洁与警戒搭档，还是互借家园与消化搭档？",
       "instruction": "分辨下面 4 组拍档的合作秘密，送进对应的档案盒！",
-      "audio": "audio/lab-ani-12-st2.mp3",
+      "audio": "audio/lab-ani-12-st2.m4a",
       "buckets": [
         {
           "id": "guard",

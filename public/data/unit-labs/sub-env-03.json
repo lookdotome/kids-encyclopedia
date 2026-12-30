@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第 1 关：污染来自哪里",
       "instruction": "先点选一张卡片，再点对应的篮子，分清它主要属于哪一类污染。",
-      "audio": "audio/lab-env-03-st1.mp3",
+      "audio": "audio/lab-env-03-st1.m4a",
       "buckets": [
         {
           "id": "water",
@@ -73,16 +73,16 @@
         }
       ],
       "successText": "全部分类正确！水、空气和土壤都会被污染，保护它们就是保护生命。",
-      "successAudio": "audio/lab-env-03-st1-ok.mp3",
+      "successAudio": "audio/lab-env-03-st1-ok.m4a",
       "wrongHint": "再想一想：这种污染主要进入了水、空气，还是土壤？",
-      "wrongAudio": "audio/lab-env-03-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-env-03-st1-wrong.m4a"
     },
     {
       "id": "st-acid",
       "type": "sequence",
       "title": "第 2 关：酸雨是怎样落下来的",
       "instruction": "按原书第 19 到 20 页的顺序，依次点选酸雨形成的过程。",
-      "audio": "audio/lab-env-03-st2.mp3",
+      "audio": "audio/lab-env-03-st2.m4a",
       "steps": [
         {
           "id": "emit",
@@ -106,16 +106,16 @@
         }
       ],
       "successText": "顺序正确！酸性气体经过云内成雨和云下冲刷，最后变成酸雨落到地面。",
-      "successAudio": "audio/lab-env-03-st2-ok.mp3",
+      "successAudio": "audio/lab-env-03-st2-ok.m4a",
       "wrongHint": "再检查一下：先有排放，再在云里成雨，然后下降时冲刷，最后落到地面。",
-      "wrongAudio": "audio/lab-env-03-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-env-03-st2-wrong.m4a"
     },
     {
       "id": "st-forest",
       "type": "classify",
       "title": "第 3 关：森林能不能挡住洪水",
       "instruction": "对照 1975 年河南暴雨的例子，把四座水库分到“上游森林少”或“上游森林多”。",
-      "audio": "audio/lab-env-03-st3.mp3",
+      "audio": "audio/lab-env-03-st3.m4a",
       "buckets": [
         {
           "id": "few",
@@ -159,11 +159,11 @@
         }
       ],
       "successText": "分对了！森林能截留雨水、滞缓洪水，植树造林是保护土地的重要办法。",
-      "successAudio": "audio/lab-env-03-st3-ok.mp3",
+      "successAudio": "audio/lab-env-03-st3-ok.m4a",
       "wrongHint": "想想原书的对比：上游森林少的水库崩塌了，森林覆盖率高的水库保全了。",
-      "wrongAudio": "audio/lab-env-03-st3-wrong.mp3"
+      "wrongAudio": "audio/lab-env-03-st3-wrong.m4a"
     }
   ],
   "victoryText": "太棒了！你已经复习了大自然的报复这一单元，获得环境保护小卫士徽章！",
-  "victoryAudio": "audio/lab-env-03-victory.mp3"
+  "victoryAudio": "audio/lab-env-03-victory.m4a"
 }

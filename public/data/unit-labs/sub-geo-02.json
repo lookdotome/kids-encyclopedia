@@ -10,7 +10,7 @@
       "type": "sequence",
       "title": "第 1 关：从云端跳到地球最低谷！把四大名湖按“湖面海拔从最高到最低”排排队",
       "instruction": "把下面 4 座世界之最名湖，按照**湖面海拔高度从最高到最低**的顺序依次点亮吧！",
-      "audio": "audio/lab-geo-02-st1.mp3",
+      "audio": "audio/lab-geo-02-st1.m4a",
       "steps": [
         {
           "id": "el1",
@@ -34,16 +34,16 @@
         }
       ],
       "successText": "太稳了！纳木错（4718 米）→ 的的喀喀湖（3812 米）→ 白头山天池（2200 米）→ 死海（-430 米），高低落差超 5000 米全记牢！",
-      "successAudio": "audio/lab-geo-02-st1-ok.mp3",
+      "successAudio": "audio/lab-geo-02-st1-ok.m4a",
       "wrongHint": "记住海拔顺序：纳木错（4718 米）→ 的的喀喀湖（3812 米）→ 白头山天池（2200 米）→ 死海（低于海平面约 430 米）！",
-      "wrongAudio": "audio/lab-geo-02-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-geo-02-st1-wrong.m4a"
     },
     {
       "id": "st-fresh-vs-special-lakes",
       "type": "classify",
       "title": "第 2 关：清甜淡水湖 vs 咸水/地质奇湖大分类！",
       "instruction": "把下面 6 座世界名湖，准确放进「世界著名淡水湖」和「咸水湖与地质奇湖（沸湖/沥青湖）」两个探险档案盒！",
-      "audio": "audio/lab-geo-02-st2.mp3",
+      "audio": "audio/lab-geo-02-st2.m4a",
       "buckets": [
         {
           "id": "fresh",
@@ -101,9 +101,9 @@
         }
       ],
       "successText": "满分通关！淡水湖、咸水湖和地质奇湖你一眼就能辨明，恭喜荣获“百湖奇观大探险家”勋章！",
-      "successAudio": "audio/lab-geo-02-st2-ok.mp3",
+      "successAudio": "audio/lab-geo-02-st2-ok.m4a",
       "wrongHint": "分一分：贝加尔湖、北美五大湖、镜泊湖是淡水湖；里海、青海湖是咸水湖，沥青湖是地质奇湖！",
-      "wrongAudio": "audio/lab-geo-02-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-geo-02-st2-wrong.m4a"
     }
   ]
 }

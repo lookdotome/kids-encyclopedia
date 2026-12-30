@@ -10,7 +10,7 @@
       "type": "sequence",
       "title": "第 1 关：世界名海咸度大比拼！按海水含盐度从“最咸”到“最淡”排排队",
       "instruction": "把下面 4 片个性十足的名海，按照**表层海水含盐度从最高（最咸）到最低（最淡）**的顺序依次点亮吧！",
-      "audio": "audio/lab-geo-01-st1.mp3",
+      "audio": "audio/lab-geo-01-st1.m4a",
       "steps": [
         {
           "id": "sl1",
@@ -34,16 +34,16 @@
         }
       ],
       "successText": "太准啦！红海（最咸）→ 珊瑚海（正常）→ 亚速海（偏淡）→ 波罗的海（最淡），你完全掌握了海洋咸度密码！",
-      "successAudio": "audio/lab-geo-01-st1-ok.mp3",
+      "successAudio": "audio/lab-geo-01-st1-ok.m4a",
       "wrongHint": "按含盐度从高到低排：红海（41‰+）→ 珊瑚海（约 35‰）→ 亚速海（9‰–11‰）→ 波罗的海（7‰–8‰）！",
-      "wrongAudio": "audio/lab-geo-01-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-geo-01-st1-wrong.m4a"
     },
     {
       "id": "st-bays-vs-straits",
       "type": "classify",
       "title": "第 2 关：海湾 vs 海峡大分类！分清“怀抱大洋的海湾”与“咽喉通道的海峡”",
       "instruction": "把下面 6 处享誉世界的海洋地理奇观，准确放进「世界著名大海湾」和「世界著名咽喉海峡」两个航海档案盒！",
-      "audio": "audio/lab-geo-01-st2.mp3",
+      "audio": "audio/lab-geo-01-st2.m4a",
       "buckets": [
         {
           "id": "bay",
@@ -101,9 +101,9 @@
         }
       ],
       "successText": "航线全绿！海湾与海峡的地理之最你统统拿捏，恭喜荣获“七海航海大舰长”勋章！",
-      "successAudio": "audio/lab-geo-01-st2-ok.mp3",
+      "successAudio": "audio/lab-geo-01-st2-ok.m4a",
       "wrongHint": "看清名字与形态：孟加拉湾、墨西哥湾、波斯湾是大海湾；马六甲、白令、直布罗陀是连通海域的咽喉海峡！",
-      "wrongAudio": "audio/lab-geo-01-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-geo-01-st2-wrong.m4a"
     }
   ]
 }

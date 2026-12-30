@@ -10,7 +10,7 @@
       "type": "sequence",
       "title": "第 1 关：一个农历月的月相变身秀",
       "instruction": "从农历初一到月底，按时间先后依次点亮下面 4 个经典月相吧！",
-      "audio": "audio/lab-uni-06-st1.mp3",
+      "audio": "audio/lab-uni-06-st1.m4a",
       "steps": [
         {
           "id": "m1",
@@ -34,16 +34,16 @@
         }
       ],
       "successText": "太棒了！新月 → 上弦月 → 满月 → 下弦月，这就是 29.53 天一个朔望月的奇妙循环！",
-      "successAudio": "audio/lab-uni-06-st1-ok.mp3",
+      "successAudio": "audio/lab-uni-06-st1-ok.m4a",
       "wrongHint": "记住一个月的月相顺序：初一新月 → 初八上弦 → 十五满月 → 下半月下弦！",
-      "wrongAudio": "audio/lab-uni-06-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-uni-06-st1-wrong.m4a"
     },
     {
       "id": "st-calendars",
       "type": "classify",
       "title": "第 2 关：天文现象与历法归位赛",
       "instruction": "把下面 6 个天文与历法知识分进「跟月亮有关（阴/月相）」和「跟太阳有关（阳/四季）」两个宝箱！",
-      "audio": "audio/lab-uni-06-st2.mp3",
+      "audio": "audio/lab-uni-06-st2.m4a",
       "buckets": [
         {
           "id": "moon",
@@ -101,9 +101,9 @@
         }
       ],
       "successText": "全对通关！你已经彻底分清了太阳回归年和月亮朔望月，成为小小天文历法博士啦！",
-      "successAudio": "audio/lab-uni-06-st2-ok.mp3",
+      "successAudio": "audio/lab-uni-06-st2-ok.m4a",
       "wrongHint": "想想看：潮汐、月食、纯阴历看月亮；公历、二十四节气、黄道看太阳！",
-      "wrongAudio": "audio/lab-uni-06-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-uni-06-st2-wrong.m4a"
     }
   ]
 }

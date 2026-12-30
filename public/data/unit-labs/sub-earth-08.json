@@ -10,7 +10,7 @@
       "type": "sequence",
       "title": "第 1 关：海底地震怎样一步步掀起“30 米巨浪海啸”？",
       "instruction": "把下面 4 个环节按**先后发生顺序**依次点亮，看懂海啸的诞生与人类抢跑预警的秘密！",
-      "audio": "audio/lab-earth-08-st1.mp3",
+      "audio": "audio/lab-earth-08-st1.m4a",
       "steps": [
         {
           "id": "ts1",
@@ -34,16 +34,16 @@
         }
       ],
       "successText": "全对啦！海底强震 → 地震波抢跑预警 → 深海高速奔袭 → 浅岸竖起水墙，科学预警能救下千万人！",
-      "successAudio": "audio/lab-earth-08-st1-ok.mp3",
+      "successAudio": "audio/lab-earth-08-st1-ok.m4a",
       "wrongHint": "按先后顺序排：海底强震错动 → 地震波先到触发预警 → 深海高速传播 → 抵达浅海堆成巨浪！",
-      "wrongAudio": "audio/lab-earth-08-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-earth-08-st1-wrong.m4a"
     },
     {
       "id": "st-internal-vs-slope",
       "type": "classify",
       "title": "第 2 关：地球内部动力灾害 vs 高山陡坡重力灾害",
       "instruction": "把下面 6 种大地灾害分别放进「来自地球内部力量的灾害」和「高山陡坡重力/气象灾害」两个防灾档案盒吧！",
-      "audio": "audio/lab-earth-08-st2.mp3",
+      "audio": "audio/lab-earth-08-st2.m4a",
       "buckets": [
         {
           "id": "internal",
@@ -101,9 +101,9 @@
         }
       ],
       "successText": "太棒了！你已经分清了地球内部与山坡重力灾害，并牢记了每一条救命防灾口诀！",
-      "successAudio": "audio/lab-earth-08-st2-ok.mp3",
+      "successAudio": "audio/lab-earth-08-st2-ok.m4a",
       "wrongHint": "分一分：地震、火山、海底地震海啸源于地球内部力量；泥石流、山崩滑坡、高山雪崩是山坡重力灾害！",
-      "wrongAudio": "audio/lab-earth-08-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-earth-08-st2-wrong.m4a"
     }
   ]
 }

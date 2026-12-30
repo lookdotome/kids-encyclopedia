@@ -10,7 +10,7 @@
       "type": "sequence",
       "title": "第 1 关：一条准确的天气预报是怎么“炼”成的？",
       "instruction": "把下面 4 个气象预报关键步骤按**从观测到发布的先后顺序**依次点亮，当一回专业预报员吧！",
-      "audio": "audio/lab-earth-10-st1.mp3",
+      "audio": "audio/lab-earth-10-st1.m4a",
       "steps": [
         {
           "id": "fc1",
@@ -34,16 +34,16 @@
         }
       ],
       "successText": "全对啦！全球同步观测 → 监视网极速汇聚 → 绘制分析天气图 → 雷达计算机推演发布，风云真的可测！",
-      "successAudio": "audio/lab-earth-10-st1-ok.mp3",
+      "successAudio": "audio/lab-earth-10-st1-ok.m4a",
       "wrongHint": "按先后顺序排：全球同步观测 → 监视网汇总传输 → 填图画等压线锋面 → 结合雷达计算发布预报！",
-      "wrongAudio": "audio/lab-earth-10-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-earth-10-st1-wrong.m4a"
     },
     {
       "id": "st-rain-vs-clear",
       "type": "classify",
       "title": "第 2 关：预报员火眼金睛！谁爱“招云唤雨”？谁爱“阳光放晴”？",
       "instruction": "把下面 6 个常见天气系统，准确放进「气流上升·多阴雨大风」和「气流下沉·多晴朗少雨」两个预报档案盒吧！",
-      "audio": "audio/lab-earth-10-st2.mp3",
+      "audio": "audio/lab-earth-10-st2.m4a",
       "buckets": [
         {
           "id": "rainy",
@@ -101,9 +101,9 @@
         }
       ],
       "successText": "太棒了！你已经彻底掌握了气象台看懂风云阴晴的底层密码！",
-      "successAudio": "audio/lab-earth-10-st2-ok.mp3",
+      "successAudio": "audio/lab-earth-10-st2-ok.m4a",
       "wrongHint": "记口诀：气旋、低压槽、锋面空气上升易成云下雨；反气旋、高压脊、副热带高压空气下沉多晴好！",
-      "wrongAudio": "audio/lab-earth-10-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-earth-10-st2-wrong.m4a"
     }
   ]
 }

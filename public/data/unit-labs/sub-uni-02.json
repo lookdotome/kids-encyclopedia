@@ -10,7 +10,7 @@
       "type": "sequence",
       "title": "第 1 关：太阳的一生排排看",
       "instruction": "一颗像太阳一样的恒星会经历怎样的生命旅程？按先后顺序依次点亮这 4 个阶段！",
-      "audio": "audio/lab-uni-02-st1.mp3",
+      "audio": "audio/lab-uni-02-st1.m4a",
       "steps": [
         {
           "id": "sl1",
@@ -34,16 +34,16 @@
         }
       ],
       "successText": "完全正确！幼年期星云收缩 → 壮年主序星 → 晚年红巨星 → 压缩成白矮星，这就是像太阳一样恒星的一生！",
-      "successAudio": "audio/lab-uni-02-st1-ok.mp3",
+      "successAudio": "audio/lab-uni-02-st1-ok.m4a",
       "wrongHint": "记住恒星的成长顺序：星云诞生 → 主序星 → 红巨星 → 白矮星。",
-      "wrongAudio": "audio/lab-uni-02-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-uni-02-st1-wrong.m4a"
     },
     {
       "id": "st-glow",
       "type": "classify",
       "title": "第 2 关：谁会自己发光？",
       "instruction": "把下面 6 位太空成员分进「自己会发光的恒星家族」和「自身不发光的天体」两个篮子里！",
-      "audio": "audio/lab-uni-02-st2.mp3",
+      "audio": "audio/lab-uni-02-st2.m4a",
       "buckets": [
         {
           "id": "self",
@@ -101,11 +101,11 @@
         }
       ],
       "successText": "太棒了！你一眼就能分清自己发光的恒星家族和借光闪亮的行星、卫星、彗星！",
-      "successAudio": "audio/lab-uni-02-st2-ok.mp3",
+      "successAudio": "audio/lab-uni-02-st2-ok.m4a",
       "wrongHint": "想一想：太阳、变星、中子星是恒星，而行星、卫星和彗星自己都不会发光哦！",
-      "wrongAudio": "audio/lab-uni-02-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-uni-02-st2-wrong.m4a"
     }
   ],
   "victoryText": "恭喜通关！你成功拿到恒星演化小博士徽章，彻底读懂了千姿百态的星空世界！",
-  "victoryAudio": "audio/lab-uni-02-victory.mp3"
+  "victoryAudio": "audio/lab-uni-02-victory.m4a"
 }

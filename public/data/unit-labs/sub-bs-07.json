@@ -9,7 +9,7 @@
       "id": "st1",
       "type": "classify",
       "prompt": "第一关：中枢指挥部 vs 前线感官哨兵：把下面 6 个结构分到正确阵营：哪些属于“中枢神经指挥部”，哪些属于“前线感觉器官”？",
-      "audio": "audio/lab-bs-07-st1.mp3",
+      "audio": "audio/lab-bs-07-st1.m4a",
       "buckets": [
         {
           "id": "cns",
@@ -61,15 +61,15 @@
         }
       ],
       "feedbackOk": "太棒了！脑和脊髓组成中枢神经系统这个“总司令部”，眼、耳、舌、鼻则是收集外界消息的前线感觉器官！",
-      "audioOk": "audio/lab-bs-07-st1-ok.mp3",
+      "audioOk": "audio/lab-bs-07-st1-ok.m4a",
       "feedbackWrong": "再想想哦：藏在颅腔和脊柱里的脑与脊髓是“中枢指挥部”，负责看、听、尝、闻的是“前线感觉器官”。",
-      "audioWrong": "audio/lab-bs-07-st1-wrong.mp3"
+      "audioWrong": "audio/lab-bs-07-st1-wrong.m4a"
     },
     {
       "id": "st2",
       "type": "classify",
       "prompt": "第二关：物理信号 vs 化学分子信号：四大感官收到的外界信息各不一样：哪些感受光波和声波等“物理信号”，哪些感受溶解的“化学分子”？",
-      "audio": "audio/lab-bs-07-st2.mp3",
+      "audio": "audio/lab-bs-07-st2.m4a",
       "buckets": [
         {
           "id": "phys",
@@ -109,9 +109,9 @@
         }
       ],
       "feedbackOk": "全对啦！眼睛接收光波、耳朵接收声波振动（物理信号）；舌头味蕾和鼻腔嗅粘膜靠溶解在唾液或粘液里的化学分子辨味闻香！",
-      "audioOk": "audio/lab-bs-07-st2-ok.mp3",
+      "audioOk": "audio/lab-bs-07-st2-ok.m4a",
       "feedbackWrong": "提示一下：光线和声音振动属于物理信号，食物滋味和空气香味则来自微小的化学分子哦！",
-      "audioWrong": "audio/lab-bs-07-st2-wrong.mp3"
+      "audioWrong": "audio/lab-bs-07-st2-wrong.m4a"
     }
   ],
   "categoryId": "cat-body-struct"

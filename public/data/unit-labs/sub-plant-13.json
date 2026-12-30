@@ -10,7 +10,7 @@
       "type": "classify",
       "title": "第 1 关：住在水里，还是长在陆地上？",
       "instruction": "把下面 4 种植物送进「漂在水中」和「长在陆地」两个档案盒。",
-      "audio": "audio/lab-pl-13-st1.mp3",
+      "audio": "audio/lab-pl-13-st1.m4a",
       "buckets": [
         {
           "id": "water",
@@ -54,16 +54,16 @@
         }
       ],
       "successText": "分对了！水葫芦漂在水中净化污水；木槿、榆和黄杨长在陆地上。",
-      "successAudio": "audio/lab-pl-13-st1-ok.mp3",
+      "successAudio": "audio/lab-pl-13-st1-ok.m4a",
       "wrongHint": "水葫芦是漂浮草本；木槿、榆和黄杨都长在陆地上。",
-      "wrongAudio": "audio/lab-pl-13-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-pl-13-st1-wrong.m4a"
     },
     {
       "id": "st-skill",
       "type": "classify",
       "title": "第 2 关：降低噪声，还是监测污染？",
       "instruction": "把下面 4 种植物送进「帮助降低噪声」和「监测或抵抗污染」两个档案盒。想一想珊瑚树、女贞各自最出名的本领。",
-      "audio": "audio/lab-pl-13-st2.mp3",
+      "audio": "audio/lab-pl-13-st2.m4a",
       "buckets": [
         {
           "id": "sound",
@@ -107,9 +107,9 @@
         }
       ],
       "successText": "太棒了！珊瑚树帮助降低噪声；女贞能监测汞污染，夹竹桃和泡桐能抵抗或吸附污染。",
-      "successAudio": "audio/lab-pl-13-st2-ok.mp3",
+      "successAudio": "audio/lab-pl-13-st2-ok.m4a",
       "wrongHint": "珊瑚树是绿色消声器。女贞是汞污染监测兵；夹竹桃和泡桐能在污染环境中抗污、吸尘。",
-      "wrongAudio": "audio/lab-pl-13-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-pl-13-st2-wrong.m4a"
     }
   ]
 }

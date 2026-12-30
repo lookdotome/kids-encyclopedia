@@ -10,7 +10,7 @@
       "type": "sequence",
       "title": "第 1 关：世界四大长河比身高！（从最长到第四长）",
       "instruction": "把下面 4 条地球上最长的超级大河，按照**原书河流长度从第一到第四**的顺序依次点亮吧！",
-      "audio": "audio/lab-geo-04-st1.mp3",
+      "audio": "audio/lab-geo-04-st1.m4a",
       "steps": [
         {
           "id": "rv1",
@@ -34,16 +34,16 @@
         }
       ],
       "successText": "太稳了！尼罗河（6670）→ 亚马孙河（6400）→ 长江（6300）→ 密西西比河（6020），世界四大长河顺序烂熟于心！",
-      "successAudio": "audio/lab-geo-04-st1-ok.mp3",
+      "successAudio": "audio/lab-geo-04-st1-ok.m4a",
       "wrongHint": "记住世界四大长河顺序：尼罗河（6670 公里）→ 亚马孙河（6400 公里）→ 长江（6300 公里）→ 密西西比河（6020 公里）！",
-      "wrongAudio": "audio/lab-geo-04-st1-wrong.mp3"
+      "wrongAudio": "audio/lab-geo-04-st1-wrong.m4a"
     },
     {
       "id": "st-river-vs-canal-waterfall",
       "type": "classify",
       "title": "第 2 关：人工黄金运河 vs 震撼世界名瀑大分类！",
       "instruction": "把下面 6 个水上奇迹，准确送进「人类开凿的伟大运河」和「大自然雕琢的世界名瀑」两个探险档案盒！",
-      "audio": "audio/lab-geo-04-st2.mp3",
+      "audio": "audio/lab-geo-04-st2.m4a",
       "buckets": [
         {
           "id": "canal",
@@ -101,9 +101,9 @@
         }
       ],
       "successText": "满分通关！人类运河与自然名瀑你一眼就能认出来，恭喜荣获“江河飞瀑大航海家”勋章！",
-      "successAudio": "audio/lab-geo-04-st2-ok.mp3",
+      "successAudio": "audio/lab-geo-04-st2-ok.m4a",
       "wrongHint": "分一分：京杭大运河和苏伊士运河是人类开凿的伟大运河；莫西奥图尼亚、尼亚加拉、安赫尔和莱茵河瀑布都是大自然造就的瀑布！",
-      "wrongAudio": "audio/lab-geo-04-st2-wrong.mp3"
+      "wrongAudio": "audio/lab-geo-04-st2-wrong.m4a"
     }
   ]
 }
