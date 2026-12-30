@@ -1,0 +1,137 @@
+{
+  "id": "sub-mys-02",
+  "subcategoryId": "sub-mys-02",
+  "title": "地球之谜巩固工坊",
+  "subtitle": "区分古代遗迹谜团与地球自然奇观，解锁现代科学破案思路！",
+  "badgeName": "地球之谜探秘家",
+  "stages": [
+    {
+      "id": "stage-1",
+      "type": "classify",
+      "title": "第一关：古代遗迹 vs 自然奇观",
+      "instruction": "把下面这些地球谜团分一分：哪些是古人留下的建筑或文明遗迹？哪些是大自然自己造就的地理奇观？",
+      "audio": "audio/lab-mys-02-st1.mp3",
+      "buckets": [
+        {
+          "id": "ancient-ruins",
+          "label": "古代遗迹谜团",
+          "hint": "由古代人类建造或留下的建筑、石像与古城"
+        },
+        {
+          "id": "natural-wonders",
+          "label": "地球自然奇观",
+          "hint": "风、水、火山、海洋与地质作用造就的奇景"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "胡夫大金字塔",
+          "image": "images/lab/lab-mys2-pyramid.webp",
+          "bucket": "ancient-ruins"
+        },
+        {
+          "id": "i2",
+          "label": "复活节岛石像",
+          "image": "images/lab/lab-mys2-moai.webp",
+          "bucket": "ancient-ruins"
+        },
+        {
+          "id": "i3",
+          "label": "古楼兰遗址",
+          "image": "images/lab/lab-mys2-loulan.webp",
+          "bucket": "ancient-ruins"
+        },
+        {
+          "id": "i4",
+          "label": "黄土高原",
+          "image": "images/lab/lab-mys2-loess.webp",
+          "bucket": "natural-wonders"
+        },
+        {
+          "id": "i5",
+          "label": "马尾藻海",
+          "image": "images/lab/lab-mys2-sargasso.webp",
+          "bucket": "natural-wonders"
+        },
+        {
+          "id": "i6",
+          "label": "敦煌鸣沙山",
+          "image": "images/lab/lab-mys2-sand.webp",
+          "bucket": "natural-wonders"
+        }
+      ]
+    },
+    {
+      "id": "stage-2",
+      "type": "classify",
+      "title": "第二关：科学“破案”实验室",
+      "instruction": "科学家是如何揭开这些谜团的？按背后的主要自然力量把它们送进对应的科学实验室吧！",
+      "audio": "audio/lab-mys-02-st2.mp3",
+      "buckets": [
+        {
+          "id": "volcano-water",
+          "label": "火山与水文力量",
+          "hint": "火山活动、冰川融水、地下溶洞水与湖泊变迁"
+        },
+        {
+          "id": "wind-sand-sea",
+          "label": "风沙与洋流力量",
+          "hint": "风力搬运、沙粒共振、大洋环流与气候干湿变化"
+        }
+      ],
+      "items": [
+        {
+          "id": "j1",
+          "label": "海底火山“幽灵岛”",
+          "image": "images/lab/lab-mys2-island.webp",
+          "bucket": "volcano-water"
+        },
+        {
+          "id": "j2",
+          "label": "冰下火山“喷冰”",
+          "image": "images/lab/lab-mys2-icevolcano.webp",
+          "bucket": "volcano-water"
+        },
+        {
+          "id": "j3",
+          "label": "溶洞虹吸喊水泉",
+          "image": "images/lab/lab-mys2-spring.webp",
+          "bucket": "volcano-water"
+        },
+        {
+          "id": "j4",
+          "label": "周期干涸湖泊",
+          "image": "images/lab/lab-mys2-lake.webp",
+          "bucket": "volcano-water"
+        },
+        {
+          "id": "j5",
+          "label": "向东“爬行”的沙岛",
+          "image": "images/lab/lab-mys2-sable.webp",
+          "bucket": "wind-sand-sea"
+        },
+        {
+          "id": "j6",
+          "label": "干燥共振的鸣沙",
+          "image": "images/lab/lab-mys2-sand.webp",
+          "bucket": "wind-sand-sea"
+        },
+        {
+          "id": "j7",
+          "label": "环流汇聚的马尾藻",
+          "image": "images/lab/lab-mys2-sargasso.webp",
+          "bucket": "wind-sand-sea"
+        },
+        {
+          "id": "j8",
+          "label": "曾是绿洲的撒哈拉",
+          "image": "images/lab/lab-mys2-sahara.webp",
+          "bucket": "wind-sand-sea"
+        }
+      ]
+    }
+  ],
+  "victoryText": "太棒了！你用现代地质学和海洋科学拆解了地球上的奇闻谜团，荣获「地球之谜探秘家」徽章！",
+  "victoryAudio": "audio/lab-mys-02-victory.mp3"
+}
