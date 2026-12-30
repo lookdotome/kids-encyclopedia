@@ -1,0 +1,106 @@
+{
+  "id": "sub-bh-05",
+  "volumeId": "nature",
+  "categoryId": "cat-body-health",
+  "title": "现代医学小侦探工坊",
+  "subtitle": "分清检查身体的方法和治病救人的办法，再辨认科学用药与主动预防！",
+  "badgeName": "现代医学小侦探",
+  "stages": [
+    {
+      "id": "st1",
+      "type": "classify",
+      "prompt": "第一关：把下面 4 张卡片分成“帮助医生看清身体的检查”和“用来治病或替代器官的办法”！",
+      "audio": "audio/lab-bh-05-st1.mp3",
+      "buckets": [
+        {
+          "id": "check",
+          "label": "看清身体的检查",
+          "color": "#4D88B8"
+        },
+        {
+          "id": "treat",
+          "label": "治病或替代器官",
+          "color": "#5B9A8B"
+        }
+      ],
+      "items": [
+        {
+          "id": "i-us",
+          "label": "B 超用回声看内脏",
+          "image": "images/lab/bh5-ultrasound.webp",
+          "bucket": "check"
+        },
+        {
+          "id": "i-ct",
+          "label": "CT 层层拍摄身体断面",
+          "image": "images/lab/bh5-ct.webp",
+          "bucket": "check"
+        },
+        {
+          "id": "i-ab",
+          "label": "抗生素抑制或杀灭病菌",
+          "image": "images/lab/bh5-antibiotic.webp",
+          "bucket": "treat"
+        },
+        {
+          "id": "i-organ",
+          "label": "人造器官替代失去功能的器官",
+          "image": "images/lab/bh5-organ.webp",
+          "bucket": "treat"
+        }
+      ],
+      "feedbackOk": "全对啦！B 超和 CT 是帮助医生看清身体的检查，抗生素和人造器官则用来治病或替代失去功能的器官！",
+      "audioOk": "audio/lab-bh-05-st1-ok.mp3",
+      "feedbackWrong": "再看看哦：B 超和 CT 属于检查，抗生素杀菌和人造器官替代才是治病或替代的办法！",
+      "audioWrong": "audio/lab-bh-05-st1-wrong.mp3"
+    },
+    {
+      "id": "st2",
+      "type": "classify",
+      "prompt": "第二关：下面 4 项分别属于“科学的健康做法”还是“需要避免的做法”？",
+      "audio": "audio/lab-bh-05-st2.mp3",
+      "buckets": [
+        {
+          "id": "good",
+          "label": "科学的健康做法",
+          "color": "#5B9A8B"
+        },
+        {
+          "id": "bad",
+          "label": "需要避免的做法",
+          "color": "#D96B52"
+        }
+      ],
+      "items": [
+        {
+          "id": "c2-dose",
+          "label": "抗生素按医生规定的药量和时间服用",
+          "image": "images/lab/bh5-antibiotic.webp",
+          "bucket": "good"
+        },
+        {
+          "id": "c2-prevent",
+          "label": "用饮食、运动和预防接种主动预防疾病",
+          "image": "images/lab/bh5-prevent.webp",
+          "bucket": "good"
+        },
+        {
+          "id": "c2-blood",
+          "label": "身体不舒服时请医生检查，必要时验血",
+          "image": "images/lab/bh5-blood.webp",
+          "bucket": "good"
+        },
+        {
+          "id": "c2-abuse",
+          "label": "普通感冒也自己随便吃抗生素",
+          "image": "images/lab/bh5-abuse.webp",
+          "bucket": "bad"
+        }
+      ],
+      "feedbackOk": "答得太棒了！按医嘱用药、主动预防、请医生检查都是科学做法；普通感冒自己乱吃抗生素应当避免！",
+      "audioOk": "audio/lab-bh-05-st2-ok.mp3",
+      "feedbackWrong": "提示一下：按医嘱服用抗生素、主动预防和请医生检查是科学做法，普通感冒自己乱吃抗生素需要避免！",
+      "audioWrong": "audio/lab-bh-05-st2-wrong.mp3"
+    }
+  ]
+}
