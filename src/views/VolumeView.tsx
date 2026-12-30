@@ -72,7 +72,6 @@ export const VolumeView: React.FC<Props> = ({
           {entry.hasScienceUpdate && <span className="badge badge-update">科学新发现</span>}
           {isRead && <span className="badge badge-done">已读</span>}
           {!ready && <span className="badge badge-planned">编写中</span>}
-          {entry.bookPage && <span className="badge badge-planned">原书 P.{entry.bookPage}</span>}
         </div>
         <h4 className="entry-title">{entry.title}</h4>
         <p className="entry-summary"><RichText text={entry.summary} /></p>
