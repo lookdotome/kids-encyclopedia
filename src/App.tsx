@@ -28,6 +28,16 @@ export const App: React.FC = () => {
   const [progress, setProgress] = useState<ProgressState>(() => loadProgress());
 
   useEffect(() => {
+    const reading = route.kind === 'article';
+    document.documentElement.classList.toggle('reading-article', reading);
+    document.body.classList.toggle('reading-article', reading);
+    return () => {
+      document.documentElement.classList.remove('reading-article');
+      document.body.classList.remove('reading-article');
+    };
+  }, [route.kind]);
+
+  useEffect(() => {
     fetch('./data/volumes.json')
       .then((r) => r.json())
       .then((d: VolumesManifest) => {
@@ -131,6 +141,7 @@ export const App: React.FC = () => {
 
   return (
     <div className={`app-shell ${largeFont ? 'font-large' : ''} ${route.kind === 'article' ? 'app-locked-article' : ''}`}>
+      {route.kind !== 'article' && (
       <header className="topbar topbar-compact">
         <button className="brand" onClick={() => { stopAudio(); setRoute({ kind: 'home' }); }}>
           <span className="brand-icon">百</span>
@@ -164,6 +175,7 @@ export const App: React.FC = () => {
           </button>
         </div>
       </header>
+      )}
 
       {loading ? (
         <div className="panel-card" style={{ textAlign: 'center', padding: 48, color: 'var(--muted)' }}>
@@ -203,6 +215,8 @@ export const App: React.FC = () => {
           onOpenTocDrawer={() => setDrawerOpen(true)}
           onOpenUnitLab={(subId) => openUnitLabModal(subId)}
           onQuizSolved={(id) => setProgress(markQuizSolved(id))}
+          largeFont={largeFont}
+          onToggleLargeFont={() => setLargeFont((v) => !v)}
         />
       ) : null}
 

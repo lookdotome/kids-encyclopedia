@@ -21,6 +21,8 @@ interface Props {
   onOpenTocDrawer: () => void;
   onOpenUnitLab?: (subcatId: string) => void;
   onQuizSolved: (articleId: string) => void;
+  largeFont: boolean;
+  onToggleLargeFont: () => void;
 }
 
 interface FlipState {
@@ -44,7 +46,9 @@ export const ArticleView: React.FC<Props> = ({
   onBackToVolume,
   onOpenTocDrawer,
   onOpenUnitLab,
-  onQuizSolved
+  onQuizSolved,
+  largeFont,
+  onToggleLargeFont
 }) => {
   const [audioState, setAudioState] = useState<{ activeId: string | null; paused: boolean; missingId: string | null }>({
     activeId: null,
@@ -332,6 +336,12 @@ export const ArticleView: React.FC<Props> = ({
               onClick={() => interactive && handlePlayAll()}
             >
               {interactive && audioState.activeId ? (audioState.paused ? '继续' : '暂停') : '整篇连播'}
+            </button>
+            <button
+              className="pill-btn"
+              onClick={() => interactive && onToggleLargeFont()}
+            >
+              {largeFont ? '标准字' : '大字号'}
             </button>
             {interactive && audioState.activeId && (
               <button className="pill-btn" onClick={() => stopAudio()}>停止</button>

@@ -2343,3 +2343,24 @@ button, .pill-btn, .vol-tab, .spread-tab, .lab-chip, .lab-bucket {
   0%, 100% { opacity: 1; }
   50% { opacity: 1.45; }
 }
+
+
+/* iPad 根页面橡皮筋回弹：html/body/#root 都关掉 overscroll */
+html, body, #root {
+  overscroll-behavior: none;
+}
+
+/* 横屏（>=1024px）正文阅读时锁住整页，避免 iPad 横屏把整页上下拽动；竖屏与目录页保持自然滚动 */
+@media (min-width: 1024px) {
+  html.reading-article,
+  body.reading-article {
+    overflow: hidden;
+    height: 100%;
+    overscroll-behavior: none;
+  }
+  body.reading-article {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+  }
+}
