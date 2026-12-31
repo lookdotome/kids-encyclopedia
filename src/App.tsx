@@ -31,9 +31,31 @@ export const App: React.FC = () => {
     const reading = route.kind === 'article';
     document.documentElement.classList.toggle('reading-article', reading);
     document.body.classList.toggle('reading-article', reading);
+
+    const syncReaderHeight = () => {
+      const candidates = [window.innerHeight, document.documentElement.clientHeight].filter((v) => v > 0);
+      const vv = window.visualViewport;
+      const activeTag = document.activeElement?.tagName;
+      const editing = activeTag === 'INPUT' || activeTag === 'TEXTAREA';
+      if (vv && vv.height > 0 && vv.scale <= 1.01 && !editing) {
+        candidates.push(Math.floor(vv.height));
+      }
+      if (candidates.length > 0) {
+        document.documentElement.style.setProperty('--reader-h', `${Math.min(...candidates)}px`);
+      }
+    };
+
+    syncReaderHeight();
+    window.addEventListener('resize', syncReaderHeight);
+    window.addEventListener('orientationchange', syncReaderHeight);
+    window.visualViewport?.addEventListener('resize', syncReaderHeight);
+
     return () => {
       document.documentElement.classList.remove('reading-article');
       document.body.classList.remove('reading-article');
+      window.removeEventListener('resize', syncReaderHeight);
+      window.removeEventListener('orientationchange', syncReaderHeight);
+      window.visualViewport?.removeEventListener('resize', syncReaderHeight);
     };
   }, [route.kind]);
 
